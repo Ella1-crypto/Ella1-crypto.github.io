@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "aitip06-ai-answer-check",
+   "title": "AI노하우 6편 · AI 답변 이대로 쓰면 안 돼요",
+   "kind": "video",
+   "video": "aitip06-ai-answer-check/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "12/1 AI팁 신규 — 카드6장+릴스20s, D1 인디고+또과장, FACTS 검증 불필요(서비스명·통계 없음)",
+   "created": "2026-12-01T04:14:29+09:00",
+   "v": 1796066069
+  },
+  {
    "id": "mj-core08-tts",
    "title": "마운자로 핵심 8편 릴스 (TTS+음악, 중국 빼고 체크리스트)",
    "kind": "video",
@@ -4190,5 +4201,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-11-30T22:24:27+09:00"
+ "updated": "2026-12-01T04:14:29+09:00"
 }
