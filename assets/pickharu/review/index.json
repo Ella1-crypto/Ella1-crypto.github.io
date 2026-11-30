@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "sidejob01-three-boxes",
+   "title": "부업 시작 1편 (수정2)",
+   "kind": "video",
+   "video": "sidejob01-three-boxes/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "끝 장 CTA를 내용 맞춤(DM으로 적은 거 보내기)으로 교체, 자막·출처줄 제거 유지",
+   "created": "2026-12-01T04:31:00+09:00",
+   "v": 1796067060
+  },
+  {
    "id": "jaetech01-fixed-cost",
    "title": "재테크10분 1편 (수정)",
    "kind": "video",
@@ -10,17 +21,6 @@
    "changes": "표지 캐릭터 겹침·중간 공백 고침, 화면 출처줄 삭제, 릴스 하단 자막 제거(TTS는 유지)",
    "created": "2026-12-01T04:27:40+09:00",
    "v": 1796066860
-  },
-  {
-   "id": "sidejob01-three-boxes",
-   "title": "부업 시작 1편 (수정)",
-   "kind": "video",
-   "video": "sidejob01-three-boxes/reel.mp4",
-   "fps": 30,
-   "state": "검수 중",
-   "changes": "표지 캐릭터 겹침·중간 공백 고침, 화면 출처줄 삭제, 릴스 하단 자막 제거(TTS는 유지)",
-   "created": "2026-12-01T04:27:34+09:00",
-   "v": 1796066854
   },
   {
    "id": "aitip06-ai-answer-check",
@@ -4223,5 +4223,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T04:27:40+09:00"
+ "updated": "2026-12-01T04:31:00+09:00"
 }
