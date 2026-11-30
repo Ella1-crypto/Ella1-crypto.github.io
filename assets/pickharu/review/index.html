@@ -182,6 +182,12 @@ function edited(){ const it=info(); return !!(it&&(it.queue_id||it.editable)&&((
 const WD=["일","월","화","수","목","금","토"];
 function dayLabel(iso){ const d=new Date(iso+"T00:00:00Z"); return (d.getUTCMonth()+1)+"/"+d.getUTCDate()+"("+WD[(d.getUTCDay())]+")"; }
 function kstNow(){ const d=new Date(Date.now()+9*3600e3); return d.toISOString().slice(0,16).replace("T"," "); }
+// 11/30 희야 "이미 지나간 날짜는 표시 안되게": 한국시간 오늘보다 이전 날짜는 고르지도 보내지도 못하게 한다.
+function kstToday(){ return new Date(Date.now()+9*3600e3).toISOString().slice(0,10); }
+function isPastDay(d){ return !!d && d < kstToday(); }
+// 화면을 열어 둔 채 자정이 지나면 어제 칩이 남는다 → 1분마다 날짜가 바뀌었는지 보고 다시 그린다
+let _lastKstDay=kstToday();
+setInterval(function(){ const t=kstToday(); if(t!==_lastKstDay){ _lastKstDay=t; try{ if(typeof renderPanel==="function") renderPanel(); }catch(e){} } }, 60000);
 function info(){ return sched&&sched.items&&cur?sched.items[cur.id]:null; }
 // 11/25 희야: 완성 캡션 + 음악 확인이 된 것만 '최종 확정'(예약). 아니면 '준비 요청'(희망 일정만 전달, 예약 안 함)
 const MUSIC_OK=["적용됨"];
@@ -209,8 +215,12 @@ function renderPanel(){
   function row(r){ const li=document.createElement("li"); li.innerHTML='<span class="w"></span><span class="k"></span><span class="t"></span>'; li.querySelector(".w").textContent=dayLabel(r.at.slice(0,10))+" "+r.at.slice(11,16); li.querySelector(".k").textContent=(K[r.type]||(()=>r.status))(r); li.querySelector(".t").textContent=r.title; rl.appendChild(li); }
   head("오늘 올라간 것 ("+done.length+")"); done.forEach(row); if(!done.length){ const li=document.createElement("li"); li.textContent="없음"; rl.appendChild(li); }
   head("앞으로 나갈 것·보류·희망"); next.slice(0,14).forEach(row); if(!next.length){ const li=document.createElement("li"); li.textContent="앞으로 7일 예약 없음"; rl.appendChild(li); }
-  const days=Object.keys(sched.days||{}).filter(d=>(sched.days[d]||[]).length);
+  const days=Object.keys(sched.days||{}).filter(d=>(sched.days[d]||[]).length && !isPastDay(d));
+  // 고른 날이 지났거나 목록에 없으면 오늘 이후 첫 날로 옮긴다
+  if(isPastDay(pickDay)) pickDay="";
+  if(isPastDay(pickAt&&pickAt.slice(0,10))) pickAt="";
   if(!pickDay||!days.includes(pickDay)) pickDay=(pickAt&&days.includes(pickAt.slice(0,10)))?pickAt.slice(0,10):days[0]||"";
+  if(!days.length){ $("#cpDays").innerHTML=""; $("#cpSlots").innerHTML=""; $("#cpFinal").textContent="고를 수 있는 날짜가 없어요 — 일정 자료를 새로 받아야 해요"; }
   const dEl=$("#cpDays"); dEl.innerHTML="";
   days.forEach(d=>{ const free=sched.days[d].filter(okSlot).length; const b=document.createElement("button"); b.className="btn"+(d===pickDay?" sel":""); b.textContent=dayLabel(d)+" · 빈 "+free; b.onclick=()=>{pickDay=d; renderPanel();}; dEl.appendChild(b); });
   const sEl=$("#cpSlots"); sEl.innerHTML="";
@@ -340,6 +350,8 @@ $("#send").onclick=()=>{
   if((decision==="확정"||decision==="캡션 수정") && !sched){ warn("일정·캡션 자료를 못 불러와서 확정·캡션 저장을 보낼 수 없어요. 화면을 다시 열어 주세요."); return; }
   if(decision==="확정" && sched){
     if(!pickAt){ warn("확정하려면 게시 날짜·시간을 먼저 골라 주세요."); return; }
+    if(isPastDay(pickAt.slice(0,10))){ warn("지난 날짜는 보낼 수 없어요. 날짜를 다시 골라 주세요."); pickAt=""; pickDay=""; renderPanel(); return; }
+    if(new Date(pickAt)<=new Date()){ warn("이미 지난 시각이에요. 다른 시간을 골라 주세요."); pickAt=""; renderPanel(); return; }
     const it=info();
     payload.d=mode();      // 캡션·음악이 다 안 됐으면 '준비 요청'으로 보냄(예약 안 됨)
     payload.at=pickAt;
