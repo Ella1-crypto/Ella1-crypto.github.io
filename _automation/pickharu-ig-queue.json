@@ -4514,5 +4514,47 @@
    "at": "2026-11-27T19:54:46.642045+09:00",
    "hash": "fe4bb772702213bb8a824e15fb14cfd89629d3d8d9ac9989192ad5c0ec18b9dc"
   }
+ },
+ {
+  "id": "rl-inpock-041-v2-20261130",
+  "label": "인포크 041 가나디 스마트폰 미니 피규어 4종 v2",
+  "review_id": "inpock-041-v2",
+  "publish_at": "2026-11-30T21:30:00+09:00",
+  "status": "예약",
+  "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n휴대폰 위에 작은 가나디\n\n가나디 스마트폰 미니 피규어를 담았어요.\n휴대폰에 작은 포인트를 주고 싶다면\n각 디자인과 붙이는 위치를 살펴보세요.\n\n케이스 모양과 부착 가능한 면을 먼저 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 041번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
+  "comment": "상품 정보: 프로필 인포크 041번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "video": "assets/pickharu/ig/rl-inpock-041-v2-20261130/reel.mp4",
+  "auto": true,
+  "share_to_feed": false,
+  "bgm": {
+   "file": "happy-alley.mp3",
+   "title": "Happy Alley",
+   "artist": "Kevin MacLeod",
+   "license": "CC BY 4.0",
+   "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "moods": [
+    "cute",
+    "daily",
+    "fashion"
+   ],
+   "energy": 3,
+   "video_md5": "cc05108430a062b258ec37501cb81ca5",
+   "mode": "목소리+음악(ducking)",
+   "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+  },
+  "approved_by": "희야 2026-11-30 \"큐 항목 만들어 / 예약도 지금 걸고\"",
+  "approved_at": "2026-11-30T17:59:03.986292+09:00",
+  "approval_source": {
+   "user_confirmation": "큐 항목 만들어 예약도 지금 걸고",
+   "original_request": "20261130-165410-479665786-inpock-041-v2.json",
+   "note": "희야가 음악을 직접 듣고 B 판(목소리보다 3dB 아래)을 고른 뒤 예약을 지시했다"
+  },
+  "product_verification": {
+   "checked_at": "2026-11-30T17:05+09:00",
+   "affiliate_url": "https://gift-link.kakao.com/c/sBbuyT3b",
+   "method": "링크 열어 HTTP 200 확인. 상품 옵션 화면 대조는 못 했다",
+   "same_product_option_verified": false
+  },
+  "music_fix": "희야 지적으로 11/30 17:11 다시 섞음(BGM_UNDER 3.0·ducking 1.3). 조용한 구간 음악 +26.3dB"
  }
 ]
