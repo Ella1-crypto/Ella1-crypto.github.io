@@ -3746,7 +3746,8 @@
     "level": "희야 요청으로 11/30 19:0x 음악을 더 키웠다(목소리와 같은 높이·ducking 1.15). 목소리는 0.5dB만 내려갔다."
    },
    "caption_edited": "2026-11-27T09:14+09:00",
-   "requested_publish_mode": "auto"
+   "requested_publish_mode": "auto",
+   "queue_id": "rl-inpock-042-v1-20261201"
   },
   {
    "id": "inpock-043-v1",
