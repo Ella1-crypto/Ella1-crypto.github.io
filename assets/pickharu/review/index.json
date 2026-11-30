@@ -3696,10 +3696,10 @@
    "state": "준비 요청",
    "changes": "11/30 희야 수정: 16.4초 끝 장면 '공유해 주세요' → '선물해 주세요' (자막·내레이션 둘 다). 음악 다시 입힘.",
    "created": "2026-11-23T12:40:36+09:00",
-   "v": 1796028228,
+   "v": 1796032653,
    "review_copy": {
     "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n병아리 손난로가 둘로\n\n데이로 삐약이 듀얼 손난로를 담았어요.\n두 손에 나눠 쥐는 모습을 살펴보세요.\n\n충전 방법과 사용 시간, 발열 주의사항을 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 042번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
-    "comment": "상품 정보: 프로필 인포크 042번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "comment": "상품 정보: 프로필 인포크 042번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Fuzzball Parade by Kevin MacLeod (incompetech.com), CC BY 4.0",
     "source": {
      "review_changes": "새로 만듦: punch판(쨍한 단색+카드 쾅, 상세 GIF 분리 장면 움직임) · 훅 '이 병아리 손난로, 반으로 쪼개져요'",
      "product_list": {
@@ -3722,21 +3722,20 @@
    ],
    "video_before_music": "inpock-042-v1/reel.mp4",
    "review_bgm": {
-    "file": "carefree.mp3",
-    "title": "Carefree",
+    "file": "fuzzball-parade.mp3",
+    "title": "Fuzzball Parade",
     "artist": "Kevin MacLeod",
     "license": "CC BY 4.0",
-    "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "credit": "Music: Fuzzball Parade by Kevin MacLeod (incompetech.com), CC BY 4.0",
     "moods": [
      "cute",
-     "upbeat",
-     "daily"
+     "funny"
     ],
     "energy": 3,
-    "video_md5": "7e3b330c2c651eb57c96ad1bec60935c",
+    "video_md5": "09a1e5969bd5ceffcf86169a8811bd21",
     "mode": "목소리+음악(ducking)",
-    "remixed_at": "2026-11-30T17:11+09:00",
-    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음"
+    "changed_at": "2026-11-30T19:0x+09:00",
+    "change_reason": "희야가 Carefree 를 두 번 바꿔 달라고 했다(3.26초·11.91초). 병아리 손난로에 맞는 곡으로 바꿨다."
    },
    "caption_edited": "2026-11-27T09:14+09:00"
   },
