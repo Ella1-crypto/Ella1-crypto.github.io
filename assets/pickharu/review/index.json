@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "aitip06-ai-answer-check",
+   "title": "AI노하우 6편 · AI 답변 이대로 쓰면 안 돼요 (수정)",
+   "kind": "video",
+   "video": "aitip06-ai-answer-check/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "표지 캐릭터 겹침·중간 공백 고침, 화면 출처줄 삭제, 릴스 하단 자막 제거(TTS는 유지)",
+   "created": "2026-12-01T04:27:06+09:00",
+   "v": 1796066826
+  },
+  {
    "id": "jaetech01-fixed-cost",
    "title": "재테크10분 1편 · 지출 정리 10분",
    "kind": "video",
@@ -21,17 +32,6 @@
    "changes": "12/2 신규 — 카드5장+릴스16s, D2 민트+또과장, 끝 장 매칭표(통합센터 피드백 반영)",
    "created": "2026-12-01T04:22:12+09:00",
    "v": 1796066532
-  },
-  {
-   "id": "aitip06-ai-answer-check",
-   "title": "AI노하우 6편 · AI 답변 이대로 쓰면 안 돼요",
-   "kind": "video",
-   "video": "aitip06-ai-answer-check/reel.mp4",
-   "fps": 30,
-   "state": "검수 중",
-   "changes": "12/1 AI팁 신규 — 카드6장+릴스20s, D1 인디고+또과장, FACTS 검증 불필요(서비스명·통계 없음)",
-   "created": "2026-12-01T04:14:29+09:00",
-   "v": 1796066069
   },
   {
    "id": "mj-core08-tts",
@@ -4223,5 +4223,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T04:22:21+09:00"
+ "updated": "2026-12-01T04:27:06+09:00"
 }
