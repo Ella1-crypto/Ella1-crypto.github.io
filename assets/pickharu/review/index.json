@@ -1085,7 +1085,7 @@
    "kind": "video",
    "video": "inpock-041-v2/reel_music.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "준비 요청",
    "changes": "벤치마킹: 폰에 붙인 실제 모습 확대→뒤쪽 겔패드 부착면→4종 비교",
    "created": "2026-11-26T17:28:57.655510+09:00",
    "v": 1795691246,
@@ -1122,7 +1122,13 @@
     "energy": 3,
     "video_md5": "0ee6acca247d12da40a1b2f4797b9fbb",
     "mode": "목소리+음악(ducking)"
-   }
+   },
+   "wish_at": "2026-11-30T21:30:00+09:00",
+   "requested": "2026-11-30T16:54+09:00",
+   "requested_publish_mode": "auto",
+   "needs": [
+    "게시 준비 확인(상품 링크·옵션 및 게시 방식)"
+   ]
   },
   {
    "id": "inpock-034-v3",
