@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T16:54+09:00",
+ "generated": "2026-11-30T18:54+09:00",
  "channel": "인스타그램 @pick.haru.daily",
  "slots": [
   "09:00",
@@ -16,18 +16,6 @@
  "days": {
   "2026-11-30": [
    {
-    "t": "18:00",
-    "free": true,
-    "by": "",
-    "ids": []
-   },
-   {
-    "t": "18:30",
-    "free": true,
-    "by": "",
-    "ids": []
-   },
-   {
     "t": "20:30",
     "free": true,
     "by": "",
@@ -35,9 +23,11 @@
    },
    {
     "t": "21:30",
-    "free": true,
-    "by": "",
-    "ids": []
+    "free": false,
+    "by": "인포크 041 가나디 스마트폰 미니 피규어 4종 v2",
+    "ids": [
+     "rl-inpock-041-v2-20261130"
+    ]
    }
   ],
   "2026-12-01": [
@@ -691,7 +681,15 @@
    }
   ]
  },
- "busy": [],
+ "busy": [
+  {
+   "id": "rl-inpock-041-v2-20261130",
+   "at": "2026-11-30T21:30+09:00",
+   "status": "예약",
+   "label": "인포크 041 가나디 스마트폰 미니 피규어 4종 v2",
+   "hold": false
+  }
+ ],
  "items": {
   "pf-20261125-7-reel-v4": {
    "queue_id": "",
@@ -785,8 +783,16 @@
    "copy_status": "검수 초안 · 예약 전",
    "ch": "",
    "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+    "file": "happy-alley.mp3",
+    "title": "Happy Alley",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "video_md5": "1b89e4a6cb392477bba429937f750a39",
+    "mode": "목소리+음악(ducking)",
+    "mixed_at": "2026-11-30T17:47+09:00",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
    }
   },
   "pf-20261125-7-reel-v3": {
@@ -1072,29 +1078,19 @@
    "queue_id": "rl-inpock-041-v2-20261130",
    "kind": "릴스",
    "publish_mode": "auto",
-   "status": "",
+   "status": "예약",
    "publish_at": "2026-11-30T21:30:00+09:00",
    "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n휴대폰 위에 작은 가나디\n\n가나디 스마트폰 미니 피규어를 담았어요.\n휴대폰에 작은 포인트를 주고 싶다면\n각 디자인과 붙이는 위치를 살펴보세요.\n\n케이스 모양과 부착 가능한 면을 먼저 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 041번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
    "comment": "상품 정보: 프로필 인포크 041번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
    "editable": true,
-   "copy_status": "검수 초안 · 예약 전",
+   "copy_status": "큐 연결됨",
    "ch": "405b77b713d3",
    "music": {
-    "file": "happy-alley.mp3",
+    "state": "적용됨",
     "title": "Happy Alley",
     "artist": "Kevin MacLeod",
     "license": "CC BY 4.0",
-    "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "moods": [
-     "cute",
-     "daily",
-     "fashion"
-    ],
-    "energy": 3,
-    "video_md5": "0ee6acca247d12da40a1b2f4797b9fbb",
-    "mode": "목소리+음악(ducking)",
-    "state": "적용됨",
-    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
    }
   },
   "inpock-034-v3": {
@@ -1215,8 +1211,10 @@
      "daily"
     ],
     "energy": 3,
-    "video_md5": "96e6ceca180a549d25784bdb4dad2ef2",
+    "video_md5": "6bce5df2ddc5b703e8e403e52516cb8f",
     "mode": "목소리+음악(ducking)",
+    "remixed_at": "2026-11-30T17:11+09:00",
+    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
     "state": "적용됨",
     "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
    }
@@ -1244,8 +1242,10 @@
      "fashion"
     ],
     "energy": 3,
-    "video_md5": "244e8409a27c7d65f220001697b686cf",
+    "video_md5": "b2380ff08f9cbf9310efb6a03fa10341",
     "mode": "목소리+음악(ducking)",
+    "remixed_at": "2026-11-30T17:11+09:00",
+    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
     "state": "적용됨",
     "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
    }
@@ -1273,8 +1273,10 @@
      "daily"
     ],
     "energy": 3,
-    "video_md5": "6532171418e6e313d39059ec1e284e8c",
+    "video_md5": "a6dfa99483dedffc3125852d7029ca8a",
     "mode": "목소리+음악(ducking)",
+    "remixed_at": "2026-11-30T17:11+09:00",
+    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
     "state": "적용됨",
     "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
    }
@@ -1302,8 +1304,10 @@
      "fashion"
     ],
     "energy": 3,
-    "video_md5": "4cc7ee4192981427cb9530f0d522cad8",
+    "video_md5": "e1eaf5802581a4ba9a43278693675d49",
     "mode": "목소리+음악(ducking)",
+    "remixed_at": "2026-11-30T17:11+09:00",
+    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
     "state": "적용됨",
     "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
    }
@@ -1331,8 +1335,10 @@
      "fashion"
     ],
     "energy": 3,
-    "video_md5": "b59eac873ab57df8abc4482c6fe947c5",
+    "video_md5": "60261ee5c2d050ce4d76d5338828087f",
     "mode": "목소리+음악(ducking)",
+    "remixed_at": "2026-11-30T17:11+09:00",
+    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
     "state": "적용됨",
     "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
    }
@@ -1360,8 +1366,10 @@
      "daily"
     ],
     "energy": 3,
-    "video_md5": "84041db762295399b2c3c2957db70038",
+    "video_md5": "2e4b7212ebef3b5cfcc57767442289b7",
     "mode": "목소리+음악(ducking)",
+    "remixed_at": "2026-11-30T17:11+09:00",
+    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
     "state": "적용됨",
     "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
    }
@@ -1418,8 +1426,10 @@
      "daily"
     ],
     "energy": 3,
-    "video_md5": "90c880e56d0daed4625e6f031fe5c31b",
+    "video_md5": "7e3b330c2c651eb57c96ad1bec60935c",
     "mode": "목소리+음악(ducking)",
+    "remixed_at": "2026-11-30T17:11+09:00",
+    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
     "state": "적용됨",
     "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
    }
@@ -1447,8 +1457,10 @@
      "fashion"
     ],
     "energy": 3,
-    "video_md5": "8b450ff1e45fc31c0dec7bd4674170e6",
+    "video_md5": "811d8e5cb7280f000fd3e9241345ba99",
     "mode": "목소리+음악(ducking)",
+    "remixed_at": "2026-11-30T17:11+09:00",
+    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
     "state": "적용됨",
     "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
    }
@@ -1456,22 +1468,14 @@
  },
  "reservations": [
   {
-   "at": "2026-11-30T18:00+09:00",
-   "title": "인포크 048 재작업 v3 (끝 장 인포크 번호 제거, 예약 전)",
-   "kind": "릴스",
-   "status": "준비 요청",
-   "auto": false,
-   "approved": false,
-   "type": "희망"
-  },
-  {
    "at": "2026-11-30T21:30+09:00",
-   "title": "인포크 041 가나디 스마트폰 미니 피규어 4종 수정본 v2 (예약 전)",
+   "title": "인포크 041 가나디 스마트폰 미니 피규어 4종 v2",
    "kind": "릴스",
-   "status": "준비 요청",
-   "auto": false,
-   "approved": false,
-   "type": "희망"
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
   }
  ]
 }
