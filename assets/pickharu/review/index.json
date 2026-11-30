@@ -66,12 +66,23 @@
    "id": "inpock-029-v4",
    "title": "인포크 029 클라우드 카메라 다꾸 재작업 v4 (예약 전)",
    "kind": "video",
-   "video": "inpock-029-v4/reel.mp4",
+   "video": "inpock-029-v4/reel_music.mp4",
    "fps": 30,
    "state": "검수 중",
-   "changes": "훅 교체(사진 찍고 바로 다꾸해요) · 다꾸로 꾸미는 장면 신규 추가(두 번 지적된 부분, 서로 다른 사진 4장으로 구성) · 화면 변동 늘림·공백 줄임 · 11/27 CTA 반영. Codex판에 있었다는 '편집 연출·실촬영 아님' 자막은 이 파이프라인엔 원래 없음(생성영상 아니라 실제 상세페이지 사진만 씀)",
+   "changes": "11/30 희야 수정: 8.4초 다꾸 장면을 다이어리 위 실제 장면(카메라·인화 사진·스티커 든 손)으로 크게 바꾸고 같은 컷이 두 번 나오던 것을 없앴어요. 21.6초 '인포크 29번' 자막을 뺐어요. 음악을 새로 입혔어요.",
    "created": "2026-11-28T01:27:07+09:00",
-   "v": 1795796827
+   "v": 1796028421,
+   "video_before_music": "inpock-029-v4/reel.mp4",
+   "review_bgm": {
+    "file": "happy-alley.mp3",
+    "title": "Happy Alley",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "video_md5": "1b89e4a6cb392477bba429937f750a39",
+    "mode": "목소리+음악(ducking)",
+    "mixed_at": "2026-11-30T17:47+09:00"
+   }
   },
   {
    "id": "pf-20261125-7-reel-v3",
