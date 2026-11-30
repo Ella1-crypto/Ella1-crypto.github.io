@@ -160,7 +160,13 @@
     "reason": "cute/funny energy3; product detail closeups; previous Carefree rejected for repetition",
     "not_used_in_active_review_catalog": true,
     "listening_verified": false
-   }
+   },
+   "archived": {
+    "why": "대체됨",
+    "at": "2026-11-30T19:29+09:00",
+    "note": "같은 상품 v4 가 활성이라 구버전은 보관함으로 옮긴다"
+   },
+   "replaced_by": "pf-20261125-7-reel-v4"
   },
   {
    "id": "pf-20261125-7-reel-v2",
