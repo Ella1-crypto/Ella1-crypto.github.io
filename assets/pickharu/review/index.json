@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "kitty-lunchbag-v4",
+   "title": "카카오07 키티 도시락 가방 v4 (끝 장 CTA 수정)",
+   "kind": "video",
+   "video": "kitty-lunchbag-v4/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "17.60초 끝 장 '저장해 두세요/공유' → '마음에 들면 선물해주세요'로 변경, TTS도 같은 문구로 재녹음, sfx 큐는 기존 그대로 믹스(배경음악 없음 설계 유지)",
+   "created": "2026-12-01T12:48:36+09:00",
+   "v": 1796096916
+  },
+  {
    "id": "huxley-monchhichi-kakao-teaser-v4",
    "title": "헉슬리×몬치치 선물 릴스 (TTS·전환 빠르게, 음악 교체)",
    "kind": "video",
@@ -3746,46 +3757,6 @@
    }
   },
   {
-   "id": "kitty-lunchbag-v4",
-   "title": "카카오 07 키티 도시락 가방 v4 (실사용 장면, 플로우)",
-   "kind": "video",
-   "video": "kitty-lunchbag-v4/reel_music.mp4",
-   "fps": 30,
-   "state": "검수 중",
-   "changes": "플로우 실사로 손이 가방 들고 와서 책상에 탁, 훅 '이 키티 얼굴, 열면 점심이 나와요', 도시락 넣기·튼튼·히든 리본 스크랩북 장면, 키티 얼굴 크게",
-   "created": "2026-11-23T12:49:00+09:00",
-   "v": 1795691247,
-   "review_copy": {
-    "caption": "(광고) 카카오톡 선물하기 제휴 링크를 통한 구매로 수수료를 받을 수 있어요.\n\n키티 얼굴 가방에 점심을 담아요\n\n헬로키티 입체 도시락 캐리백을 담았어요.\n들고 이동하는 모습과 안쪽 공간을 살펴보세요.\n\n사용하는 도시락 용기가 들어가는지\n가방의 내부 치수와 비교해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 정보는 프로필 인포크 094번에서 확인해 주세요.\n\n#헬로키티 #도시락가방 #캐릭터소품",
-    "comment": "상품 정보: 카카오톡 선물하기 해당 상품 상세 안내.\n\nMusic: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "source": {
-     "no": "094",
-     "name": "헬로키티 입체 도시락 캐리백",
-     "url": "https://gift-link.kakao.com/c/H3CCWbQR",
-     "code": 200,
-     "final": "https://gift-link.kakao.com/c/H3CCWbQR"
-    },
-    "status": "검수 초안",
-    "disclosure_corrected_at": "2026-11-26T06:21:19.291407+00:00"
-   },
-   "video_before_music": "kitty-lunchbag-v4/reel.mp4",
-   "review_bgm": {
-    "file": "happy-alley.mp3",
-    "title": "Happy Alley",
-    "artist": "Kevin MacLeod",
-    "license": "CC BY 4.0",
-    "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-    "moods": [
-     "cute",
-     "daily",
-     "fashion"
-    ],
-    "energy": 3,
-    "video_md5": "361aed8607be6271046411f9752be6b5",
-    "mode": "목소리+음악(ducking)"
-   }
-  },
-  {
    "id": "kuromi-tv-v4",
    "title": "카카오 09 쿠로미 TV 무드등 v4 플로우판 (v3 확정됨 · 바꾸고 싶으면 말씀)",
    "kind": "video",
@@ -4289,5 +4260,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T12:28:01+09:00"
+ "updated": "2026-12-01T12:48:36+09:00"
 }
