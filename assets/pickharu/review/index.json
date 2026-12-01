@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "music-aitip06-20261201-m3",
+   "title": "AI노하우 6편 음악 후보 · 🎵3 Pixel Peeker Polka - faster",
+   "kind": "video",
+   "video": "music-aitip06-20261201-m3/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "음악 후보 3/3: Pixel Peeker Polka - faster (CC BY 4.0) · 영상에 섞어 넣은 판",
+   "created": "2026-12-01T14:30:08+09:00",
+   "v": 1796103008
+  },
+  {
    "id": "music-aitip06-20261201-m2",
    "title": "AI노하우 6편 음악 후보 · 🎵2 Fuzzball Parade",
    "kind": "video",
@@ -4316,5 +4327,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T14:29:57+09:00"
+ "updated": "2026-12-01T14:30:08+09:00"
 }
