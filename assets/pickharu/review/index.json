@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "music-jaetech01-20261203-m2",
+   "title": "재테크 1편 음악 후보 · 🎵2 Fuzzball Parade",
+   "kind": "video",
+   "video": "music-jaetech01-20261203-m2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "음악 후보 2/3: Fuzzball Parade (CC BY 4.0) · 영상에 섞어 넣은 판",
+   "created": "2026-12-01T14:31:02+09:00",
+   "v": 1796103062
+  },
+  {
    "id": "music-jaetech01-20261203-m1",
    "title": "재테크 1편 음악 후보 · 🎵1 Sneaky Snitch",
    "kind": "video",
@@ -4371,5 +4382,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T14:30:52+09:00"
+ "updated": "2026-12-01T14:31:02+09:00"
 }
