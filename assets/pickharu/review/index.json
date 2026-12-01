@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "sbux-kitty-2nd-md-teaser",
+   "title": "스타벅스 2차 MD 예고 릴스",
+   "kind": "video",
+   "video": "sbux-kitty-2nd-md-teaser/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "확정 사실만(12/2 추가12종·머그토트), 07:00·7곳은 2차 보도 표기, 리본색 제외",
+   "created": "2026-12-01T10:16:50+09:00",
+   "v": 1796087810
+  },
+  {
    "id": "jaetech01-fixed-cost",
    "title": "재테크10분 1편 (수정2)",
    "kind": "video",
@@ -4223,5 +4234,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T04:31:07+09:00"
+ "updated": "2026-12-01T10:16:50+09:00"
 }
