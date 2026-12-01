@@ -150,9 +150,9 @@
    "video": "kitty-lunchbag-v4/reel_music.mp4",
    "fps": 30,
    "state": "검수 중",
-   "changes": "17.60초 끝 장 '저장해 두세요/공유' → '마음에 들면 선물해주세요'로 변경, TTS도 같은 문구로 재녹음, sfx 큐는 기존 타이밍 그대로 믹스. 배경음악(Happy Alley by Kevin MacLeod, CC BY 4.0)도 같은 곡으로 다시 섞어 넣음(11/26판에 있던 음악 유지)",
+   "changes": "17.60초 끝 장 CTA '마음에 들면 선물해주세요'로 변경(TTS 동일). 8.17초 등 pack/sturdy/hidden 장면이 빈 배경만 나오던 버그 발견·수정 — flow_edit_reel.py를 직접 호출해 deco(상품 사진)·callout(손글씨 콜아웃)·끝장 subtitle이 전부 빠졌던 것이 원인. render_v4.py(올바른 진입점, v4core.install 경유)로 다시 렌더해 전체 복원. 배경음악(Happy Alley, CC BY 4.0) 다시 믹스. 전체 프레임시트로 빈 구간 없는지 확인함",
    "created": "2026-12-01T12:49:18+09:00",
-   "v": 1796097782,
+   "v": 1796103708,
    "video_before_music": "kitty-lunchbag-v4/reel.mp4"
   },
   {
