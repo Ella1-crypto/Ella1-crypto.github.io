@@ -15,12 +15,13 @@
    "id": "kitty-lunchbag-v4",
    "title": "카카오07 키티 도시락 가방 v4 (끝 장 CTA 수정)",
    "kind": "video",
-   "video": "kitty-lunchbag-v4/reel.mp4",
+   "video": "kitty-lunchbag-v4/reel_music.mp4",
    "fps": 30,
    "state": "검수 중",
-   "changes": "17.60초 끝 장 '저장해 두세요/공유' → '마음에 들면 선물해주세요'로 변경, TTS도 같은 문구로 재녹음, sfx 큐는 기존 그대로 믹스(배경음악 없음 설계 유지)",
+   "changes": "17.60초 끝 장 '저장해 두세요/공유' → '마음에 들면 선물해주세요'로 변경, TTS도 같은 문구로 재녹음, sfx 큐는 기존 타이밍 그대로 믹스. 배경음악(Happy Alley by Kevin MacLeod, CC BY 4.0)도 같은 곡으로 다시 섞어 넣음(11/26판에 있던 음악 유지)",
    "created": "2026-12-01T12:49:18+09:00",
-   "v": 1796096958
+   "v": 1796097782,
+   "video_before_music": "kitty-lunchbag-v4/reel.mp4"
   },
   {
    "id": "huxley-monchhichi-kakao-teaser-v4",
