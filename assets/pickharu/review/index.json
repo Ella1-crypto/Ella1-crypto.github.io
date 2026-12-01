@@ -2,7 +2,7 @@
  "items": [
   {
    "id": "cards-sbux-kitty-teaser-20261201",
-   "title": "키티 2차 MD 예고 - 최종 7장(Codex 네이티브 9:16)",
+   "title": "스타벅스 키티 2차 MD 예고 — 카드(v6-fix)",
    "kind": "cards",
    "images": [
     "cards-sbux-kitty-teaser-20261201/01.png",
@@ -14,9 +14,9 @@
     "cards-sbux-kitty-teaser-20261201/07.png"
    ],
    "state": "검수 중",
-   "changes": "Codex 네이티브 9:16 배경 + 확정 문구/상품사진",
-   "created": "2026-12-01T16:57:02+09:00",
-   "v": 1796111822
+   "changes": "라벨 경계 걸침·메모 밖 삐져나옴·제목 저대비 세 건 수정",
+   "created": "2026-12-01T17:09:28+09:00",
+   "v": 1796112568
   },
   {
    "id": "rl-sbux-kitty-teaser-20261201-v2",
@@ -4526,5 +4526,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T16:57:02+09:00"
+ "updated": "2026-12-01T17:09:28+09:00"
 }
