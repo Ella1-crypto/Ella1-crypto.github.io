@@ -2330,26 +2330,26 @@
     "kind": "정보",
     "account": "pick.haru__1",
     "label": "스타벅스 키티 2차 MD 예고 (12/1)",
-    "text": "스벅 키티 2차 MD, 내일 아침 7시야 ⏰\n\n1차 때 품절돼서 못 산 거 있지?\n2차는 매장 줄 안 서도 돼. 온라인에서 바로 열려.\n\n📍 12월 2일(수) 오전 7시\n📍 온라인 7곳 동시\n\n이번엔 초록 리본 달고 나와.\n스타벅스만 쓰는 그 초록이야 💚\n\n열리는 데 일곱 곳 ↓\n· 스타벅스 앱 온라인스토어\n· 카카오톡 선물하기\n· SSG.COM\n· 네이버 브랜드 스토어\n· G마켓\n· 무신사\n· W컨셉\n\n한 곳에서 품절이어도 다른 데 남아 있을 수 있어.\n미리 로그인해 두고 장바구니까지 담아 두면 편해.\n\n주소는 첫 댓글에 걸어 둘게 🤍\n\n스치니들은 뭐 노리고 있어?",
-    "reply": "🔗 바로 가는 곳\n\n스타벅스 온라인스토어\nhttps://www.starbucks.co.kr/whats_new/campaign_view.do?pro_seq=3626\n\nG마켓 스타벅스\nhttps://minishop.gmarket.co.kr/starbucks\n\n무신사 스타벅스\nhttps://www.musinsa.com/brand/starbucks\n\nW컨셉 스타벅스\nhttps://display.wconcept.co.kr/search?keyword=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4\n\nSSG.COM 스타벅스\nhttps://www.ssg.com/search.ssg?target=all&query=%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4\n\n📌 출처: 스타벅스코리아 공식 인스타그램(@starbuckskorea, 12/1 확인)\nhttps://www.instagram.com/starbuckskorea/p/DgOc1w4mVy3/",
+    "text": "스벅 키티 2차 MD, 내일 아침 7시야 ⏰\n\n이번엔 헬로키티가\n초록 리본을 달고 나온대 💚\n\n📍 12월 2일(수) 오전 7시부터\n📍 온라인 판매처 7곳\n\n· 스타벅스 앱 온라인스토어\n· 카카오톡 선물하기\n· SSG.COM\n· 네이버 브랜드 스토어\n· G마켓\n· 무신사\n· W컨셉\n\n7시는 온라인 판매처가 여는 시간이야.\n자주 쓰는 곳에 미리 로그인해 두면 편해.\n\n공식 안내랑 바로 갈 수 있는 곳은\n첫 댓글에 걸어 둘게 🤍\n\n스치니들은 뭐가 제일 궁금해?",
+    "reply": "🔗 바로 가는 곳\n\nG마켓 스타벅스\nhttps://minishop.gmarket.co.kr/starbucks\n\n무신사 스타벅스\nhttps://www.musinsa.com/brand/starbucks\n\n📌 출처: 스타벅스코리아 공식 인스타그램 (12/1 확인)\nhttps://www.instagram.com/starbuckskorea/p/DgOc1w4mVy3/",
     "images": [
       "assets/pickharu/sbux-kitty-md2-20261201.jpg"
     ],
     "publish_at": "2026-12-01T20:40+09:00",
     "expires_at": "2026-12-02T06:50+09:00",
     "status": "예약",
-    "approved_by": "희야 2026-12-01 \"올려\" (본글·첫 댓글 전문과 1080x1350 이미지를 채팅에서 보여 준 뒤 승인)",
-    "approved_at": "2026-12-01T18:51:20+09:00",
-    "note": "인스타 릴스(rl-sbux-kitty-teaser-20261201, 20:30)와 짝. 제휴 아님 — 전부 공식몰 주소라 [광고] 없음. 카카오톡 선물하기·네이버 브랜드 스토어는 12/1 기준 검색 주소가 결과를 안 걸어 링크 제외, 본글에 이름만.",
+    "approved_by": "희야 2026-12-01 \"올려\" (고친 본글·첫 댓글 전문을 채팅에서 보고 승인)",
+    "approved_at": "2026-12-01T18:59:34+09:00",
+    "note": "인스타 릴스(rl-sbux-kitty-teaser-20261201, 20:30)와 짝. 제휴 링크 없음. 첫 댓글 링크 3개(G마켓·무신사·공식 인스타). 이전 글은 링크 6개·근거 없는 문장 때문에 교체했고, 이전 승인 기록의 source_message_id는 실제 번호가 아니어서 새 승인으로 대체함.",
     "review_approval": {
       "decision": "final_approve",
       "draft_id": "info-20261201-sbux-kitty-md2",
-      "at": "2026-12-01T18:51:20+09:00",
+      "at": "2026-12-01T18:59:34+09:00",
       "via": "chat",
-      "source_message_id": "HEEYA-THREADS-KITTY-MD2-PUBLISH-20261201",
+      "source_message_id": "2a548dd9-b9a7-4ecb-9d40-ee98b59afd42",
       "approval_quote": "올려",
-      "reviewed_content_hash": "60a141c8fa0cf92a863f79e6c7dd6bc22c5fa414a0ffea2e3769cad242516e9e"
+      "reviewed_content_hash": "567936786b0488e73029f401b382cc1e61fbcba74de0c1955bb8d7efb0c22a20"
     },
-    "approved_content_hash": "60a141c8fa0cf92a863f79e6c7dd6bc22c5fa414a0ffea2e3769cad242516e9e"
+    "approved_content_hash": "567936786b0488e73029f401b382cc1e61fbcba74de0c1955bb8d7efb0c22a20"
   }
 ]
