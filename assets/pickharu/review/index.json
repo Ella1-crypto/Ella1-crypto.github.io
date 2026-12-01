@@ -1,6 +1,55 @@
 {
  "items": [
   {
+   "id": "cards-jaetech01-20261203",
+   "title": "재테크 10분 1편 카드 - 저축 가능액 계산법(KBthink)",
+   "kind": "cards",
+   "images": [
+    "cards-jaetech01-20261203/01.png",
+    "cards-jaetech01-20261203/02.png",
+    "cards-jaetech01-20261203/03.png",
+    "cards-jaetech01-20261203/04.png",
+    "cards-jaetech01-20261203/05.png"
+   ],
+   "state": "검수 중",
+   "changes": "색 확정(희야): 에메랄드(D6)로 재렌더",
+   "created": "2026-12-01T15:49:28+09:00",
+   "v": 1796107768
+  },
+  {
+   "id": "cards-sidejob01-20261202",
+   "title": "부업 시작 10분 1편 카드 - 숏폼 제작 예시(에듀코카)",
+   "kind": "cards",
+   "images": [
+    "cards-sidejob01-20261202/01.png",
+    "cards-sidejob01-20261202/02.png",
+    "cards-sidejob01-20261202/03.png",
+    "cards-sidejob01-20261202/04.png",
+    "cards-sidejob01-20261202/05.png"
+   ],
+   "state": "검수 중",
+   "changes": "초록(D2) 그대로, 캡컷/브루 비용 문구 정정 반영",
+   "created": "2026-12-01T15:49:28+09:00",
+   "v": 1796107768
+  },
+  {
+   "id": "cards-aitip06-20261201",
+   "title": "AI노하우 6편 카드 - 업무 쪼개기(GSEEK)",
+   "kind": "cards",
+   "images": [
+    "cards-aitip06-20261201/01.png",
+    "cards-aitip06-20261201/02.png",
+    "cards-aitip06-20261201/03.png",
+    "cards-aitip06-20261201/04.png",
+    "cards-aitip06-20261201/05.png",
+    "cards-aitip06-20261201/06.png"
+   ],
+   "state": "검수 중",
+   "changes": "업무 쪼개기→패턴만 남기기→AI에게 지시, 인디고(D1) 그대로",
+   "created": "2026-12-01T15:49:28+09:00",
+   "v": 1796107768
+  },
+  {
    "id": "rl-jaetech01-20261203",
    "title": "재테크 10분 1편 - 에메랄드 색 확정판(KBthink)",
    "kind": "video",
@@ -4448,5 +4497,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T15:41:56+09:00"
+ "updated": "2026-12-01T15:49:28+09:00"
 }
