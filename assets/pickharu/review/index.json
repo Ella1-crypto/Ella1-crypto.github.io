@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "huxley-monchhichi-kakao-teaser-v3",
+   "title": "헉슬리×몬치치 카카오 선물 예고 릴스 (v3, 본문 교차검수 반영)",
+   "kind": "video",
+   "video": "huxley-monchhichi-kakao-teaser-v3/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "본문 '넘게'→'이상' / '페이지에 안 적혀 있어'→'확인한 범위에서는 찾지 못했어'(영상·카드 자체는 변경 없음, 스레드 본문 문구만 수정)",
+   "created": "2026-12-01T10:53:58+09:00",
+   "v": 1796090038
+  },
+  {
    "id": "huxley-monchhichi-kakao-teaser-v2",
    "title": "헉슬리×몬치치 카카오 선물 예고 릴스 (v2, 핸들 수정)",
    "kind": "video",
@@ -4267,5 +4278,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T10:21:36+09:00"
+ "updated": "2026-12-01T10:53:58+09:00"
 }
