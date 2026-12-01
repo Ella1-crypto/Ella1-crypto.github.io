@@ -4687,11 +4687,11 @@
     "label": "스타벅스 2차 MD 예고 릴스 (12/1)",
     "publish_at": "2026-12-01T20:30+09:00",
     "expires_at": "2026-12-02T06:50+09:00",
-    "status": "예약",
+    "status": "보류",
     "caption": "스타벅스 2차 크리스마스 MD, 12월 2일(수)에 만나요 🎄\n\n이번엔 사랑스러운 초록 리본을 달고\n더 특별하게 돌아와요 💚\n\n🎀 12월 2일(수) 오전 7시부터\n🎀 스타벅스 앱 온라인스토어·카카오톡 선물하기·\nSSG.COM·네이버 브랜드 스토어·G마켓·무신사·W컨셉\n온라인 7곳에서 구매 가능해요\n\n1차 MD 때 못 샀던 거 있으세요?\n저장해 두고 내일 아침 7시에 다시 보세요 💬\n\n#스타벅스 #스타벅스MD #스타벅스키티 #크리스마스MD #헬로키티",
     "comment": "📌 출처: 스타벅스코리아 공식 인스타그램(@starbuckskorea, 2026-12-01 확인)\n\"헬로키티 2차 MD는 12월 2일(수) 출시됩니다… 스타벅스 APP내 온라인스토어, 카카오톡 선물하기, SSG.COM, 네이버 브랜드 스토어, G마켓, 무신사, W컨셉에서 12/2(수) 오전 7시부터 구매 가능합니다\"\n\nMusic: Deck the Halls B by Kevin MacLeod (incompetech.com), CC BY 4.0",
     "video": "assets/pickharu/ig/rl-sbux-kitty-teaser-20261201/reel.mp4",
-    "auto": true,
+    "auto": false,
     "share_to_feed": false,
     "approved_by": "희야 2026-12-01 \"릴스만 확정해 큐에 올리고 예약해\" (v9 16.6초)",
     "approval_source": "01 세션 채팅(희야 직접)",
@@ -4703,8 +4703,9 @@
       "license": "CC BY 4.0",
       "video_md5": "99c6ea07fdd01ff29e8db5ab7551af23"
     },
-    "memo": "🎵 음악 넣어 자동 게시: Deck the Halls B",
-    "approved_at": "2026-12-01T18:27:02+09:00"
+    "memo": "올릴 때 인스타 앱에서 「AI 정보」 켜기 — 화면 ✦ 워터마크를 지웠으므로 표시는 앱에서.",
+    "approved_at": "2026-12-01T18:27:02+09:00",
+    "music": "deck-the-halls-b.mp3 (Kevin MacLeod, CC BY 4.0)"
   },
   {
     "id": "rl-huxley-monchhichi-20261202",
