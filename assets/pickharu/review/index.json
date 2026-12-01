@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "jaetech01-color-indigo",
+   "title": "재테크 1편 색 시안 - 인디고(비교용)",
+   "kind": "video",
+   "video": "jaetech01-color-indigo/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "비교용: AI노하우와 같은 인디고 — 단, 실제 카드5장·릴스는 D4(노랑)로 렌더해 둔 상태라 다름",
+   "created": "2026-12-01T15:34:41+09:00",
+   "v": 1796106881
+  },
+  {
    "id": "jaetech01-color-emerald",
    "title": "재테크 1편 색 시안 - 에메랄드",
    "kind": "video",
@@ -4437,5 +4448,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T15:34:37+09:00"
+ "updated": "2026-12-01T15:34:41+09:00"
 }
