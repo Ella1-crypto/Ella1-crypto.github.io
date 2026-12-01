@@ -2,29 +2,32 @@
  "items": [
   {
    "id": "cards-sbux-kitty-teaser-20261201",
-   "title": "키티 2차 MD 예고 - 캐러셀 카드 4장(릴스 원본)",
+   "title": "키티 2차 MD 예고 - 최종 7장(릴스 원본)",
    "kind": "cards",
    "images": [
     "cards-sbux-kitty-teaser-20261201/01.png",
     "cards-sbux-kitty-teaser-20261201/02.png",
     "cards-sbux-kitty-teaser-20261201/03.png",
-    "cards-sbux-kitty-teaser-20261201/04.png"
+    "cards-sbux-kitty-teaser-20261201/04.png",
+    "cards-sbux-kitty-teaser-20261201/05.png",
+    "cards-sbux-kitty-teaser-20261201/06.png",
+    "cards-sbux-kitty-teaser-20261201/07.png"
    ],
    "state": "검수 중",
-   "changes": "이 4장이 그대로 릴스 장면이 됨(카드=릴스 재료)",
-   "created": "2026-12-01T16:07:28+09:00",
-   "v": 1796108848
+   "changes": "표지/초록리본/머그텀블러/토트백오너먼트/스위트라인모음/온라인7곳/출시일달력",
+   "created": "2026-12-01T16:14:34+09:00",
+   "v": 1796109274
   },
   {
    "id": "rl-sbux-kitty-teaser-20261201-v2",
-   "title": "키티 2차 MD 예고 - 카드 4장 넘김판(희야 피드백 반영)",
+   "title": "키티 2차 MD 예고 - 판7개(레퍼런스순서)+키티내용 최종",
    "kind": "video",
    "video": "rl-sbux-kitty-teaser-20261201-v2/reel.mp4",
    "fps": 30,
    "state": "검수 중",
-   "changes": "손글씨→고딕(지마켓산스), 가짜테이프→투명테이프, 글씨 크게+아래로, 캐러셀 카드 4장을 그대로 넘겨 릴스로 제작",
-   "created": "2026-12-01T16:07:28+09:00",
-   "v": 1796108848
+   "changes": "레퍼런스 7판(체크/도일리/클립보드/노트/쟁반/접시/달력) 그대로, 내용은 키티 2차 MD. 장마다 배경무늬·오브제·글자리 다름",
+   "created": "2026-12-01T16:14:34+09:00",
+   "v": 1796109273
   },
   {
    "id": "cards-jaetech01-20261203",
@@ -4523,5 +4526,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T16:07:28+09:00"
+ "updated": "2026-12-01T16:14:34+09:00"
 }
