@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "jaetech01-savings-ratio",
+   "title": "재테크 10분 1편 - 저축 가능액 계산법(KBthink)",
+   "kind": "video",
+   "video": "jaetech01-savings-ratio/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "전면 재작업: 정보원 없음→KBthink 실제 글 근거, 근거없는 인과 주장 삭제, 연말정산 혼용 없음, 체험판 링크·DM CTA 미포함",
+   "created": "2026-12-01T15:09:04+09:00",
+   "v": 1796105344
+  },
+  {
    "id": "rl-sidejob01-20261202",
    "title": "부업 1편 재작업 (에듀코카 실제 강좌 근거)",
    "kind": "video",
@@ -4393,5 +4404,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T14:59:56+09:00"
+ "updated": "2026-12-01T15:09:04+09:00"
 }
