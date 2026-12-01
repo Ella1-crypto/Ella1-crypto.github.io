@@ -2337,7 +2337,7 @@
   ],
   "publish_at": "2026-12-01T20:40+09:00",
   "expires_at": "2026-12-02T06:50+09:00",
-  "status": "올리는 중",
+  "status": "올림",
   "approved_by": "희야 2026-12-01 \"올려\" (고친 본글·첫 댓글 전문을 채팅에서 보고 승인)",
   "approved_at": "2026-12-01T18:59:34+09:00",
   "note": "인스타 릴스(rl-sbux-kitty-teaser-20261201, 20:30)와 짝. 제휴 링크 없음. 첫 댓글 링크 3개(G마켓·무신사·공식 인스타). 이전 글은 링크 6개·근거 없는 문장 때문에 교체했고, 이전 승인 기록의 source_message_id는 실제 번호가 아니어서 새 승인으로 대체함.",
@@ -2350,6 +2350,9 @@
    "approval_quote": "올려",
    "reviewed_content_hash": "567936786b0488e73029f401b382cc1e61fbcba74de0c1955bb8d7efb0c22a20"
   },
-  "approved_content_hash": "567936786b0488e73029f401b382cc1e61fbcba74de0c1955bb8d7efb0c22a20"
+  "approved_content_hash": "567936786b0488e73029f401b382cc1e61fbcba74de0c1955bb8d7efb0c22a20",
+  "post_id": "18096035387675937",
+  "published_at": "2026-12-01T20:40+09:00",
+  "reply_error": "링크 댓글 실패: HTTP 400: Fatal — 본문은 올라감, 댓글만 직접 달기"
  }
 ]
