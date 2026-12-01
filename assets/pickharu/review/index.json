@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "music-sidejob01-20261202-m2",
+   "title": "부업 1편 음악 후보 · 🎵2 Fuzzball Parade",
+   "kind": "video",
+   "video": "music-sidejob01-20261202-m2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "음악 후보 2/3: Fuzzball Parade (CC BY 4.0) · 영상에 섞어 넣은 판",
+   "created": "2026-12-01T14:30:31+09:00",
+   "v": 1796103031
+  },
+  {
    "id": "music-sidejob01-20261202-m1",
    "title": "부업 1편 음악 후보 · 🎵1 Sneaky Snitch",
    "kind": "video",
@@ -4338,5 +4349,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T14:30:22+09:00"
+ "updated": "2026-12-01T14:30:31+09:00"
 }
