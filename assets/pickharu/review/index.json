@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "music-sidejob01-20261202-m3",
+   "title": "부업 1편 음악 후보 · 🎵3 Pixel Peeker Polka - faster",
+   "kind": "video",
+   "video": "music-sidejob01-20261202-m3/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "음악 후보 3/3: Pixel Peeker Polka - faster (CC BY 4.0) · 영상에 섞어 넣은 판",
+   "created": "2026-12-01T14:30:40+09:00",
+   "v": 1796103040
+  },
+  {
    "id": "music-sidejob01-20261202-m2",
    "title": "부업 1편 음악 후보 · 🎵2 Fuzzball Parade",
    "kind": "video",
@@ -4349,5 +4360,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T14:30:31+09:00"
+ "updated": "2026-12-01T14:30:40+09:00"
 }
