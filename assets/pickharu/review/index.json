@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "huxley-monchhichi-kakao-teaser",
+   "title": "헉슬리×몬치치 카카오 선물 예고 릴스",
+   "kind": "video",
+   "video": "huxley-monchhichi-kakao-teaser/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "카카오 배너 직접 확인한 사실만, 세트 4종 가격, 캘린더 조건은 종료일·재고 미표기",
+   "created": "2026-12-01T10:17:10+09:00",
+   "v": 1796087830
+  },
+  {
    "id": "sbux-kitty-2nd-md-teaser",
    "title": "스타벅스 2차 MD 예고 릴스",
    "kind": "video",
@@ -4234,5 +4245,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T10:16:50+09:00"
+ "updated": "2026-12-01T10:17:10+09:00"
 }
