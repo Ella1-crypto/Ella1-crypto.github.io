@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "huxley-monchhichi-kakao-teaser-v4",
+   "title": "헉슬리×몬치치 카카오 선물 예고 릴스 (v4, 03 교차검수 반영)",
+   "kind": "video",
+   "video": "huxley-monchhichi-kakao-teaser-v4/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "본문: 다섯 가지 중 네 가지 추림+핸드크림30ml 단품 언급, 배송 '다섯 상품 다'로 확대, 38000원 17%할인 표기, '모로칸 가드너' 띄어쓰기 수정(영상·카드 자체는 변경 없음)",
+   "created": "2026-12-01T10:58:38+09:00",
+   "v": 1796090318
+  },
+  {
    "id": "huxley-monchhichi-kakao-teaser-v3",
    "title": "헉슬리×몬치치 카카오 선물 예고 릴스 (v3, 본문 교차검수 반영)",
    "kind": "video",
@@ -4278,5 +4289,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T10:53:58+09:00"
+ "updated": "2026-12-01T10:58:38+09:00"
 }
