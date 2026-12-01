@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-sbux-kitty-teaser-20261201-v2",
+   "title": "스타벅스 키티 2차 MD 예고 릴스(실측 박스+폰트 확정)",
+   "kind": "video",
+   "video": "rl-sbux-kitty-teaser-20261201-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "1·5장 실측 박스 반영, 5장 제목 흰 글자+진한 그림자, 메모 x680 하드라인 준수+기울임, 폰트 확정 전면 반영",
+   "created": "2026-12-01T17:18:39+09:00",
+   "v": 1796113119
+  },
+  {
    "id": "cards-sbux-kitty-teaser-20261201",
    "title": "스타벅스 키티 2차 MD 예고 — 카드(실측 박스+폰트 확정 반영)",
    "kind": "cards",
@@ -17,17 +28,6 @@
    "changes": "통합센터 LAYOUT_BOXES.md 실측 좌표로 1·5장 재배치, 폰트 확정(제목 지마켓산스/본문·태그 Pretendard-Bold), 6장 날짜 추가",
    "created": "2026-12-01T17:18:28+09:00",
    "v": 1796113108
-  },
-  {
-   "id": "rl-sbux-kitty-teaser-20261201-v2",
-   "title": "스타벅스 키티 2차 MD 예고 릴스(v6-fix)",
-   "kind": "video",
-   "video": "rl-sbux-kitty-teaser-20261201-v2/reel.mp4",
-   "fps": 30,
-   "state": "검수 중",
-   "changes": "1장 라벨 경계 걸침, 5장 메모 밖 삐져나옴·제목 저대비 세 건 수정, 한눈에 보기 부제 추가",
-   "created": "2026-12-01T17:09:48+09:00",
-   "v": 1796112588
   },
   {
    "id": "cards-jaetech01-20261203",
@@ -4526,5 +4526,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T17:18:28+09:00"
+ "updated": "2026-12-01T17:18:39+09:00"
 }
