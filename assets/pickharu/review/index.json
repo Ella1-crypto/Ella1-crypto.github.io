@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "sidejob01-color-green",
+   "title": "부업 1편 색 시안 - 지금 초록(비교용)",
+   "kind": "video",
+   "video": "sidejob01-color-green/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "비교용: 지금 쓰는 초록 #1F9D6B 그대로",
+   "created": "2026-12-01T15:34:34+09:00",
+   "v": 1796106874
+  },
+  {
    "id": "sidejob01-color-amber",
    "title": "부업 1편 색 시안 - 앰버+로즈",
    "kind": "video",
@@ -4415,5 +4426,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T15:34:30+09:00"
+ "updated": "2026-12-01T15:34:34+09:00"
 }
