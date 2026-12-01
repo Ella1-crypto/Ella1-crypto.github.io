@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "music-aitip06-20261201-m2",
+   "title": "AI노하우 6편 음악 후보 · 🎵2 Fuzzball Parade",
+   "kind": "video",
+   "video": "music-aitip06-20261201-m2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "음악 후보 2/3: Fuzzball Parade (CC BY 4.0) · 영상에 섞어 넣은 판",
+   "created": "2026-12-01T14:29:57+09:00",
+   "v": 1796102997
+  },
+  {
    "id": "music-aitip06-20261201-m1",
    "title": "AI노하우 6편 음악 후보 · 🎵1 Sneaky Snitch",
    "kind": "video",
@@ -4305,5 +4316,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T14:29:46+09:00"
+ "updated": "2026-12-01T14:29:57+09:00"
 }
