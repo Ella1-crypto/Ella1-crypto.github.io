@@ -2,30 +2,29 @@
  "items": [
   {
    "id": "cards-sbux-kitty-teaser-20261201",
-   "title": "키티 2차 MD 예고 - 장면별 스틸(5장)",
+   "title": "키티 2차 MD 예고 - 캐러셀 카드 4장(릴스 원본)",
    "kind": "cards",
    "images": [
-    "cards-sbux-kitty-teaser-20261201/01.jpg",
-    "cards-sbux-kitty-teaser-20261201/02.jpg",
-    "cards-sbux-kitty-teaser-20261201/03.jpg",
-    "cards-sbux-kitty-teaser-20261201/04.jpg",
-    "cards-sbux-kitty-teaser-20261201/05.jpg"
+    "cards-sbux-kitty-teaser-20261201/01.png",
+    "cards-sbux-kitty-teaser-20261201/02.png",
+    "cards-sbux-kitty-teaser-20261201/03.png",
+    "cards-sbux-kitty-teaser-20261201/04.png"
    ],
    "state": "검수 중",
-   "changes": "릴스 5장면 각각의 대표 스틸(훅/리본/시각/채널/끝)",
-   "created": "2026-12-01T16:02:33+09:00",
-   "v": 1796108553
+   "changes": "이 4장이 그대로 릴스 장면이 됨(카드=릴스 재료)",
+   "created": "2026-12-01T16:07:28+09:00",
+   "v": 1796108848
   },
   {
    "id": "rl-sbux-kitty-teaser-20261201-v2",
-   "title": "키티 2차 MD 예고 - 오브제 파스텔 콜라주(새 판)",
+   "title": "키티 2차 MD 예고 - 카드 4장 넘김판(희야 피드백 반영)",
    "kind": "video",
    "video": "rl-sbux-kitty-teaser-20261201-v2/reel.mp4",
    "fps": 30,
    "state": "검수 중",
-   "changes": "낡은 캡션·타이포 판 반려 → 오브제 콜라주로 전면 교체. 공식 인스타(12/1 확인) 기준 오전7시·온라인7곳·초록리본 반영",
-   "created": "2026-12-01T16:02:33+09:00",
-   "v": 1796108553
+   "changes": "손글씨→고딕(지마켓산스), 가짜테이프→투명테이프, 글씨 크게+아래로, 캐러셀 카드 4장을 그대로 넘겨 릴스로 제작",
+   "created": "2026-12-01T16:07:28+09:00",
+   "v": 1796108848
   },
   {
    "id": "cards-jaetech01-20261203",
@@ -4524,5 +4523,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T16:02:33+09:00"
+ "updated": "2026-12-01T16:07:28+09:00"
 }
