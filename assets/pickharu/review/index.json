@@ -2,14 +2,14 @@
  "items": [
   {
    "id": "huxley-monchhichi-kakao-teaser-v4",
-   "title": "헉슬리×몬치치 선물 릴스 (실사진+TTS+음악)",
+   "title": "헉슬리×몬치치 선물 릴스 (TTS·전환 빠르게, 음악 교체)",
    "kind": "video",
    "video": "huxley-monchhichi-kakao-teaser-v4/reel.mp4",
    "fps": 30,
    "state": "검수 중",
-   "changes": "타이포 전용 → 실제 공식 사진(공식몰·카카오)으로 전면 교체, TTS 내레이션+Deck the Halls B 배경음악 추가, 몬치치 인형=촬영소품/캘린더=실제 증정 구분, 증정품 비매품 안내",
-   "created": "2026-12-01T11:57:31+09:00",
-   "v": 1796093851
+   "changes": "0초 음악 Deck the Halls B→Jingle Bells 교체, TTS +15%→+30%, 장면전환 0.35s→0.18s, 장면 길이도 단축(가격·증정조건 읽히는 시간은 유지: 38,000원 약 3.5초 노출). 실사진·studio 양식·인형=소품/증정=캘린더 구분은 그대로",
+   "created": "2026-12-01T12:28:01+09:00",
+   "v": 1796095681
   },
   {
    "id": "huxley-monchhichi-kakao-teaser-v3",
@@ -4289,5 +4289,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T11:57:31+09:00"
+ "updated": "2026-12-01T12:28:01+09:00"
 }
