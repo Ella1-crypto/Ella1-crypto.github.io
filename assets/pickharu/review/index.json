@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "huxley-monchhichi-v4-review",
+   "title": "헉슬리×몬치치 릴스 r2 — 확정·12/2 15:30 예약",
+   "kind": "video",
+   "video": "huxley-monchhichi-v4-review/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "희야 확정(12/2 13:48) → 큐 rl-huxley-monchhichi-r2-20261202, 12/2(수) 15:30 자동 게시. 음악 Jingle Bells Disco(Oshi, Meta 사운드 컬렉션) 영상에 섞음. 올라간 뒤 앱에서 AI 정보 켜기",
+   "created": "2026-12-02T14:00:07+09:00",
+   "v": 1796187607
+  },
+  {
    "id": "ganadi-postoffice-reel",
    "title": "가나디 우체국 릴스 v5 (6장 접시 정렬)",
    "kind": "video",
@@ -34,24 +45,6 @@
     "why": "진행 안 함",
     "at": "2026-12-02T13:50:02+09:00"
    }
-  },
-  {
-   "id": "huxley-monchhichi-v4-review",
-   "title": "헉슬리×몬치치 릴스 검수 시안 v4 · 1장 수정 (예약 안 함)",
-   "kind": "video",
-   "video": "huxley-monchhichi-v4-review/reel.mp4",
-   "fps": 30,
-   "state": "준비 요청",
-   "changes": "1장: 동그라미 친 빈 네모칸 3개 지움(자리는 같은 체크 무늬로 채움), 「홀리데이 에디션」을 제목 바로 아래로 올림, 글씨(제목 54→66, 홀리데이 48→56)와 네모칸 크기 키움. 1장 배경은 아직 GPT 키티 없는 판 오기 전 임시. 음악 Jingle Bells Disco (Instrumental) · Oshi(메타 사운드 컬렉션), 장 넘김 박자 맞춤, 22.6초. 2~7장 확정본 그대로. 게시·예약 안 함.",
-   "created": "2026-12-02T10:19:42+09:00",
-   "v": 1796174382,
-   "wish_at": "2026-12-02T12:30:00+09:00",
-   "requested": "2026-12-02T10:52+09:00",
-   "requested_publish_mode": "auto",
-   "needs": [
-    "게시 준비 확인(상품 링크·옵션 및 게시 방식)",
-    "완성 캡션"
-   ]
   },
   {
    "id": "rl-sbux-kitty-teaser-20261201-v2",
@@ -4615,5 +4608,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-02T13:52:56+09:00"
+ "updated": "2026-12-02T14:00:07+09:00"
 }
