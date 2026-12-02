@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "ganadi-postoffice-feed",
+   "title": "가나디 우체국 피드 7장 판 (예약 안 함)",
+   "kind": "cards",
+   "images": [
+    "ganadi-postoffice-feed/01.png",
+    "ganadi-postoffice-feed/02.png",
+    "ganadi-postoffice-feed/03.png",
+    "ganadi-postoffice-feed/04.png",
+    "ganadi-postoffice-feed/05.png",
+    "ganadi-postoffice-feed/06.png",
+    "ganadi-postoffice-feed/07.png"
+   ],
+   "state": "검수 중",
+   "changes": "행사 7판 콜라주를 따뜻한 핑크로. 공식 키비주얼·MD 리스트 칸을 줄여서만 씀. 「지금 예약 가능」 없음, 가챠 가격·종수 없음, [광고] 없음. 릴스는 이 판 확인 뒤 만들어요. 게시·예약 안 함.",
+   "created": "2026-12-02T10:50:52+09:00",
+   "v": 1796176252
+  },
+  {
    "id": "huxley-monchhichi-v4-review",
    "title": "헉슬리×몬치치 릴스 검수 시안 v4 · 1장 수정 (예약 안 함)",
    "kind": "video",
@@ -4561,5 +4579,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-02T10:19:42+09:00"
+ "updated": "2026-12-02T10:50:52+09:00"
 }
