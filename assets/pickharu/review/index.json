@@ -118,10 +118,16 @@
    "kind": "video",
    "video": "jaetech01-color-indigo/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "취소",
    "changes": "비교용: AI노하우와 같은 인디고 — 단, 실제 카드5장·릴스는 D4(노랑)로 렌더해 둔 상태라 다름",
    "created": "2026-12-01T15:34:41+09:00",
-   "v": 1796106881
+   "v": 1796106881,
+   "stop_requested_at": "2026-12-02T09:45:54+09:00",
+   "stop_reason": "사용자 진행 안 함",
+   "archived": {
+    "why": "진행 안 함",
+    "at": "2026-12-02T09:45:54+09:00"
+   }
   },
   {
    "id": "jaetech01-color-emerald",
