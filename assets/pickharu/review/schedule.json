@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T09:46+09:00",
+ "generated": "2026-12-02T10:52+09:00",
  "channel": "인스타그램 @pick.haru.daily",
  "slots": [
   "09:00",
@@ -727,10 +727,26 @@
   }
  ],
  "items": {
-  "huxley-monchhichi-v4-review": {
+  "ganadi-postoffice-feed": {
    "queue_id": "",
    "kind": "릴스",
    "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "huxley-monchhichi-v4-review": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "auto",
    "status": "",
    "publish_at": "",
    "caption": "",
@@ -1911,6 +1927,15 @@
    "approved": true,
    "type": "보류",
    "post_id": ""
+  },
+  {
+   "at": "2026-12-02T12:30+09:00",
+   "title": "헉슬리×몬치치 릴스 검수 시안 v4 · 1장 수정 (예약 안 함)",
+   "kind": "릴스",
+   "status": "준비 요청",
+   "auto": false,
+   "approved": false,
+   "type": "희망"
   },
   {
    "at": "2026-12-02T18:30+09:00",
