@@ -2354,5 +2354,31 @@
   "post_id": "18096035387675937",
   "published_at": "2026-12-01T20:40+09:00",
   "reply_error": "링크 댓글 실패: HTTP 400: Fatal — 본문은 올라감, 댓글만 직접 달기"
+ },
+ {
+  "id": "kakao-20261202-huxley-monchhichi",
+  "kind": "카카오",
+  "account": "pick.haru__1",
+  "label": "헉슬리 × 몬치치 카카오 선물하기 다섯 가지 (12/2)",
+  "text": "몬치치 선물, 파는 데마다 따라오는 게 달라 🎁\n\n연말 선물 고르다 보면\n핸드크림은 이미 있을 것 같고\n너무 큰 건 부담스럽잖아\n\n헉슬리×몬치치는 카카오 선물하기에\n다섯 가지가 올라와 있어\n핸드크림·핸드워시·캔들, 그리고 듀오 두 가지\n\n파우치나 핸드 타올이 상품마다 다르게 붙어\n향을 잘 모르겠으면 핸드크림 듀오가 편해\n두 개 향을 각각 고를 수 있거든\n\n기획전 배너엔 헉슬리 5만원 이상 사면\n몬치치 2027년 캘린더를 준다고 적혀 있어 📅\n\n값은 18,000원부터 38,000원까지야\n(12월 2일 확인, 바뀔 수 있어)\n\n스치니들은 파우치랑 핸드 타올 중에 뭐가 더 끌려?",
+  "reply": "[광고] 카카오 선물하기\n이 포스팅은 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공 받습니다.\n\n지금 선물하세요, 몬치치 핸드 크림 30ml (파우치 증정)\n👉 https://gift-link.kakao.com/c/gj5TLpuu",
+  "images": [
+   "assets/pickharu/huxley-monchhichi-20261202.jpg"
+  ],
+  "publish_at": "2026-12-02T19:40+09:00",
+  "status": "예약",
+  "approved_by": "희야 2026-12-02 「오늘로 올려」 (본글·첫 댓글 전문과 카드 4장을 채팅에서 보고 승인, 12/3 제안 자리를 오늘로 바꿈)",
+  "approved_at": "2026-12-02T09:41:52+09:00",
+  "note": "희야가 「다섯 가지 그대로」 선택. 이미지 카드 4장(hux_v4_04 확정본) 한 장. 카카오 값·캘린더 배너 12/2 09:40 재확인. 화·목·토 규칙과 달리 수요일은 희야 지시.",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "kakao-20261202-huxley-monchhichi",
+   "at": "2026-12-02T09:41:52+09:00",
+   "via": "chat",
+   "source_message_id": "56235c9c-c2a7-4f01-a64d-abd9e9580338",
+   "approval_quote": "오늘로 올려",
+   "reviewed_content_hash": "755388e9ca9bdde610e5e5d63b90d9f4bc58b1a9ac1fe0a8ff8da600c86e1c13"
+  },
+  "approved_content_hash": "755388e9ca9bdde610e5e5d63b90d9f4bc58b1a9ac1fe0a8ff8da600c86e1c13"
  }
 ]
