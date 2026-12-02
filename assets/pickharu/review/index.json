@@ -211,10 +211,16 @@
    "kind": "video",
    "video": "sidejob01-color-amber/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "취소",
    "changes": "통합센터 제안: 초록→앰버(#F59E0B)+로즈(#F43F5E), 재테크와 구분용",
    "created": "2026-12-01T15:34:30+09:00",
-   "v": 1796106870
+   "v": 1796106870,
+   "stop_requested_at": "2026-12-02T13:50:27+09:00",
+   "stop_reason": "사용자 진행 안 함",
+   "archived": {
+    "why": "진행 안 함",
+    "at": "2026-12-02T13:50:27+09:00"
+   }
   },
   {
    "id": "jaetech01-savings-ratio",
