@@ -2,14 +2,14 @@
  "items": [
   {
    "id": "ganadi-postoffice-reel",
-   "title": "가나디 우체국 릴스 검수본 v1 (예약 안 함)",
+   "title": "가나디 우체국 릴스 검수본 v2 (예약 안 함)",
    "kind": "video",
    "video": "ganadi-postoffice-reel/reel.mp4",
    "fps": 30,
    "state": "검수 중",
-   "changes": "피드 판 그대로 9:16 재배치(1장은 그림 키움). TTS는 장에 적힌 내용만, 23.1초 -11.5 LUFS, 장 넘김 박자 맞춤. 음악은 오늘 받아 둔 메타 곡 Jingle Bells Disco (Instrumental)·Oshi 임시(헉슬리와 같은 곡이라 바꿀 수 있음). 게시·예약 안 함.",
-   "created": "2026-12-02T10:58:38+09:00",
-   "v": 1796176718
+   "changes": "음악을 메타 사운드 컬렉션 Golden Flowers · Bloom(Electronic, Fast, 보컬 없음, 흥겨운)으로 바꿈(헉슬리 곡 뺌). 장 사이 무음 0.53~0.66초 → 약 0.33초, 장 넘김은 반 박자(146bpm)에 맞춤, 말끝 잘림 없음. 날짜 장 3.9초·끝 장 3.1초. 23.1 → 21.2초, -11.4 LUFS. v1은 파일로 보존. 게시·예약 안 함.",
+   "created": "2026-12-02T11:07:19+09:00",
+   "v": 1796177239
   },
   {
    "id": "ganadi-postoffice-feed",
@@ -4597,5 +4597,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-02T10:58:38+09:00"
+ "updated": "2026-12-02T11:07:19+09:00"
 }
