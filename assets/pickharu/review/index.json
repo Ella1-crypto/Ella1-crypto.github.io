@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "ganadi-postoffice-reel",
+   "title": "가나디 우체국 릴스 검수본 v1 (예약 안 함)",
+   "kind": "video",
+   "video": "ganadi-postoffice-reel/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "피드 판 그대로 9:16 재배치(1장은 그림 키움). TTS는 장에 적힌 내용만, 23.1초 -11.5 LUFS, 장 넘김 박자 맞춤. 음악은 오늘 받아 둔 메타 곡 Jingle Bells Disco (Instrumental)·Oshi 임시(헉슬리와 같은 곡이라 바꿀 수 있음). 게시·예약 안 함.",
+   "created": "2026-12-02T10:58:38+09:00",
+   "v": 1796176718
+  },
+  {
    "id": "ganadi-postoffice-feed",
    "title": "가나디 우체국 피드 7장 판 (예약 안 함)",
    "kind": "cards",
@@ -4586,5 +4597,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-02T10:50:52+09:00"
+ "updated": "2026-12-02T10:58:38+09:00"
 }
