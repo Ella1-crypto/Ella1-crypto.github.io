@@ -2,20 +2,16 @@
  "items": [
   {
    "id": "chiikawa-yongsan-xmas-board",
-   "title": "치이카와샵 용산 — 피치 6장 (피드 4:5)",
+   "title": "치이카와샵 용산 — 표지 다시 (치이카와 하나 크게)",
    "kind": "cards",
    "images": [
     "chiikawa-yongsan-xmas-board/01.png",
-    "chiikawa-yongsan-xmas-board/02.png",
-    "chiikawa-yongsan-xmas-board/03.png",
-    "chiikawa-yongsan-xmas-board/04.png",
-    "chiikawa-yongsan-xmas-board/05.png",
-    "chiikawa-yongsan-xmas-board/06.png"
+    "chiikawa-yongsan-xmas-board/02.png"
    ],
    "state": "검수 중",
-   "changes": "희야 피치 확정 → 2~6장 같은 계열. 빨강 묻힘은 색 대신 흰 테두리 14→20px·그림자 진하게. 2장 입고 목록 6종(ITEMS만 바꾸면 14종). 가격 없음. 게시·예약 아님",
-   "created": "2026-12-02T21:14:08+09:00",
-   "v": 1796213648
+   "changes": "희야 「첫 판에는 치이카와 큰거 하나만」 → kiramekko 크리스마스 치이카와(빨간 곰 후드) 하나만 가운데 크게, 흰 테두리 24px. 다른 상품·별 펜던트는 표지에서 뺌(2장 입고 목록으로). 피치·글 띠 세 줄 그대로. 2~6장은 표지 확인 뒤. 게시·예약 아님",
+   "created": "2026-12-02T21:16:06+09:00",
+   "v": 1796213766
   },
   {
    "id": "chiikawa-yongsan-xmas-reel",
@@ -4636,5 +4632,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-02T21:14:08+09:00"
+ "updated": "2026-12-02T21:16:06+09:00"
 }
