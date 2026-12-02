@@ -17,10 +17,16 @@
    "kind": "video",
    "video": "rl-sbux-kitty-teaser-20261201-v2/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "취소",
    "changes": "1~5장 AI 그림 상품을 공식 사진으로 교체, 그림자·테두리로 얹힌 느낌, 6·7장/글 전부 그대로",
    "created": "2026-12-01T18:02:33+09:00",
-   "v": 1796115753
+   "v": 1796115753,
+   "stop_requested_at": "2026-12-02T09:44:43+09:00",
+   "stop_reason": "사용자 진행 안 함",
+   "archived": {
+    "why": "진행 안 함",
+    "at": "2026-12-02T09:44:43+09:00"
+   }
   },
   {
    "id": "cards-sbux-kitty-teaser-20261201",
