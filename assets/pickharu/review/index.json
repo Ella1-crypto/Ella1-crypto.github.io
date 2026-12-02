@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "chiikawa-yongsan-xmas-reel",
+   "title": "치이카와샵 용산 릴스 v3 (14종·가격 없음)",
+   "kind": "video",
+   "video": "chiikawa-yongsan-xmas-reel/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "희야 「14종 넣어서 잘 배치 / 가격은 빼고」 → 2장 크리스마스 굿즈 6종, 3장 옷 4종·퍼 아이템 4종(2×2 두 묶음, 칸마다 공식 상품명). 7장·28.6초·-11.4 LUFS, Sugarplum Dancefloor. 표지 확정판. 가격 없음, [광고] 없음. 게시·예약 아님",
+   "created": "2026-12-02T21:32:45+09:00",
+   "v": 1796214765
+  },
+  {
    "id": "chiikawa-yongsan-xmas-board",
    "title": "치이카와샵 용산 — 6장 (확정 표지 + 상품 모음)",
    "kind": "cards",
@@ -16,17 +27,6 @@
    "changes": "1장 확정 표지, 2장 입고 6종 누끼 모음으로 교체. 나머지 그대로. 게시·예약 아님",
    "created": "2026-12-02T21:27:51+09:00",
    "v": 1796214471
-  },
-  {
-   "id": "chiikawa-yongsan-xmas-reel",
-   "title": "치이카와샵 용산 크리스마스 릴스 v2 (확정 표지)",
-   "kind": "video",
-   "video": "chiikawa-yongsan-xmas-reel/reel.mp4",
-   "fps": 30,
-   "state": "검수 중",
-   "changes": "1장 = 희야 확정 표지(kiramekko 치이카와 하나), 2장 = 입고 6종 누끼 모음. 3~6장·TTS·Sugarplum Dancefloor·22.8초·-11.4 LUFS 그대로. 6종·가격 없음, [광고] 없음. 게시·예약 아님",
-   "created": "2026-12-02T21:27:40+09:00",
-   "v": 1796214460
   },
   {
    "id": "huxley-monchhichi-v4-review",
@@ -4636,5 +4636,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-02T21:27:51+09:00"
+ "updated": "2026-12-02T21:32:45+09:00"
 }
