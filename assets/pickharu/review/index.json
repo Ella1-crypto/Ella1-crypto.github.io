@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "id": "chiikawa-yongsan-xmas-board",
+   "title": "치이카와샵 용산 크리스마스 — 판 1장(표지) 먼저",
+   "kind": "cards",
+   "images": [
+    "chiikawa-yongsan-xmas-board/01.png",
+    "chiikawa-yongsan-xmas-board/02.png"
+   ],
+   "state": "검수 중",
+   "changes": "공식 입고 리스트 6종 누끼(색·모양 그대로, 가격표 뺌) + 크리스마스 그린 체크 판. 피드 4:5와 릴스 9:16. 판 확인 뒤 나머지 장·릴스 제작. 게시·예약 아님",
+   "created": "2026-12-02T20:11:03+09:00",
+   "v": 1796209863
+  },
+  {
    "id": "huxley-monchhichi-v4-review",
    "title": "헉슬리×몬치치 릴스 r2 — 확정·12/2 15:30 예약",
    "kind": "video",
@@ -4608,5 +4621,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-02T14:00:07+09:00"
+ "updated": "2026-12-02T20:11:03+09:00"
 }
