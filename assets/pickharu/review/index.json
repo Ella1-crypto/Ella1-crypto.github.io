@@ -24,10 +24,16 @@
     "ganadi-postoffice-feed/06.png",
     "ganadi-postoffice-feed/07.png"
    ],
-   "state": "검수 중",
+   "state": "취소",
    "changes": "행사 7판 콜라주를 따뜻한 핑크로. 공식 키비주얼·MD 리스트 칸을 줄여서만 씀. 「지금 예약 가능」 없음, 가챠 가격·종수 없음, [광고] 없음. 릴스는 이 판 확인 뒤 만들어요. 게시·예약 안 함.",
    "created": "2026-12-02T10:50:52+09:00",
-   "v": 1796176252
+   "v": 1796176252,
+   "stop_requested_at": "2026-12-02T13:50:02+09:00",
+   "stop_reason": "사용자 진행 안 함",
+   "archived": {
+    "why": "진행 안 함",
+    "at": "2026-12-02T13:50:02+09:00"
+   }
   },
   {
    "id": "huxley-monchhichi-v4-review",
