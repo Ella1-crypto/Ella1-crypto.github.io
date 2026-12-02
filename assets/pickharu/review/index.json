@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "chiikawa-yongsan-xmas-reel",
+   "title": "치이카와샵 용산 크리스마스 릴스 v1 (피치·6장)",
+   "kind": "video",
+   "video": "chiikawa-yongsan-xmas-reel/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "피치 확정판 6장 넘기는 릴스 22.8초, TTS(장 내용만), 음악 Sugarplum Dancefloor·Oshi(Meta 사운드 컬렉션, 새 곡), -11.4 LUFS. 입고 6종·가격 없음. 비제휴 [광고] 없음, CTA 지금 예약하세요. 게시·예약 아님",
+   "created": "2026-12-02T21:13:55+09:00",
+   "v": 1796213635
+  },
+  {
    "id": "chiikawa-yongsan-xmas-board",
    "title": "치이카와샵 용산 표지 — 파스텔 3안 (A 라벤더·B 베이비블루·C 피치)",
    "kind": "cards",
@@ -4623,5 +4634,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-02T20:51:55+09:00"
+ "updated": "2026-12-02T21:13:55+09:00"
 }
