@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:52+09:00",
+ "generated": "2026-12-02T12:29+09:00",
  "channel": "인스타그램 @pick.haru.daily",
  "slots": [
   "09:00",
@@ -15,12 +15,6 @@
  "gap_min": 30,
  "days": {
   "2026-12-02": [
-   {
-    "t": "12:30",
-    "free": true,
-    "by": "",
-    "ids": []
-   },
    {
     "t": "15:30",
     "free": true,
@@ -727,6 +721,22 @@
   }
  ],
  "items": {
+  "ganadi-postoffice-reel": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
   "ganadi-postoffice-feed": {
    "queue_id": "",
    "kind": "릴스",
@@ -821,22 +831,6 @@
    "music": {
     "state": "음악 확인 필요",
     "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "sidejob01-color-green": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "무음",
-    "note": "음악이 없어요 — sync --render-music 으로 미리보기를 만들 수 있어요"
    }
   },
   "sidejob01-color-amber": {
