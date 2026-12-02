@@ -807,22 +807,6 @@
     "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
    }
   },
-  "jaetech01-color-emerald": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "무음",
-    "note": "음악이 없어요 — sync --render-music 으로 미리보기를 만들 수 있어요"
-   }
-  },
   "sidejob01-color-green": {
    "queue_id": "",
    "kind": "릴스",

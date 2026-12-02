@@ -135,10 +135,16 @@
    "kind": "video",
    "video": "jaetech01-color-emerald/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "취소",
    "changes": "통합센터 제안: 에메랄드 #10B981, AI노하우 인디고와 구분용",
    "created": "2026-12-01T15:34:37+09:00",
-   "v": 1796106877
+   "v": 1796106877,
+   "stop_requested_at": "2026-12-02T09:46:29+09:00",
+   "stop_reason": "사용자 진행 안 함",
+   "archived": {
+    "why": "진행 안 함",
+    "at": "2026-12-02T09:46:29+09:00"
+   }
   },
   {
    "id": "sidejob01-color-green",
