@@ -4805,7 +4805,9 @@
    "license": "Meta Sound Collection",
    "video_md5": "b1eb09539620f19e739d922da0cc9459"
   },
-  "music": "Jingle Bells Disco (Instrumental) · Oshi (Meta 사운드 컬렉션, 영상에 섞음)",
+  "music": {
+   "top": "Jingle Bells Disco (Instrumental) · Oshi — Meta 사운드 컬렉션, 영상에 이미 섞음(자동 게시라 앱에서 음악 추가 X)"
+  },
   "memo": "배경 판이 AI 생성 이미지라 올라간 뒤 인스타 앱에서 「AI 정보」 켜기.",
   "note": "r2 = 1장 빈 띠 제거·홀리데이 띠 위로·글씨 키움 + TTS + Meta 사운드 컬렉션 곡. 캡션은 ig_caption_draft.txt(12/1 23:17, 인포크 130~132 실재 확인 12/2 13:5x, FACTS 정정 반영: 캔들 제주·도서산간 배송불가, 올리브영 몬치치 옵션 일시품절). 첫 댓글 비움. 옛 칸 rl-huxley-monchhichi-20261202(보류)는 그대로. 1장 배경은 GPT 키티 없는 판 오면 교체 예정이었으나 희야가 r2로 확정."
  }
