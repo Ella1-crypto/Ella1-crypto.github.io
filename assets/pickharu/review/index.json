@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "huxley-monchhichi-v4-review",
+   "title": "헉슬리×몬치치 릴스 검수 시안 v4 (예약 안 함)",
+   "kind": "video",
+   "video": "huxley-monchhichi-v4-review/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "1장 배경은 GPT 키티 없는 판 오기 전 임시예요. 2~7장은 확정본 그대로(md5 확인). 빠른 장 넘김 14.8초, 음악·내레이션 없음(무음). 게시·예약 안 함.",
+   "created": "2026-12-02T09:42:42+09:00",
+   "v": 1796172162
+  },
+  {
    "id": "rl-sbux-kitty-teaser-20261201-v2",
    "title": "스타벅스 키티 2차 MD 예고 릴스(제미나이+공식사진 교체)",
    "kind": "video",
@@ -4526,5 +4537,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-01T18:02:33+09:00"
+ "updated": "2026-12-02T09:42:42+09:00"
 }
