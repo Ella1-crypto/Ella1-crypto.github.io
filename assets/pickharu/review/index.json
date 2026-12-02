@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "chiikawa-yongsan-xmas-reel",
+   "title": "치이카와샵 용산 크리스마스 릴스 v2 (확정 표지)",
+   "kind": "video",
+   "video": "chiikawa-yongsan-xmas-reel/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "1장 = 희야 확정 표지(kiramekko 치이카와 하나), 2장 = 입고 6종 누끼 모음. 3~6장·TTS·Sugarplum Dancefloor·22.8초·-11.4 LUFS 그대로. 6종·가격 없음, [광고] 없음. 게시·예약 아님",
+   "created": "2026-12-02T21:27:40+09:00",
+   "v": 1796214460
+  },
+  {
    "id": "chiikawa-yongsan-xmas-board",
    "title": "치이카와샵 용산 — 표지 다시 (치이카와 하나 크게)",
    "kind": "cards",
@@ -12,17 +23,6 @@
    "changes": "희야 「첫 판에는 치이카와 큰거 하나만」 → kiramekko 크리스마스 치이카와(빨간 곰 후드) 하나만 가운데 크게, 흰 테두리 24px. 다른 상품·별 펜던트는 표지에서 뺌(2장 입고 목록으로). 피치·글 띠 세 줄 그대로. 2~6장은 표지 확인 뒤. 게시·예약 아님",
    "created": "2026-12-02T21:16:06+09:00",
    "v": 1796213766
-  },
-  {
-   "id": "chiikawa-yongsan-xmas-reel",
-   "title": "치이카와샵 용산 크리스마스 릴스 v1 (피치·6장)",
-   "kind": "video",
-   "video": "chiikawa-yongsan-xmas-reel/reel.mp4",
-   "fps": 30,
-   "state": "검수 중",
-   "changes": "피치 확정판 6장 넘기는 릴스 22.8초, TTS(장 내용만), 음악 Sugarplum Dancefloor·Oshi(Meta 사운드 컬렉션, 새 곡), -11.4 LUFS. 입고 6종·가격 없음. 비제휴 [광고] 없음, CTA 지금 예약하세요. 게시·예약 아님",
-   "created": "2026-12-02T21:13:55+09:00",
-   "v": 1796213635
   },
   {
    "id": "huxley-monchhichi-v4-review",
@@ -4632,5 +4632,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-02T21:16:06+09:00"
+ "updated": "2026-12-02T21:27:40+09:00"
 }
