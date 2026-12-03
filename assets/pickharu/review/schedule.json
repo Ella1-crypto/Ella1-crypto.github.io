@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:50+09:00",
+ "generated": "2026-12-03T20:42+09:00",
  "channel": "인스타그램 @pick.haru.daily",
  "slots": [
   "09:00",
@@ -14,81 +14,7 @@
  "open": "09:00~23:00",
  "gap_min": 30,
  "days": {
-  "2026-12-02": [
-   {
-    "t": "15:30",
-    "free": true,
-    "by": "",
-    "ids": []
-   },
-   {
-    "t": "18:00",
-    "free": true,
-    "by": "",
-    "ids": []
-   },
-   {
-    "t": "18:30",
-    "free": true,
-    "by": "",
-    "ids": []
-   },
-   {
-    "t": "20:30",
-    "free": true,
-    "by": "",
-    "ids": []
-   },
-   {
-    "t": "21:30",
-    "free": true,
-    "by": "",
-    "ids": []
-   }
-  ],
   "2026-12-03": [
-   {
-    "t": "09:00",
-    "free": true,
-    "by": "",
-    "ids": []
-   },
-   {
-    "t": "10:00",
-    "free": true,
-    "by": "",
-    "ids": []
-   },
-   {
-    "t": "12:30",
-    "free": true,
-    "by": "",
-    "ids": []
-   },
-   {
-    "t": "15:30",
-    "free": true,
-    "by": "",
-    "ids": []
-   },
-   {
-    "t": "18:00",
-    "free": true,
-    "by": "",
-    "ids": []
-   },
-   {
-    "t": "18:30",
-    "free": true,
-    "by": "",
-    "ids": []
-   },
-   {
-    "t": "20:30",
-    "free": true,
-    "by": "",
-    "ids": []
-   },
    {
     "t": "21:30",
     "free": true,
@@ -695,26 +621,88 @@
     "by": "",
     "ids": []
    }
+  ],
+  "2026-12-16": [
+   {
+    "t": "09:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "10:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "12:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "15:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "20:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
   ]
  },
  "busy": [
   {
-   "id": "rl-sidejob01-20261202",
-   "at": "2026-12-02T18:30+09:00",
-   "status": "보류",
-   "label": "부업 시작 10분 1편 릴스",
-   "hold": true
-  },
-  {
-   "id": "rl-jaetech01-20261203",
-   "at": "2026-12-03T18:30+09:00",
-   "status": "보류",
-   "label": "재테크 10분 1편 릴스",
-   "hold": true
+   "id": "rl-ganadi-postoffice-v6-20261203",
+   "at": "2026-12-03T21:00+09:00",
+   "status": "예약",
+   "label": "가나디 우체국 팝업 사전예약 안내 릴스 v6 (12/3 21:00)",
+   "hold": false
   }
  ],
  "items": {
   "ganadi-postoffice-reel": {
+   "queue_id": "rl-ganadi-postoffice-v6-20261203",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-03T21:00+09:00",
+   "caption": "가나디 우체국, 팝업 날짜보다\n예약 날짜부터 저장해요 💌\n\n📍 더현대 서울 B1 아이코닉존\n🗓 12/15(화)~12/31(목)\n🎟 1차 예약 12/4(금) 오후 7시\n    → 12/15~20 입장분\n🎟 2차 예약 12/11(금) 오후 7시\n\n사전예약은 30분 단위 회차예요.\n회차별로 ID 1개당 1회 예약할 수 있고,\n예약자 본인만 입장해요(신분증 확인).\n\n공식 안내에 나온 예약 주소예요.\nhttps://booking.naver.com/booking/6/bizes/1442920\n오픈하면 행사명과 입장 날짜를\n꼭 확인하고 예약해 주세요.\n\n굿즈 가격은 운영사가 공개한\nMD 리스트 이미지 기준이에요.\n실제 제품·판매 여부·재고는\n현장에서 달라질 수 있어요.\n\n저장해 두고 4일 저녁 7시에 꺼내 보세요.\n같이 갈 친구한테 공유해 주세요 💌\n\n#가나디 #가나디우체국 #더현대서울 #가나디팝업 #가나디굿즈",
+   "comment": "사진·정보: 운영사 HNF 공식 채널\n예약 안내 https://x.com/HNFCorpOfficial/status/2126176099331949014\nMD 리스트 1 https://x.com/HNFCorpOfficial/status/2125409139010547828\nMD 리스트 2 https://x.com/HNFCorpOfficial/status/2125409385077788987",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "74a8f8b14b10",
+   "music": {
+    "state": "적용됨",
+    "title": "",
+    "artist": "",
+    "license": "",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "chiikawa-yongsan-xmas-board": {
    "queue_id": "",
    "kind": "릴스",
    "publish_mode": "direct",
@@ -726,24 +714,8 @@
    "copy_status": "검수 초안 · 예약 전",
    "ch": "",
    "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "huxley-monchhichi-v4-review": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "auto",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
    }
   },
   "cards-jaetech01-20261203": {
@@ -810,22 +782,6 @@
     "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
    }
   },
-  "jaetech01-savings-ratio": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
   "rl-sidejob01-20261202": {
    "queue_id": "",
    "kind": "릴스",
@@ -843,150 +799,6 @@
    }
   },
   "rl-aitip06-20261201": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "music-jaetech01-20261203-m1": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "music-sidejob01-20261202-m1": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "music-jaetech01-20261203-m3": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "music-jaetech01-20261203-m2": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "music-sidejob01-20261202-m3": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "music-sidejob01-20261202-m2": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "music-aitip06-20261201-m3": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "music-aitip06-20261201-m2": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "music-aitip06-20261201-m1": {
    "queue_id": "",
    "kind": "릴스",
    "publish_mode": "direct",
@@ -1034,150 +846,6 @@
     "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
    }
   },
-  "huxley-monchhichi-kakao-teaser-v4": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "huxley-monchhichi-kakao-teaser-v3": {
-   "queue_id": "rl-huxley-monchhichi-20261202",
-   "kind": "릴스",
-   "publish_mode": "auto",
-   "status": "보류",
-   "publish_at": "2026-12-02T12:30+09:00",
-   "caption": "헉슬리 × 몬치치, 카카오 선물하기에서 봤어요 🎁\n\n5만원 이상 담으면 몬치치 2027년 캘린더를 같이 줘요 (카카오 선물하기 페이지 배너 직접 확인, 12/1)\n\n기획전엔 다섯 가지가 올라와 있어요. 선물로 고르기 좋은 네 가지만 추려볼게요\n① 핸드워시+핸드타월 25,000원 — 가볍게\n② 퍼퓸캔들+파우치 20,800원 — 향 취향대로\n③ 퍼퓸 핸드크림 듀오+파우치 28,000원(정가 30,000원) — 모로칸 가드너·코튼헤이즈 중에서 향 골라 담는 구성\n④ 핸드크림&워시 듀오+파우치 38,000원(정상 46,000원, 17%) — 제대로\n\n핸드 크림 30ml 단품(파우치 증정)도 18,000원에 있어요\n\n다섯 상품 다 배송 기본 무료고, 제주·도서산간만 3,000원이에요\n\n캘린더 증정이 언제까지인지, 재고가 얼마나 남았는지는 이번에 확인한 범위에서는 찾지 못했어요. 담기 전에 배너를 한 번 확인해 보세요\n\n이 네 개 중에 뭐 고르실 거예요? 💬\n\n#헉슬리 #몬치치 #카카오선물하기 #선물추천 #크리스마스선물",
-   "comment": "📌 출처: 카카오 선물하기 헉슬리 기획전 페이지 직접 확인(12/1, 03 재확인). 캘린더 증정 조건은 배너 기준이고, 종료일·재고는 이번 확인 범위에서 못 찾았어요. 구매 링크는 준비되는 대로 따로 안내할게요.",
-   "editable": true,
-   "copy_status": "큐 연결됨",
-   "ch": "e252260f60f0",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "huxley-monchhichi-kakao-teaser-v2": {
-   "queue_id": "rl-huxley-monchhichi-20261202",
-   "kind": "릴스",
-   "publish_mode": "auto",
-   "status": "보류",
-   "publish_at": "2026-12-02T12:30+09:00",
-   "caption": "헉슬리 × 몬치치, 카카오 선물하기에서 봤어요 🎁\n\n5만원 이상 담으면 몬치치 2027년 캘린더를 같이 줘요 (카카오 선물하기 페이지 배너 직접 확인, 12/1)\n\n기획전엔 다섯 가지가 올라와 있어요. 선물로 고르기 좋은 네 가지만 추려볼게요\n① 핸드워시+핸드타월 25,000원 — 가볍게\n② 퍼퓸캔들+파우치 20,800원 — 향 취향대로\n③ 퍼퓸 핸드크림 듀오+파우치 28,000원(정가 30,000원) — 모로칸 가드너·코튼헤이즈 중에서 향 골라 담는 구성\n④ 핸드크림&워시 듀오+파우치 38,000원(정상 46,000원, 17%) — 제대로\n\n핸드 크림 30ml 단품(파우치 증정)도 18,000원에 있어요\n\n다섯 상품 다 배송 기본 무료고, 제주·도서산간만 3,000원이에요\n\n캘린더 증정이 언제까지인지, 재고가 얼마나 남았는지는 이번에 확인한 범위에서는 찾지 못했어요. 담기 전에 배너를 한 번 확인해 보세요\n\n이 네 개 중에 뭐 고르실 거예요? 💬\n\n#헉슬리 #몬치치 #카카오선물하기 #선물추천 #크리스마스선물",
-   "comment": "📌 출처: 카카오 선물하기 헉슬리 기획전 페이지 직접 확인(12/1, 03 재확인). 캘린더 증정 조건은 배너 기준이고, 종료일·재고는 이번 확인 범위에서 못 찾았어요. 구매 링크는 준비되는 대로 따로 안내할게요.",
-   "editable": true,
-   "copy_status": "큐 연결됨",
-   "ch": "e252260f60f0",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "sbux-kitty-2nd-md-teaser-v2": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "huxley-monchhichi-kakao-teaser": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "sbux-kitty-2nd-md-teaser": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "jaetech01-fixed-cost": {
-   "queue_id": "rl-jaetech01-20261203",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "보류",
-   "publish_at": "2026-12-03T18:30+09:00",
-   "caption": "지출 정리, 10분이면 돼요 💰\n\n고정비 → 변동비 → 비정기,\n세 칸으로 나눠 적으면 흐름이 보여요.\n줄일 땐 변동비 말고 고정비부터.\n변동비부터 줄이면 매달 또 참아야 하고,\n고정비 한 칸 줄이면 다음 달부터 그냥 줄어요.\n\n이번 달 고정비 한 칸만 저장해 두세요.\n\n#재테크 #재테크10분 #가계부 #지출관리 #고정비",
-   "comment": "출처: 희야가 정리한 일반적인 가계지출 분류법(고정비·변동비·비정기). 특정 통계·서비스명 인용 없음.",
-   "editable": true,
-   "copy_status": "큐 연결됨",
-   "ch": "6b537f5e7a96",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "sidejob01-three-boxes": {
-   "queue_id": "rl-sidejob01-20261202",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "보류",
-   "publish_at": "2026-12-02T18:30+09:00",
-   "caption": "부업, 뭐부터 할지 모르겠다면 💡\n\n시간 → 기술 → 비용,\n세 칸만 적어보면 하나로 좁혀져요.\n시간 적고 기술 있으면 가진 기술 파는 쪽,\n시간 있고 기술 없으면 손으로 하는 것부터,\n비용 0원이면 지금 가진 물건·계정으로요.\n\n적은 세 가지 DM으로 보내 주시면\n어느 쪽인지 같이 봐 드릴게요.\n\n#부업 #부업시작 #부업추천 #직장인부업 #재테크",
-   "comment": "출처: 희야가 정리한 일반적인 부업 선택 체크리스트(시간·기술·비용 세 가지). 특정 플랫폼·서비스명·통계 인용 없음.",
-   "editable": true,
-   "copy_status": "큐 연결됨",
-   "ch": "2a70b71f4f8c",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
-  "aitip06-ai-answer-check": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-   }
-  },
   "mj-core08-tts": {
    "queue_id": "rl-mj-core08-20261130",
    "kind": "릴스",
@@ -1195,22 +863,6 @@
     "artist": "Kevin MacLeod",
     "license": "CC BY 4.0",
     "note": "큐에 등록된 곡이 영상에 섞여 있어요"
-   }
-  },
-  "mj-core08-change": {
-   "queue_id": "",
-   "kind": "릴스",
-   "publish_mode": "direct",
-   "status": "",
-   "publish_at": "",
-   "caption": "",
-   "comment": "",
-   "editable": false,
-   "copy_status": "검수 초안 · 예약 전",
-   "ch": "",
-   "music": {
-    "state": "음악 확인 필요",
-    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
    }
   },
   "pf-20261125-7-reel-v4": {
@@ -1874,23 +1526,23 @@
  },
  "reservations": [
   {
-   "at": "2026-12-02T18:30+09:00",
-   "title": "부업 시작 10분 1편 릴스",
+   "at": "2026-12-03T15:30+09:00",
+   "title": "치이카와샵 용산 크리스마스 입고 릴스 v3 (12/3)",
    "kind": "릴스",
-   "status": "보류",
-   "auto": false,
+   "status": "올림",
+   "auto": true,
    "approved": true,
-   "type": "보류",
-   "post_id": ""
+   "type": "올림",
+   "post_id": "18094344302503493"
   },
   {
-   "at": "2026-12-03T18:30+09:00",
-   "title": "재테크 10분 1편 릴스",
+   "at": "2026-12-03T21:00+09:00",
+   "title": "가나디 우체국 팝업 사전예약 안내 릴스 v6 (12/3 21:00)",
    "kind": "릴스",
-   "status": "보류",
-   "auto": false,
+   "status": "예약",
+   "auto": true,
    "approved": true,
-   "type": "보류",
+   "type": "예약",
    "post_id": ""
   }
  ]
