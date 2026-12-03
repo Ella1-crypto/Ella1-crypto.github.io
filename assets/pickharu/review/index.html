@@ -282,7 +282,8 @@ function superseded(o){
   return allItems.some(n=>n.id!==o.id&&reviewFamily(n)===family&&
     (version(n)>version(o)||(version(n)===version(o)&&(n.created||"")>(o.created||""))));
 }
-const isArc=o=>["확정","취소","반려"].includes(o.state)||!!o.replaced_by||!!o.archived||superseded(o)||/음악 후보/.test(o.title||"");
+const isPublished=o=>!!(sched&&sched.items&&sched.items[o.id]&&sched.items[o.id].queue_id&&sched.items[o.id].status==="올림");
+const isArc=o=>["확정","취소","반려"].includes(o.state)||!!o.replaced_by||!!o.archived||superseded(o)||isPublished(o)||/음악 후보/.test(o.title||"");
 function arcTag(o){ return o.archived?(o.archived.why==="게시완료"?"[게시완료] ":"[대체됨] "):(o.state?"["+o.state+"] ":""); }
 function fillPick(){
   const want=new URLSearchParams(location.search).get("item");
