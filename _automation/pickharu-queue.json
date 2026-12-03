@@ -2383,5 +2383,34 @@
   "post_id": "18294463087292180",
   "published_at": "2026-12-02T19:40+09:00",
   "reply_id": "17917026408473945"
+ },
+ {
+  "id": "info-20261204-ganadi-postoffice",
+  "kind": "정보",
+  "account": "pick.haru__1",
+  "label": "가나디 우체국 사전예약 안내 (12/4 1차 19시 전)",
+  "text": "가나디 우체국, 팝업 날짜보다\n예약 날짜부터 저장해 둬 💌\n\n📍 더현대 서울 B1 아이코닉존\n🗓 12/15(화)~12/31(목)\n🎟 1차 예약 12/4(금) 오후 7시\n→ 12/15~20 입장분\n🎟 2차 예약 12/11(금) 오후 7시\n\n사전예약은 30분 단위 회차야\n회차별로 ID 1개당 1회 예약할 수 있고\n예약자 본인만 들어가 (신분증 확인)\n\n예약 주소는 첫 댓글에 둘게\n저장해 두고 오늘 저녁 7시에 꺼내 봐 🎟",
+  "reply": "공식 안내에 나온 네이버 예약 주소야 💌\nhttps://booking.naver.com/booking/6/bizes/1442920\n\n1차 예약은 오늘(12/4) 저녁 7시에 여기서 열려\n열리면 행사명이랑 입장 날짜 꼭 확인하고 눌러\n\n출처·사진: 운영사 HNF 공식 채널\nhttps://x.com/HNFCorpOfficial/status/2126176099331949014",
+  "images": [
+   "assets/pickharu/ganadi-postoffice-20261204-01.png",
+   "assets/pickharu/ganadi-postoffice-20261204-02.png"
+  ],
+  "publish_at": "2026-12-04T08:30+09:00",
+  "expires_at": "2026-12-04T18:50+09:00",
+  "status": "예약",
+  "approved_by": "희야 2026-12-03 21:09 「스레드도 올려주고」 (통합센터 (3) 채팅, 가나디 릴스 21:01 게시 직후 지시. 통합센터 (3)이 06에 전달)",
+  "approved_at": "2026-12-03T21:09:12+09:00",
+  "approval_source": "통합센터 (3) 채팅 jsonl 793546d3-464b-4134-8e07-5db54b805378 · message uuid c1e469fa-713a-4dca-8b78-61e8f162249c",
+  "note": "인스타 릴스(12/3 21:01) 캡션 caption_v6_queue.txt와 같은 사실만, 희야가 뺀 「12/2 확인 때 회차 없음」 두 줄 제외. 굿즈 가격 문단은 이미지에 굿즈가 없어 뺌. 제휴 링크 없음, 첫 댓글 링크 2개(네이버 예약·HNF 예약 안내 X). 이미지 = 검수 폴더 01·02 그대로 복사(바이트 동일). 1차 예약 오픈(12/4 19:00) 전 게시라 expires 18:50. 06 작성.",
+  "approved_content_hash": "7ebf725be3a4e1d8dd980480d67712859418f59295efaec4f725f224742a9760",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261204-ganadi-postoffice",
+   "at": "2026-12-03T21:09:12+09:00",
+   "via": "chat",
+   "source_message_id": "c1e469fa-713a-4dca-8b78-61e8f162249c",
+   "approval_quote": "스레드도 올려주고",
+   "reviewed_content_hash": "7ebf725be3a4e1d8dd980480d67712859418f59295efaec4f725f224742a9760"
+  }
  }
 ]
