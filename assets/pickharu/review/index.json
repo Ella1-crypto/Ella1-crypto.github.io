@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "ganadi-postoffice-reel",
+   "title": "가나디 우체국 릴스 v6 — 대사·캡션 교정(양식 그대로)",
+   "kind": "video",
+   "video": "ganadi-postoffice-reel/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "6장 대사에 「십이월」 추가(숫자 그대로), 캡션 「12월 2일 오전에 확인해 봤을 땐」으로. 카드·전환·음악은 v5 그대로. 645프레임 전수·오디오 검수 통과",
+   "created": "2026-12-03T10:32:58+09:00",
+   "v": 1796261578
+  },
+  {
    "id": "chiikawa-yongsan-xmas-reel",
    "title": "치이카와샵 용산 릴스 v3 — 확정, 12/3 15:30 자동 예약",
    "kind": "video",
@@ -39,17 +50,6 @@
    "changes": "희야 확정(12/2 13:48) → 큐 rl-huxley-monchhichi-r2-20261202, 12/2(수) 15:30 자동 게시. 음악 Jingle Bells Disco(Oshi, Meta 사운드 컬렉션) 영상에 섞음. 올라간 뒤 앱에서 AI 정보 켜기",
    "created": "2026-12-02T14:00:07+09:00",
    "v": 1796187607
-  },
-  {
-   "id": "ganadi-postoffice-reel",
-   "title": "가나디 우체국 릴스 v5 (6장 접시 정렬)",
-   "kind": "video",
-   "video": "ganadi-postoffice-reel/reel.mp4",
-   "fps": 30,
-   "state": "검수 중",
-   "changes": "6장만 수정: 글 묶음을 접시 오목한 안쪽 실측 중심축(x512)에 맞춤(v4는 x605로 93px 오른쪽), 장소 두 줄 행간 정리, 날짜 두 줄로 나눠 접시 가장자리에서 띄움(글씨 크기 그대로). 나머지 장·음악·음성·전환 그대로. 게시·예약 아님",
-   "created": "2026-12-02T13:52:56+09:00",
-   "v": 1796187176
   },
   {
    "id": "ganadi-postoffice-feed",
@@ -4637,5 +4637,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-03T10:19:26+09:00"
+ "updated": "2026-12-03T10:32:58+09:00"
 }
