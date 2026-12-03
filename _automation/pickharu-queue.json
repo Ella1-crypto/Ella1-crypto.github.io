@@ -2397,7 +2397,7 @@
   ],
   "publish_at": "2026-12-04T08:30+09:00",
   "expires_at": "2026-12-04T18:50+09:00",
-  "status": "올리는 중",
+  "status": "올림",
   "approved_by": "희야 2026-12-03 21:09 「스레드도 올려주고」 (통합센터 (3) 채팅, 가나디 릴스 21:01 게시 직후 지시. 통합센터 (3)이 06에 전달)",
   "approved_at": "2026-12-03T21:09:12+09:00",
   "approval_source": "통합센터 (3) 채팅 jsonl 793546d3-464b-4134-8e07-5db54b805378 · message uuid c1e469fa-713a-4dca-8b78-61e8f162249c",
@@ -2411,6 +2411,9 @@
    "source_message_id": "c1e469fa-713a-4dca-8b78-61e8f162249c",
    "approval_quote": "스레드도 올려주고",
    "reviewed_content_hash": "7ebf725be3a4e1d8dd980480d67712859418f59295efaec4f725f224742a9760"
-  }
+  },
+  "post_id": "17926752372223589",
+  "published_at": "2026-12-04T08:30+09:00",
+  "reply_id": "18122557811599815"
  }
 ]
