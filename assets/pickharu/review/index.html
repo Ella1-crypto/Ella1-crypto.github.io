@@ -264,7 +264,25 @@ function renderPanel(){
   $("#cpMusicCtl").hidden=!(m&&m.state==="미리보기"&&m.video);
   $("#cpAsOf").textContent=it&&it.ch?"캡션 지문 "+it.ch+" — 보낸 뒤 캡션이 바뀌면 예약하지 않고 다시 확인을 요청해요":"";
 }
-const isArc=o=>["확정","취소","반려"].includes(o.state)||!!o.replaced_by||!!o.archived;
+// Same work: keep only the newest revision in the review picker; files/notes remain accessible.
+function reviewFamily(o){
+  const id=o.id||"", kind=o.kind||"video";
+  const aliases={
+    "jaetech01-savings-ratio":"jaetech01", "jaetech01-fixed-cost":"jaetech01", "rl-jaetech01-20261203":"jaetech01",
+    "sidejob01-three-boxes":"sidejob01", "rl-sidejob01-20261202":"sidejob01",
+    "aitip06-ai-answer-check":"aitip06", "rl-aitip06-20261201":"aitip06",
+    "mj-core08-change":"mj-core08", "mj-core08-tts":"mj-core08"
+  };
+  if(aliases[id]) return kind+":"+aliases[id];
+  const m=id.match(/^(.+)-v(\d+)$/);
+  return kind+":"+(o.review_group||(m?m[1]:id));
+}
+function superseded(o){
+  const family=reviewFamily(o), version=x=>Number(((x.id||"").match(/-v(\d+)$/)||[])[1]||0);
+  return allItems.some(n=>n.id!==o.id&&reviewFamily(n)===family&&
+    (version(n)>version(o)||(version(n)===version(o)&&(n.created||"")>(o.created||""))));
+}
+const isArc=o=>["확정","취소","반려"].includes(o.state)||!!o.replaced_by||!!o.archived||superseded(o)||/음악 후보/.test(o.title||"");
 function arcTag(o){ return o.archived?(o.archived.why==="게시완료"?"[게시완료] ":"[대체됨] "):(o.state?"["+o.state+"] ":""); }
 function fillPick(){
   const want=new URLSearchParams(location.search).get("item");
