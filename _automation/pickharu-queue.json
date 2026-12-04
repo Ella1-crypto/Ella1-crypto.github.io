@@ -2415,5 +2415,33 @@
   "post_id": "17926752372223589",
   "published_at": "2026-12-04T08:30+09:00",
   "reply_id": "18122557811599815"
+ },
+ {
+  "id": "info-20261204-lottecinema-goods",
+  "kind": "정보",
+  "account": "pick.haru__1",
+  "label": "롯데시네마 12/4 굿즈 먼작귀 피규어 vs 담곰이 키링",
+  "text": "영화 보고 나오는 길에\n멜론 든 치이카와랑 눈 마주칠 수도 있어 🍈\n\n롯데시네마 12/4 굿즈 두 개\n먼작귀 vs 담곰이\n\n🍈 먼작귀 플로킹 랜덤 피규어\n가르마·치이카와·토끼·해달 4종\n4종 중 1개가 랜덤으로 들어 있어\n파는 영화관 98곳\n\n🐻 담곰이 플로킹 키링\n담곰이·퍼그·두더지고로케 3종\n가방에 다는 보들보들 키링\n파는 영화관은 29곳이라 훨씬 적어\n\n둘 다 12/4부터 1/31까지\n할인 쿠폰은 못 써\n영화관별 한정수량이라 일찍 끝날 수 있고\n지점마다 시작일·품목이 달라서\n가기 전에 그 영화관에 꼭 물어봐 🎟\n\n온라인 스마트스토어 주소는 첫 댓글에 둘게\n스치니들은 피규어파야 키링파야?",
+  "reply": "롯데시네마 공식 스마트스토어\n먼작귀 플로킹 랜덤 피규어\nhttps://brand.naver.com/lottecinema/products/13920034638\n\n담곰이 플로킹 키링\nhttps://brand.naver.com/lottecinema/products/13920026672\n\n판매 영화관·유의사항 (출처·사진: 롯데시네마 공식 이벤트)\nhttps://www.lottecinema.co.kr/NLCHS/Event/EventTemplateInfo?eventId=201010050526070",
+  "images": [
+   "assets/pickharu/lottecinema-goods-20261204.jpg"
+  ],
+  "publish_at": "2026-12-04T20:30+09:00",
+  "expires_at": "2027-01-31T21:00+09:00",
+  "status": "예약",
+  "approved_by": "희야 2026-12-04 14:50 「넘귀엽다 그냥 큐에 올려」 (통합센터 (3) 채팅, 초안 본문·첫 댓글·누끼 이미지를 본 직후. 통합센터 (3)이 06에 전달) · 호칭 규칙에 맞춰 마지막 줄 '너는'→'스치니들은' 수정(통합센터 (3) 확인)",
+  "approved_at": "2026-12-04T14:50:39+09:00",
+  "approval_source": "통합센터 (3) 채팅 jsonl 793546d3-464b-4134-8e07-5db54b805378 · message uuid 124a68db-031b-4d49-ae8d-1ad1794c6cda",
+  "note": "초안 스레드-롯시먼작귀담곰-초안.md 그대로. 근거 studio/jobs/20261204-lottecinema-goods/FACTS.md(공식 이벤트 201010050526070·071). 가격 미확인이라 안 넣음. 첫 댓글 링크 3개(롯데시네마 공식 스마트스토어 2 + 공식 이벤트 출처), 비제휴라 [광고] 없음. 스마트스토어 도착 페이지는 06이 열어 보지 못함(brand.naver.com 브라우저 차단). 이미지 = 누끼 한 장 그대로 복사. 판매 종료 1/31에 맞춰 expires. 06 작성.",
+  "approved_content_hash": "639e8a3163d26ed170d39732539d2fb1088c877f29cfff794da833623828f60e",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261204-lottecinema-goods",
+   "at": "2026-12-04T14:50:39+09:00",
+   "via": "chat",
+   "source_message_id": "124a68db-031b-4d49-ae8d-1ad1794c6cda",
+   "approval_quote": "넘귀엽다 그냥 큐에 올려",
+   "reviewed_content_hash": "639e8a3163d26ed170d39732539d2fb1088c877f29cfff794da833623828f60e"
+  }
  }
 ]
