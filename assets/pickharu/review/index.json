@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-sidejob01-scene-20261203f",
+   "title": "부업 시작 1편 릴스 · 🎵 Bubbly 섞음 · 12/8 18:30 auto 예약 (16.6초)",
+   "kind": "video",
+   "video": "rl-sidejob01-scene-20261203f/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "희야 12/7 확정: 탠저린 f판 그대로 + 메타 사운드 컬렉션 「Bubbly · cloud cover」 ducking, −11.1 LUFS. 큐 rl-sidejob01-20261202 auto, 12/8 18:30.",
+   "created": "2026-12-07T09:59:08+09:00",
+   "v": 1796605148
+  },
+  {
    "id": "rl-aitip06-scene-20261203b",
    "title": "AI노하우 6편 릴스 · 🎵 Elevator To Space 섞음 · 12/7 18:30 auto 예약 (14.1초)",
    "kind": "video",
@@ -49,17 +60,6 @@
     "ref": "ig-yearend-practical01",
     "at": "2026-12-06"
    }
-  },
-  {
-   "id": "rl-sidejob01-scene-20261203f",
-   "title": "부업 시작 1편 장면 재구성 · 탠저린 색 판 f (글씨 깨짐 고침, 16.6초)",
-   "kind": "video",
-   "video": "rl-sidejob01-scene-20261203f/reel.mp4",
-   "fps": 30,
-   "state": "검수 중",
-   "changes": "2초 쪽지 「뭐부터…」의 말줄임표가 Jua 폰트에 없어 □로 나오던 것 → 「뭐부터...」로. 새 글리프 검사기(glyph_check.py)로 세 편 전부 검사: AI6·재테크1은 없는 글자 없음, 부업1만 이 한 글자. 그 외는 e와 같음(탠저린·흰 폰·끝 장 겹침 제거). 큐 교체·예약은 안 함.",
-   "created": "2026-12-04T15:05:01+09:00",
-   "v": 1796364301
   },
   {
    "id": "rl-sidejob01-scene-20261203e",
@@ -5303,5 +5303,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-07T09:59:02+09:00"
+ "updated": "2026-12-07T09:59:08+09:00"
 }
