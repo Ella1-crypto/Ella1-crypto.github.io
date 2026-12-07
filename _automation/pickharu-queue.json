@@ -2476,5 +2476,33 @@
    "reviewed_content_hash": "5713e413d1c8501d697359bd3c4b3176ecea087d6d0b8b87528bb7a04499c41b"
   },
   "approved_content_hash": "5713e413d1c8501d697359bd3c4b3176ecea087d6d0b8b87528bb7a04499c41b"
+ },
+ {
+  "id": "info-20261207-mounjaro-china-check3",
+  "kind": "정보",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "label": "중국 마운자로 구매 전 확인 3가지 (블로그 짝)",
+  "text": "중국 마운자로 후기 읽다가\n숫자가 하나로 안 모였다면 🧐\n\n헷갈리기 쉬운 세 가지를\n공식 안내랑 후기값으로 나눠 봤어\n\n① 약값 324위안\n한 매장 가격표를 적은 개인 후기값이야\n지금 판매가도, 확정 결제액도 아니야\n\n② 알리페이 수수료 3%\n해외 발급 카드를 연결해 결제하면\n1회 200위안 이하는 면제, 넘으면 결제액 전체에 3%\n200위안 넘는 부분에만 붙는 게 아니야\n카드사 해외결제 수수료는 따로야\n\n③ 추적코드(药品追溯码)\n생산·유통 정보를 보는 확인 수단이야\n한 번 조회했다고 정품 확정도 아니고\n기록이 여러 번이라고 가품 단정도 아니야\n\n전문의약품이라 처방과 현지 규정이 먼저야\n스치니들은 셋 중에 뭐가 제일 헷갈렸어?",
+  "reply": "출처: 해외 발급 카드 알리페이 결제 안내 (아멕스 FAQ, 11/26 확인)\nhttps://www.americanexpress.com/content/dam/amex/en-ca/customer-service/Updated_EN_CA_AlipayFAQs.pdf\n\n후기값·공식 안내 구분표랑 추적코드 설명은 블로그에\nhttps://blog.naver.com/goghibli/224499437072\n\n나라별 비용을 같은 기준으로 보는 계산기도 있어\nhttps://heeya-calc.pages.dev/mounjaro/\n내 숫자로 저장하고 싶으면 블로그 「일본 여행 예산 엑셀 나눔」 글 참고\n\n가격·규정은 바뀔 수 있어서 공식 안내를 꼭 다시 봐",
+  "images": [
+   "assets/pickharu/info-20261207-mounjaro-china-check3.png"
+  ],
+  "publish_at": "2026-12-07T21:30+09:00",
+  "status": "예약",
+  "note": "블로그 짝 스레드(THREADS-BLOG-CATCHUP-20261207-R1). 사실은 blog_design/posts/20261204_mounjaro-china-check3/FACTS.md·paste.txt만(324위안=개인 후기값, 200위안 초과 시 결제액 전체 3%, 추적코드는 확인 수단, 옌타이 공고 처방 필요). 계산기 링크는 첫 댓글(calc-link-everywhere), 엑셀 글은 링크 한도(3개) 때문에 이름만. 제휴 링크 없음. 18:55 올영 어워즈 글과 겹치지 않게 21:30. 이미지=블로그 썸네일.",
+  "approved_by": "희야 2026-12-07 09:50 「스레드에고 안올라간거같던데 / 블로그랑 대조해보고 올려」 (통합센터 (3) 채팅. 통합센터 지시 THREADS-BLOG-CATCHUP-20261207-R1: 블로그 대조 뒤 빠진 글 작성·예약까지 승인)",
+  "approval_source": "통합센터 (3) 채팅 jsonl 793546d3-464b-4134-8e07-5db54b805378 · message uuid d83f6eca-86a1-4dc2-a522-d54418937a0b",
+  "approved_at": "2026-12-07T09:50:49+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261207-mounjaro-china-check3",
+   "at": "2026-12-07T09:50:49+09:00",
+   "via": "chat",
+   "source_message_id": "d83f6eca-86a1-4dc2-a522-d54418937a0b",
+   "approval_quote": "스레드에고 안올라간거같던데\n블로그랑 대조해보고 올려",
+   "reviewed_content_hash": "4bb8f90e84bad73c8ff8bba09094f4a9793cf15e07874cfcec562af1761d65f1"
+  },
+  "approved_content_hash": "4bb8f90e84bad73c8ff8bba09094f4a9793cf15e07874cfcec562af1761d65f1"
  }
 ]
