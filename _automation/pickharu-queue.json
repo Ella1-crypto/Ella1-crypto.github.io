@@ -2509,20 +2509,29 @@
   "id": "info-20261207-akarachi-chiikawa-camera",
   "kind": "정보",
   "text": "하치와레 얼굴을 똑 떼면 그 아래에 카메라 렌즈가 있어 📸\n아카라치 먼작귀 미니 카메라가 12/7 카카오톡 선물하기에서 먼저 공개됐어. 분홍 치이카와, 하늘색 가르마, 노란 토끼 중에 고르는 3종이야.\n\n사진도 영상도 찍을 수 있고, 사진을 먼작귀 포토 프레임 28종으로 꾸밀 수 있대. 선물용이면 받는 사람이 제일 좋아하는 캐릭터부터 슬쩍 물어봐 💌",
-  "reply": "제품 구성과 사진 https://www.fntoday.co.kr/news/articleView.html?idxno=403617\n카카오톡 선물하기에서 ‘먼작귀 미니 카메라’로 검색하면 돼.\n카카오톡 선물하기 공식 기획전 https://kko.to/tRKSv19H9M",
+  "reply": "제품 구성과 사진 https://www.fntoday.co.kr/news/articleView.html?idxno=403617\n카카오톡 선물하기에서 ‘먼작귀 미니 카메라’로 검색하면 돼.\n카카오톡 선물하기 상품 보기 https://kko.to/WV4npxKSMH",
   "expires_at": "2026-12-07T23:59+09:00",
   "publish_at": "2026-12-07T17:55+09:00",
   "status": "예약",
   "review_approval": {
    "via": "chat",
-   "at": "2026-12-07T16:23:35+09:00",
+   "at": "2026-12-07T17:04:48+09:00",
    "decision": "final_approve",
    "draft_id": "info-20261207-akarachi-chiikawa-camera",
-   "source_message_id": "msg_01a24f60-f352-73c0-a01d-8bfca37bf76e",
-   "approval_quote": "카메라는 오늘 선공개니까 먼저, 해피밀은 10일 출시 전에 pick.haru__1 스레드 큐에 올려줘.",
-   "reviewed_content_hash": "ff2f06610957c33e0d8ce257086f52e95a48e355ef9b63f62587a14506dabb03"
+   "source_message_id": "msg_01a24f88-b20e-7520-b420-fb7a73686471",
+   "approval_quote": "카카오톡선물하기 링크로 바꿔줘",
+   "reviewed_content_hash": "7bfb3383151eca37eef8e2d6841ec1f7c5baeb6af7c3c2d31582fb81b50a2c96",
+   "prior_schedule_approval": {
+    "via": "chat",
+    "at": "2026-12-07T16:23:35+09:00",
+    "decision": "final_approve",
+    "draft_id": "info-20261207-akarachi-chiikawa-camera",
+    "source_message_id": "msg_01a24f60-f352-73c0-a01d-8bfca37bf76e",
+    "approval_quote": "카메라는 오늘 선공개니까 먼저, 해피밀은 10일 출시 전에 pick.haru__1 스레드 큐에 올려줘.",
+    "reviewed_content_hash": "ff2f06610957c33e0d8ce257086f52e95a48e355ef9b63f62587a14506dabb03"
+   }
   },
-  "approved_content_hash": "ff2f06610957c33e0d8ce257086f52e95a48e355ef9b63f62587a14506dabb03",
+  "approved_content_hash": "7bfb3383151eca37eef8e2d6841ec1f7c5baeb6af7c3c2d31582fb81b50a2c96",
   "account": "pick.haru__1"
  },
  {
