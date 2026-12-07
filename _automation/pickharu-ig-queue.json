@@ -5180,22 +5180,36 @@
   ],
   "status": "예약",
   "story_image": "assets/pickharu/ig/ig-yt17-clean-20261212/story.jpg",
-  "comment": "📌 출처: 소득세법 제59조의4(특별세액공제)·같은 법 시행령 제118조의5(의료비 범위) 원문 · 2026년 11월 19일 확인"
+  "comment": "📌 출처: 소득세법 제59조의4(특별세액공제)·같은 법 시행령 제118조의5(의료비 범위) 원문 · 2026년 11월 19일 확인",
+  "auto": true,
+  "label": "연말정산 17탄 · 의료비 세액공제",
+  "yearend_tan": 17,
+  "approved_by": "희야 12/7(통합센터 전달): 「인스타 연말정산 빠진건 다시 순서대로 올리고」 「연말정산이랑 연말정산 실전이랑 다른거잖아」 (IG-YEAREND-TAN-CATCHUP-20261207-R1)",
+  "approved_at": "2026-12-07T12:00+09:00",
+  "approval_source": "통합센터 전달(희야 채팅 원문)",
+  "note": "스레드 17탄(jt-20261127) 원문·첫 댓글 범위. 16탄 판. 12/12 20:30, 10분 뒤 릴스(음악 auto)."
  },
  {
-  "id": "ig-ig-yearend-practical07",
+  "id": "ig-yearend-practical07",
   "publish_at": "2026-12-14T12:30+09:00",
   "caption": "중소기업 다니는데 소득세 감면,\n신청은 하셨나요? 💼\n\n청년(근로계약일 기준 15~34세,\n군 복무 최대 6년은 빼고)이\n2026년 12월 31일까지 대상 업종의\n중소기업에 취업했고 임원·일용근로자 등\n제외 대상이 아니면, 최초 취업일부터\n5년이 되는 날이 속한 달의 말일까지\n소득세의 90%를 감면받아요.\n1년에 200만 원까지예요.\n60세 이상·장애인·경력단절 근로자는\n3년이 되는 날이 속한 달의 말일까지\n70%를 감면받아요.\n\n방법은 회사에 '중소기업 취업자\n소득세 감면신청서'를 내는 거예요.\n취업한 달의 다음 달 말일까지가 기한이고,\n퇴직했다면 주소지 세무서에 신청할 수 있어요.\n기한을 넘긴 재직자는 회사 담당자에게\n확인하세요.\n\n가정 예시로, 청년 대상자의 산출세액이\n150만 원이라면 135만 원이 줄어\n15만 원이 남아요.\n(감면만 놓고 단순 계산한 숫자예요)\n\n오늘은 회사 담당자에게\n감면신청서가 접수됐는지 물어보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #중소기업취업자감면 #청년소득세감면 #세액감면",
   "images": [
-   "assets/pickharu/ig/ig-ig-yearend-practical07/01.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical07/02.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical07/03.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical07/04.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical07/05.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical07/06.jpg"
+   "assets/pickharu/ig/ig-yearend-practical07/01.jpg",
+   "assets/pickharu/ig/ig-yearend-practical07/02.jpg",
+   "assets/pickharu/ig/ig-yearend-practical07/03.jpg",
+   "assets/pickharu/ig/ig-yearend-practical07/04.jpg",
+   "assets/pickharu/ig/ig-yearend-practical07/05.jpg",
+   "assets/pickharu/ig/ig-yearend-practical07/06.jpg"
   ],
   "status": "예약",
-  "story_image": "assets/pickharu/ig/ig-ig-yearend-practical07/story.jpg",
-  "comment": "2026년 귀속 기준 · 조세특례제한법 제30조(중소기업 취업자에 대한 소득세 감면), 같은 법 시행령 제27조(대상·제외·업종·신청 기한). 2026-12-07 원문 확인. 신청 기한을 넘긴 재직자의 사후 절차는 회사 담당자에게 확인하세요.\nhttps://www.law.go.kr/법령/조세특례제한법/제30조"
+  "story_image": "assets/pickharu/ig/ig-yearend-practical07/story.jpg",
+  "comment": "2026년 귀속 기준 · 조세특례제한법 제30조(중소기업 취업자에 대한 소득세 감면), 같은 법 시행령 제27조(대상·제외·업종·신청 기한). 2026-12-07 원문 확인. 신청 기한을 넘긴 재직자의 사후 절차는 회사 담당자에게 확인하세요.\nhttps://www.law.go.kr/법령/조세특례제한법/제30조",
+  "auto": true,
+  "label": "연말정산 실전 7편 · 중소기업 취업자 감면 신청",
+  "practical_episode": 7,
+  "approved_by": "희야 12/7(통합센터 전달): 「올려」 + 「실전 02~18을 번호 순서대로 계획 날짜에 맞춰 01에 맡길까요?」에 「그냥 순서대로 만들어」 (IG-YEAREND-PRACTICAL-SERIES-20261207-R1)",
+  "approved_at": "2026-12-07T12:00+09:00",
+  "approval_source": "통합센터 전달(희야 채팅 원문)",
+  "note": "job: studio/jobs/20261207-yearend-catchup/실전07 (FACTS 조특법 제30조·시행령 제27조 12/7 원문). 게이트 2회 반영, 통합센터 12/7 통과 처리. PLAN 12/14, 12:30."
  }
 ]
