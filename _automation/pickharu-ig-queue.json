@@ -5754,5 +5754,22 @@
   "approved_at": "2026-12-07T12:00+09:00",
   "approval_source": "통합센터 전달(희야 채팅 원문)",
   "note": "job: studio/jobs/20261207-yearend-catchup/실전18 (FACTS 소득세법 제137조·제55조·국세기본법 제45조의2 12/7 원문). review_gate 지적 반영(사실불일치 0), 11/24 기준 통과. PLAN 날짜 12:30."
+ },
+ {
+  "id": "rl-lottecinema-goods-lavA-20261207",
+  "publish_at": "2026-12-07T12:30+09:00",
+  "caption": "롯데시네마에 12월 4일,\n먼작귀 피규어와 담곰이 키링이\n같이 나왔어요 🎬\n\n먼작귀 플로킹 랜덤 피규어는\n멜론을 든 미니 사이즈예요.\n가르마·치이카와·토끼·해달\n4종 중 1개가 랜덤으로 들어 있어요.\n골라 살 수는 없어요.\n\n담곰이 플로킹 키링은\n담곰이·퍼그·두더지고로케 3종이에요.\n은색 고리라 가방에 바로 달아요.\n\n판매 영화관은 피규어 98곳,\n키링은 29곳으로 차이가 커요.\n온라인은 롯데시네마 스토어에서요.\n\n기간은 12/4~2027/1/31이지만\n영화관별 한정수량이라\n일찍 끝날 수 있어요.\n할인 쿠폰은 쓸 수 없고,\n지점마다 품목이 달라요.\n가기 전에 그 영화관에 확인해요.\n\n가격은 공식 안내에 없어서\n적지 않았어요.\n\n지금 확인하세요\n공식 안내·스토어 링크는 첫 댓글에 있어요.\n\n가기 전에 꺼내 보게 저장하고,\n치이카와 좋아하는 친구한테 공유해 주세요 🎁\n\n사진·정보: 롯데시네마 공식 이벤트 안내\n\n#치이카와 #먼작귀 #담곰이 #롯데시네마 #롯데시네마굿즈",
+  "video": "assets/pickharu/ig/rl-lottecinema-goods-lavA-20261207/reel.mp4",
+  "share_to_feed": false,
+  "status": "예약",
+  "comment": "📌 롯데시네마 공식 안내\n먼작귀 플로킹 랜덤 피규어\nhttps://www.lottecinema.co.kr/NLCHS/Event/EventTemplateInfo?eventId=201010050526070\n담곰이 플로킹 키링\nhttps://www.lottecinema.co.kr/NLCHS/Event/EventTemplateInfo?eventId=201010050526071\n\n🛒 롯데시네마 스토어(공식 안내의 바로가기)\n피규어 https://brand.naver.com/lottecinema/products/13920034638\n키링 https://brand.naver.com/lottecinema/products/13920026672\n\n📸 사진 출처: 롯데시네마 공식 이벤트 이미지 (©nagano)",
+  "page": "assets/pickharu/ig/rl-lottecinema-goods-lavA-20261207/index.html",
+  "label": "롯데시네마 먼작귀 피규어 vs 담곰이 키링 릴스 · 라벤더 A",
+  "kind": "정보",
+  "approved_by": "희야 12/7 검수 알림 답 「확정」 (rl-lottecinema-goods-blue6-20261204 라벤더 A 판) + 통합센터 「가장 가까운 빈자리에 auto+메타 곡으로」",
+  "approved_at": "2026-12-07T11:00+09:00",
+  "approval_source": "검수 알림 답(채팅) + 통합센터 전달",
+  "review_id": "rl-lottecinema-goods-blue6-20261204",
+  "note": "job: studio/jobs/20261204-lottecinema-goods (reel_lotte_lavA_chi.mp4 21.1초, FACTS.md만, 비제휴·[광고] 없음, 가격·재고·담곰이 랜덤/선택 표현 없음). 12/7 12:30 빈자리. 메타 사운드 컬렉션 곡 섞어 auto."
  }
 ]
