@@ -5640,19 +5640,26 @@
   "memo": "🎵 음악 넣어 자동 게시: Acoustic Whispers"
  },
  {
-  "id": "ig-ig-yearend-practical10",
+  "id": "ig-yearend-practical10",
   "publish_at": "2026-12-17T12:30+09:00",
   "caption": "ISA에 넣은 돈은\n연말정산에 안 나오나요? 📊\n\nISA와 연금계좌는 다른 제도예요.\nISA는 계좌 안에서 생긴 이자·배당을\n200만 원까지 비과세해요. 직전 해\n총급여 5천만 원 이하이거나 종합소득금액\n3,800만 원 이하면 400만 원이고,\n한도를 넘는 금액은 9%로 분리과세해요.\n연금저축·IRP는 공제 대상 납입액의\n12%를 세액공제하고, 종합소득금액\n4,500만 원 이하(근로소득만 있으면\n총급여 5,500만 원 이하)는 15%예요.\n그래서 ISA 납입액은 공제신고서에\n적지 않아요.\n\n대신 가입 3년이 지난 ISA 잔액을\n연금계좌로 옮기면 그해 납입액에 포함돼요.\n기본 한도(연금저축 600만 원,\nIRP 합산 900만 원)에 전환액의 10%와\n300만 원 중 적은 금액을 더해요.\n두 해에 걸쳐 전환하면 300만 원에서\n먼저 쓴 금액을 뺀 만큼이에요.\n\n가정 예시로, ISA 잔액 2,000만 원을\n전환하면 추가 한도는 200만 원이에요.\n기본 900만 원을 다 채웠고 공제율이\n15%라면 200만 원 × 15% = 30만 원을\n더 받아요.\n\n가입 3년이 되기 전에 ISA를 해지하면\n감면받은 세액을 추징해요(사망·해외이주\n등 예외).\n\n오늘은 ISA 가입일과 만기일을\n확인해 두세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #ISA #연금저축 #IRP",
   "images": [
-   "assets/pickharu/ig/ig-ig-yearend-practical10/01.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical10/02.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical10/03.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical10/04.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical10/05.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical10/06.jpg"
+   "assets/pickharu/ig/ig-yearend-practical10/01.jpg",
+   "assets/pickharu/ig/ig-yearend-practical10/02.jpg",
+   "assets/pickharu/ig/ig-yearend-practical10/03.jpg",
+   "assets/pickharu/ig/ig-yearend-practical10/04.jpg",
+   "assets/pickharu/ig/ig-yearend-practical10/05.jpg",
+   "assets/pickharu/ig/ig-yearend-practical10/06.jpg"
   ],
   "status": "예약",
-  "story_image": "assets/pickharu/ig/ig-ig-yearend-practical10/story.jpg",
-  "comment": "2026년 귀속 기준 · 조세특례제한법 제91조의18(ISA 비과세 한도 200만·400만 원, 초과분 9% 분리과세, 3년 요건, 만기 뒤 연금계좌 납입), 소득세법 제59조의3 제3·4항(전환금액의 10% 또는 300만 원 중 적은 금액을 추가 한도). 2026-12-07 원문 확인. 전환 절차는 금융사 안내를 따르세요.\nhttps://www.law.go.kr/법령/조세특례제한법/제91조의18\nhttps://www.law.go.kr/법령/소득세법/제59조의3"
+  "story_image": "assets/pickharu/ig/ig-yearend-practical10/story.jpg",
+  "comment": "2026년 귀속 기준 · 조세특례제한법 제91조의18(ISA 비과세 한도 200만·400만 원, 초과분 9% 분리과세, 3년 요건, 만기 뒤 연금계좌 납입), 소득세법 제59조의3 제3·4항(전환금액의 10% 또는 300만 원 중 적은 금액을 추가 한도). 2026-12-07 원문 확인. 전환 절차는 금융사 안내를 따르세요.\nhttps://www.law.go.kr/법령/조세특례제한법/제91조의18\nhttps://www.law.go.kr/법령/소득세법/제59조의3",
+  "auto": true,
+  "label": "연말정산 실전 10편 · ISA와 연금계좌 전환",
+  "practical_episode": 10,
+  "approved_by": "희야 12/7(통합센터 전달): 「올려」 + 「실전 02~18을 번호 순서대로 계획 날짜에 맞춰 01에 맡길까요?」에 「그냥 순서대로 만들어」 (IG-YEAREND-PRACTICAL-SERIES-20261207-R1)",
+  "approved_at": "2026-12-07T12:00+09:00",
+  "approval_source": "통합센터 전달(희야 채팅 원문)",
+  "note": "job: studio/jobs/20261207-yearend-catchup/실전10 (FACTS 조특법 제91조의18·소득세법 제59조의3 12/7 원문). review_gate 지적 반영(사실불일치 0), 11/24 기준 통과. PLAN 날짜 12:30."
  }
 ]
