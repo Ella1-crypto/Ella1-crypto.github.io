@@ -5445,5 +5445,21 @@
   "approved_at": "2026-12-07T12:00+09:00",
   "approval_source": "통합센터 전달(희야 채팅 원문)",
   "note": "job: studio/jobs/20261207-yearend-catchup/실전17 (FACTS 소득세법 제50조·제59조의4 12/7 원문). review_gate 지적 반영(사실불일치 0), 11/24 기준 통과. PLAN 날짜 12:30."
+ },
+ {
+  "id": "ig-yt19-clean-20261214",
+  "publish_at": "2026-12-14T20:30+09:00",
+  "caption": "연말정산 19탄, 기부금 30% 공제는 낸 돈 전부가 아니에요 🤍\n\n특례·일반기부금은 공제 대상금액 기준\n1천만 원까지 15%, 초과분은 30%예요.\n기부금 전액에 30%를 적용하는 건 아니에요.\n\n종류별 공제 한도도 있고,\n정치자금·고향사랑기부금은 계산이 달라요.\n\n올해 기부한 내역은 종류부터 나눠 두세요.\n같은 기부금이라도 공제 방식이 다르니까요.\n※ 소득세 기준이고, 실제 공제액은 개인별로 달라요.\n\n출처는 첫 댓글에 정리했어요.\n\n여러분은 올해 어떤 기부를 하셨나요?\n댓글로 알려 주세요.\n저장해 두고 1월에 꺼내 보세요 🤍\n\n📍 프로필 인포크 103번에 체크리스트\n내 상황 고르면 해당하는 것만 나와요\n\n#연말정산 #연말정산19탄 #기부금세액공제 #고향사랑기부 #세액공제",
+  "images": [
+   "assets/pickharu/ig/ig-yt19-clean-20261214/01.jpg",
+   "assets/pickharu/ig/ig-yt19-clean-20261214/02.jpg",
+   "assets/pickharu/ig/ig-yt19-clean-20261214/03.jpg",
+   "assets/pickharu/ig/ig-yt19-clean-20261214/04.jpg",
+   "assets/pickharu/ig/ig-yt19-clean-20261214/05.jpg",
+   "assets/pickharu/ig/ig-yt19-clean-20261214/06.jpg"
+  ],
+  "status": "예약",
+  "story_image": "assets/pickharu/ig/ig-yt19-clean-20261214/story.jpg",
+  "comment": "📌 출처: 국가법령정보센터 소득세법 제59조의4 제4항(특례·일반기부금의 공제율과 한도) 원문 · 2026년 11월 25일 확인"
  }
 ]
