@@ -5770,6 +5770,14 @@
   "approved_at": "2026-12-07T11:00+09:00",
   "approval_source": "검수 알림 답(채팅) + 통합센터 전달",
   "review_id": "rl-lottecinema-goods-blue6-20261204",
-  "note": "job: studio/jobs/20261204-lottecinema-goods (reel_lotte_lavA_chi.mp4 21.1초, FACTS.md만, 비제휴·[광고] 없음, 가격·재고·담곰이 랜덤/선택 표현 없음). 12/7 12:30 빈자리. 메타 사운드 컬렉션 곡 섞어 auto."
+  "note": "job: studio/jobs/20261204-lottecinema-goods (reel_lotte_lavA_chi.mp4 21.1초, FACTS.md만, 비제휴·[광고] 없음, 가격·재고·담곰이 랜덤/선택 표현 없음). 12/7 12:30 빈자리. 메타 사운드 컬렉션 곡 섞어 auto.",
+  "bgm": {
+   "file": "sun-drops.mp3",
+   "title": "Sun Drops",
+   "artist": "cloud cover",
+   "license": "Meta Sound Collection"
+  },
+  "auto": true,
+  "memo": "🎵 음악 넣어 자동 게시: Sun Drops"
  }
 ]
