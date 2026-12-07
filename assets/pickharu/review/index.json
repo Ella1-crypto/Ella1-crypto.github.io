@@ -6,10 +6,11 @@
    "kind": "video",
    "video": "akarachi-chiikawa-camera-blue6/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "확정",
    "changes": "희야 수정 4가지: 폰 안 실제 사진 · 끝 장 고른 배치 · 지마켓산스 Bold · 2배 렌더 10Mbps, 음성+Pink Confetti −11.6 LUFS 29.2초",
    "created": "2026-12-07T18:26:53+09:00",
-   "v": 1796635613
+   "v": 1796635613,
+   "replaced_by": "rl-akarachi-chiikawa-camera-20261207"
   },
   {
    "id": "ig-yearend-preview-poll-1217-reel-d",
@@ -6082,5 +6083,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-07T18:26:53+09:00"
+ "updated": "2026-12-07T18:32:21+09:00"
 }
