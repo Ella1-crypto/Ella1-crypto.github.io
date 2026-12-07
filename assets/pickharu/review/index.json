@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "cards-yt21-clean-20261216",
+   "title": "연말정산 21탄 카드 (예약됨, 20:30)",
+   "kind": "cards",
+   "images": [
+    "cards-yt21-clean-20261216/01.png",
+    "cards-yt21-clean-20261216/02.png",
+    "cards-yt21-clean-20261216/03.png",
+    "cards-yt21-clean-20261216/04.png",
+    "cards-yt21-clean-20261216/05.png",
+    "cards-yt21-clean-20261216/06.png",
+    "cards-yt21-clean-20261216/07.png",
+    "cards-yt21-clean-20261216/08.png"
+   ],
+   "state": "검수 중",
+   "changes": "16탄 판(yt-clean). 스레드 21탄 원문·첫 댓글 범위, 또과장. 큐 ig-yt21-clean-20261216 auto.",
+   "created": "2026-12-07T10:59:28+09:00",
+   "v": 1796608768
+  },
+  {
    "id": "rl-yt20-clean-20261215",
    "title": "연말정산 20탄 릴스 (예약됨, 20:40, 음악 섞음)",
    "kind": "video",
@@ -5753,5 +5772,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-07T10:59:21+09:00"
+ "updated": "2026-12-07T10:59:28+09:00"
 }
