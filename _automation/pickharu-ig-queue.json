@@ -4975,20 +4975,26 @@
   "hold_reason": "인스타 기존 연말정산 22탄 게시 확인 후 목요일 재테크 슬롯 배정"
  },
  {
-  "id": "ig-ig-yearend-practical02",
+  "id": "ig-yearend-practical02",
   "publish_at": "2026-12-08T12:30+09:00",
   "caption": "부모님 공제, 형제랑 겹치면\n누가 받을까요? 👨‍👩‍👧\n\n기본공제 1명당 150만 원에\n추가공제가 얹혀요.\n70세 이상은 1명당 연 100만 원,\n장애인은 1명당 연 200만 원,\n배우자 없이 자녀를 올리는 한부모는\n연 100만 원이에요.\n(부녀자 50만 원과 겹치면 한부모만)\n\n같은 가족을 둘이 올리면\n한 사람 것만 인정돼요.\n둘 다 적었다면 배우자 공제가 먼저,\n다음은 작년에 그 가족으로\n공제받은 쪽, 그것도 없으면\n종합소득금액이 더 많은 쪽이에요.\n\n소득 없는 72세 어머니를 내가\n실제로 부양한다고 가정하면,\n기본 150만 원 + 경로우대 100만 원\n= 250만 원 소득공제예요. 환급액은 세율과\n이미 낸 세금에 따라 달라요.\n\n오늘은 부모님 공제를 누가 올릴지\n형제·배우자와 먼저 정해 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #부양가족공제 #추가공제 #경로우대공제",
   "images": [
-   "assets/pickharu/ig/ig-ig-yearend-practical02/01.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical02/02.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical02/03.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical02/04.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical02/05.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical02/06.jpg"
+   "assets/pickharu/ig/ig-yearend-practical02/01.jpg",
+   "assets/pickharu/ig/ig-yearend-practical02/02.jpg",
+   "assets/pickharu/ig/ig-yearend-practical02/03.jpg",
+   "assets/pickharu/ig/ig-yearend-practical02/04.jpg",
+   "assets/pickharu/ig/ig-yearend-practical02/05.jpg",
+   "assets/pickharu/ig/ig-yearend-practical02/06.jpg"
   ],
   "status": "예약",
-  "story_image": "assets/pickharu/ig/ig-ig-yearend-practical02/story.jpg",
-  "comment": "2026년 귀속 기준 · 소득세법 제50조(기본공제·중복 시 한 사람), 제51조(추가공제), 같은 법 시행령 제106조(중복 판정 순서). 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/소득세법/제51조\nhttps://www.law.go.kr/법령/소득세법시행령/제106조"
+  "story_image": "assets/pickharu/ig/ig-yearend-practical02/story.jpg",
+  "comment": "2026년 귀속 기준 · 소득세법 제50조(기본공제·중복 시 한 사람), 제51조(추가공제), 같은 법 시행령 제106조(중복 판정 순서). 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/소득세법/제51조\nhttps://www.law.go.kr/법령/소득세법시행령/제106조",
+  "label": "연말정산 실전 2편 · 추가공제·형제 중복",
+  "practical_episode": 2,
+  "approved_by": "희야 12/7(통합센터 전달): 「올려」 + 「실전 02~18을 번호 순서대로 계획 날짜에 맞춰 01에 맡길까요?」에 「그냥 순서대로 만들어」 (IG-YEAREND-PRACTICAL-SERIES-20261207-R1)",
+  "approved_at": "2026-12-07T11:30+09:00",
+  "approval_source": "통합센터 전달(희야 채팅 원문)",
+  "note": "job: studio/jobs/20261207-yearend-catchup/실전02 (TEMPLATE.md 판, FACTS 소득세법 제50·51조·시행령 제106조 12/7 원문). review_gate 지적 7건 반영, 11/24 기준 통과. 12/8 20:30은 ig-ai06-gseek라 12:30 자리."
  },
  {
   "id": "ig-yt14-clean-20261210",
@@ -5006,6 +5012,28 @@
   ],
   "status": "예약",
   "story_image": "assets/pickharu/ig/ig-yt14-clean-20261210/story.jpg",
-  "comment": "📌 출처: 조세특례제한법 제30조(중소기업 취업자에 대한 소득세 감면) · 같은 법 시행령 제27조 · 2026년 11월 18일 확인"
+  "comment": "📌 출처: 조세특례제한법 제30조(중소기업 취업자에 대한 소득세 감면) · 같은 법 시행령 제27조 · 2026년 11월 18일 확인",
+  "label": "연말정산 14탄 · 중소기업 취업자 소득세 감면",
+  "yearend_tan": 14,
+  "approved_by": "희야 12/7(통합센터 전달): 「인스타 연말정산 빠진건 다시 순서대로 올리고」 「연말정산이랑 연말정산 실전이랑 다른거잖아」 (IG-YEAREND-TAN-CATCHUP-20261207-R1)",
+  "approved_at": "2026-12-07T11:30+09:00",
+  "approval_source": "통합센터 전달(희야 채팅 원문)",
+  "note": "11/19 yt14-review 판(스레드 14탄 원문·첫 댓글 범위)을 또과장으로 재렌더. 12/7~9 20:30이 차 있어 가장 가까운 빈 날 12/10. 10분 뒤 릴스(음악 섞어 auto)."
+ },
+ {
+  "id": "rl-yt14-clean-20261210",
+  "publish_at": "2026-12-10T20:40+09:00",
+  "caption": "연말정산 14탄, 중소기업 청년은 소득세 90% 감면이에요 💼\n\n2026년 12월 31일까지\n중소기업에 취업한 사람이 대상이에요.\n① 청년(15~34세)은 소득세 90%,\n5년 동안이에요.\n군 복무 기간은 최대 6년까지 빼고 계산해요.\n② 60세 이상·장애인·경력단절 근로자는\n70%, 3년이에요.\n③ 1년에 최대 200만 원까지예요.\n이직해도 기간은 처음 취업한 날부터 세요.\n④ 임원·최대주주 가족·일용근로자,\n공공기관·주점·부동산 임대업은 빠져요.\n회사에 감면신청서를 내야 적용돼요.\n\n출처는 첫 댓글에 정리했어요.\n\n저장해 두고 1월에 꺼내 보세요 🤍\n\n📍 프로필 인포크 103번에 체크리스트\n내 상황 고르면 해당하는 것만 나와요\n\n#연말정산 #중소기업취업자감면 #청년소득세감면 #세액감면 #연말정산꿀팁",
+  "video": "assets/pickharu/ig/rl-yt14-clean-20261210/reel.mp4",
+  "share_to_feed": false,
+  "status": "예약",
+  "comment": "📌 출처: 조세특례제한법 제30조(중소기업 취업자에 대한 소득세 감면) · 같은 법 시행령 제27조 · 2026년 11월 18일 확인",
+  "page": "assets/pickharu/ig/rl-yt14-clean-20261210/index.html",
+  "label": "연말정산 14탄 릴스 · 중소기업 취업자 소득세 감면",
+  "yearend_tan": 14,
+  "approved_by": "희야 12/7(통합센터 전달): 「인스타 연말정산 빠진건 다시 순서대로 올리고」 「연말정산이랑 연말정산 실전이랑 다른거잖아」 (IG-YEAREND-TAN-CATCHUP-20261207-R1)",
+  "approved_at": "2026-12-07T11:30+09:00",
+  "approval_source": "통합센터 전달(희야 채팅 원문)",
+  "note": "11/19 reel_spec 그대로, _engine clipgen 재렌더(또과장, 29.0초, −11.1 LUFS). 음악은 메타 사운드 컬렉션 곡을 reel_music apply --auto로 섞을 예정(그 전엔 manual)."
  }
 ]
