@@ -4994,7 +4994,8 @@
   "approved_by": "희야 12/7(통합센터 전달): 「올려」 + 「실전 02~18을 번호 순서대로 계획 날짜에 맞춰 01에 맡길까요?」에 「그냥 순서대로 만들어」 (IG-YEAREND-PRACTICAL-SERIES-20261207-R1)",
   "approved_at": "2026-12-07T11:30+09:00",
   "approval_source": "통합센터 전달(희야 채팅 원문)",
-  "note": "job: studio/jobs/20261207-yearend-catchup/실전02 (TEMPLATE.md 판, FACTS 소득세법 제50·51조·시행령 제106조 12/7 원문). review_gate 지적 7건 반영, 11/24 기준 통과. 12/8 20:30은 ig-ai06-gseek라 12:30 자리."
+  "note": "job: studio/jobs/20261207-yearend-catchup/실전02 (TEMPLATE.md 판, FACTS 소득세법 제50·51조·시행령 제106조 12/7 원문). review_gate 지적 7건 반영, 11/24 기준 통과. 12/8 20:30은 ig-ai06-gseek라 12:30 자리.",
+  "auto": true
  },
  {
   "id": "ig-yt14-clean-20261210",
@@ -5018,7 +5019,8 @@
   "approved_by": "희야 12/7(통합센터 전달): 「인스타 연말정산 빠진건 다시 순서대로 올리고」 「연말정산이랑 연말정산 실전이랑 다른거잖아」 (IG-YEAREND-TAN-CATCHUP-20261207-R1)",
   "approved_at": "2026-12-07T11:30+09:00",
   "approval_source": "통합센터 전달(희야 채팅 원문)",
-  "note": "11/19 yt14-review 판(스레드 14탄 원문·첫 댓글 범위)을 또과장으로 재렌더. 12/7~9 20:30이 차 있어 가장 가까운 빈 날 12/10. 10분 뒤 릴스(음악 섞어 auto)."
+  "note": "11/19 yt14-review 판(스레드 14탄 원문·첫 댓글 범위)을 또과장으로 재렌더. 12/7~9 20:30이 차 있어 가장 가까운 빈 날 12/10. 10분 뒤 릴스(음악 섞어 auto).",
+  "auto": true
  },
  {
   "id": "rl-yt14-clean-20261210",
