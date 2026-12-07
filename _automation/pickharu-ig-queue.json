@@ -4887,19 +4887,20 @@
    "assets/pickharu/ig/ig-yearend-practical01/05.jpg",
    "assets/pickharu/ig/ig-yearend-practical01/06.jpg"
   ],
-  "status": "예약",
+  "status": "보류",
   "story_image": "assets/pickharu/ig/ig-yearend-practical01/story.jpg",
   "comment": "2026년 귀속 기준 · 소득세법 제50조(기본공제), 제53조(생계를 같이 하는 부양가족의 범위와 판정시기). 세법상 장애인은 나이 제한이 없고 소득 요건은 적용돼요.\nhttps://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260701&lsiSeq=280405",
   "label": "연말정산 실전 1편 · 부양가족 기본공제",
   "review_id": "cards-yearend-practical01-20261207",
-  "approved_by": "희야",
+  "approved_by": "희야 ∥ 12/7 보류: 희야 12/7(통합센터 채팅): 「치아카와 카메라 올려야되지않나」 → 통합센터 안 「오늘 20:30 실전 01 카드 자리를 카메라 릴스로 바꾸기, 메타 음악 섞어 auto」에 「ㅇㅇ」 (IG-AKARACHI-CAMERA-1207-R1)",
   "approved_at": "2026-12-06T11:06:09+09:00",
   "auto": true,
   "channel": "instagram",
   "approval_source": "대화에서 카드뉴스를 교정 후 운영기획에 따라 순차 등록하도록 승인",
   "editorial_slot": "2026-12-07-base",
   "topic_key": "common-2026w2-1",
-  "purpose": "acquisition"
+  "purpose": "acquisition",
+  "stop_reason": "보류(취소 아님, 20:30 자리를 카메라 릴스에 줌): 희야 12/7(통합센터 채팅): 「치아카와 카메라 올려야되지않나」 → 통합센터 안 「오늘 20:30 실전 01 카드 자리를 카메라 릴스로 바꾸기, 메타 음악 섞어 auto」에 「ㅇㅇ」 (IG-AKARACHI-CAMERA-1207-R1) · 이미지·캡션·FACTS 그대로(스레드 실전 글이 씀). 실전01 릴스 21:10은 그대로."
  },
  {
   "id": "ig-ai06-gseek",
@@ -6271,5 +6272,27 @@
   },
   "memo": "12/17 16:30 빈 칸(관계·투표). 투표는 댓글 번호(1·2). 음악 Bubbly(12/10~24 안 쓴 곡)",
   "note": "job: studio/jobs/20261207-yearend-catchup/미리보기투표 (FACTS = 12/7 미리보기 카드와 같은 근거)"
+ },
+ {
+  "id": "rl-akarachi-chiikawa-camera-20261207",
+  "publish_at": "2026-12-07T20:30+09:00",
+  "caption": "이 얼굴이 렌즈캡이었어요 📸\n파자마 차림을 닮은 실리콘 커버에\n캐릭터 얼굴 렌즈캡을 얹은\n아카라치 먼작귀 미니 카메라예요.\n\n분홍 치이카와, 하늘색 하치와레,\n노란 우사기 중 어떤 색이 취향인가요?\n댓글로 골라 주세요.\n\n사진·동영상 촬영을 지원하고\n먼작귀 포토 프레임 28종에\n데코 스티커, 액정 닦이까지 챙겼어요.\n\n12월 7일 카카오톡 선물하기에서\n단독 선공개됐어요.\n선물하기에서 ‘먼작귀 미니 카메라’로\n찾아보세요.\n\n마음에 들면 저장해 두고\n선물할 친구에게 공유해 주세요.\n지금 선물하세요 🎁\n\n#아카라치 #치이카와 #먼작귀 #미니카메라 #카카오톡선물하기",
+  "video": "assets/pickharu/ig/rl-akarachi-chiikawa-camera-20261207/reel.mp4",
+  "share_to_feed": false,
+  "status": "예약",
+  "comment": "제품 사진·구성은 파이낸스투데이 기사에 실린 아카라치 미니 카메라 자료를 참고했어요. 2026-12-07 확인.\nhttps://www.fntoday.co.kr/news/articleView.html?idxno=403617\n카카오톡 선물하기 상품 보기 https://kko.to/WV4npxKSMH\n🎵 Pink Confetti · Meta Sound Collection",
+  "auto": true,
+  "kind": "큐레이션",
+  "label": "아카라치 × 먼작귀 미니 카메라 3종 릴스 (카카오 선물하기 선공개, 제휴 링크 미발급·[광고] 없음)",
+  "approved_by": "희야 12/7(통합센터 채팅): 「치아카와 카메라 올려야되지않나」 → 통합센터 안 「오늘 20:30 실전 01 카드 자리를 카메라 릴스로 바꾸기, 메타 음악 섞어 auto」에 「ㅇㅇ」 (IG-AKARACHI-CAMERA-1207-R1)",
+  "approval_source": "통합센터 전달(희야 원문)",
+  "approved_at": "2026-12-07T18:13+09:00",
+  "bgm": {
+   "file": "pink-confetti.mp3",
+   "title": "Pink Confetti (Instrumental)",
+   "license": "Meta Sound Collection"
+  },
+  "memo": "Codex 검수본 akarachi-chiikawa-camera-blue6(15초 6장면·한국어 음성) + Pink Confetti ducking −11 LUFS. 카카오 CTA 「지금 선물하세요」. 제휴 링크 미발급이라 [광고]·인포크 번호 없음(첫 댓글은 일반 선물하기 링크)",
+  "review_id": "akarachi-chiikawa-camera-blue6"
  }
 ]
