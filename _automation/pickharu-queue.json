@@ -2504,5 +2504,45 @@
    "reviewed_content_hash": "4bb8f90e84bad73c8ff8bba09094f4a9793cf15e07874cfcec562af1761d65f1"
   },
   "approved_content_hash": "4bb8f90e84bad73c8ff8bba09094f4a9793cf15e07874cfcec562af1761d65f1"
+ },
+ {
+  "id": "info-20261207-akarachi-chiikawa-camera",
+  "kind": "정보",
+  "text": "하치와레 얼굴을 똑 떼면 그 아래에 카메라 렌즈가 있어 📸\n아카라치 먼작귀 미니 카메라가 12/7 카카오톡 선물하기에서 먼저 공개됐어. 분홍 치이카와, 하늘색 가르마, 노란 토끼 중에 고르는 3종이야.\n\n사진도 영상도 찍을 수 있고, 사진을 먼작귀 포토 프레임 28종으로 꾸밀 수 있대. 선물용이면 받는 사람이 제일 좋아하는 캐릭터부터 슬쩍 물어봐 💌",
+  "reply": "제품 구성과 사진 https://www.fntoday.co.kr/news/articleView.html?idxno=403617\n카카오톡 선물하기에서 ‘먼작귀 미니 카메라’로 검색하면 돼.\n카카오톡 선물하기 공식 기획전 https://kko.to/tRKSv19H9M",
+  "expires_at": "2026-12-07T23:59+09:00",
+  "publish_at": "2026-12-07T17:55+09:00",
+  "status": "예약",
+  "review_approval": {
+   "via": "chat",
+   "at": "2026-12-07T16:23:35+09:00",
+   "decision": "final_approve",
+   "draft_id": "info-20261207-akarachi-chiikawa-camera",
+   "source_message_id": "msg_01a24f60-f352-73c0-a01d-8bfca37bf76e",
+   "approval_quote": "카메라는 오늘 선공개니까 먼저, 해피밀은 10일 출시 전에 pick.haru__1 스레드 큐에 올려줘.",
+   "reviewed_content_hash": "ff2f06610957c33e0d8ce257086f52e95a48e355ef9b63f62587a14506dabb03"
+  },
+  "approved_content_hash": "ff2f06610957c33e0d8ce257086f52e95a48e355ef9b63f62587a14506dabb03",
+  "account": "pick.haru__1"
+ },
+ {
+  "id": "info-20261208-mcdonalds-chiikawa-happymeal",
+  "kind": "정보",
+  "text": "치이카와 해피밀 기다렸다면 목요일 두 번에 동그라미 🍔\n12/10에 4종, 12/17에 4종이 더 나와. 첫날 매장에 가도 여덟 종이 한꺼번에 나오는 건 아니야.\n\n쿠키뉴스가 한국맥도날드에 확인한 내용으로는 국내에선 별도 구매 수량 제한을 두지 않을 방침이래. 원하는 캐릭터가 있다면 가려는 매장에 이번 차수 장난감이 남았는지 먼저 물어봐!",
+  "reply": "국내 출시 일정·구매 방침 취재 https://www.kukinews.com/article/view/kuk202612070097\n한국맥도날드 이달의 해피밀 https://www.mcdonalds.co.kr/kor/happy-meal",
+  "expires_at": "2026-12-10T00:00+09:00",
+  "publish_at": "2026-12-08T18:55+09:00",
+  "status": "예약",
+  "review_approval": {
+   "via": "chat",
+   "at": "2026-12-07T16:23:35+09:00",
+   "decision": "final_approve",
+   "draft_id": "info-20261208-mcdonalds-chiikawa-happymeal",
+   "source_message_id": "msg_01a24f60-f352-73c0-a01d-8bfca37bf76e",
+   "approval_quote": "카메라는 오늘 선공개니까 먼저, 해피밀은 10일 출시 전에 pick.haru__1 스레드 큐에 올려줘.",
+   "reviewed_content_hash": "8930b2d175b488c53de50d5fb8e7bbdea90f5e93fa0157e48757da5129c044a4"
+  },
+  "approved_content_hash": "8930b2d175b488c53de50d5fb8e7bbdea90f5e93fa0157e48757da5129c044a4",
+  "account": "pick.haru__1"
  }
 ]
