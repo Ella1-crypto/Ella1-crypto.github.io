@@ -3066,5 +3066,25 @@
    "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20261200141"
   ],
   "approval_source": "사용자 대화에서 dailyfit 큐 등록 및 게시 지시"
+ },
+ {
+  "id": "ai-20261210-arena-model-compare",
+  "kind": "정보",
+  "publish_at": "2026-12-10T16:30+09:00",
+  "text": "같은 행사 안내를 줬는데, 한 AI는 제목을 깔끔하게 쓰고 다른 AI는 없는 경품까지 붙인다면 어느 쪽을 고를까요?\n\nAI 노하우 · LM아레나에서 모델 두 개를 골라 같은 질문을 한 번에 보내보세요. 한 모델과 계속 다듬으려면 Direct, 두 모델을 직접 골라 비교하려면 Side by Side, 이름을 가리고 골라보려면 Battle이에요.\n\n복사해서 실습 👇\n“행사 날짜는 12월 19일, 장소는 동네 도서관, 참가비는 무료야. 이 세 사실만 써서 스레드 첫 문장을 한국어로 두 개 제안해 줘.”\n\n먼저 날짜·장소·비용을 지켰는지, 다음으로 소리 내 읽었을 때 자연스러운지 보세요.",
+  "reply": "두 모델 비교 https://arena.ai/side-by-side\n한 모델과 대화 https://arena.ai/direct\n무료 사용에도 일일 한도가 있어요. 입력 내용은 연구에 쓰일 수 있으니 공개 가능한 예시로 연습하세요. https://arena.ai/faq/",
+  "image_url": "",
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "series_category": "AI 노하우",
+  "topic_key": "arena-model-compare",
+  "status": "예약",
+  "source": "20261207_ai-arena-compare",
+  "purpose": "AI 모델 비교 실습",
+  "sources": [
+   "https://arena.ai/faq/",
+   "https://arena.ai/side-by-side"
+  ],
+  "approval_source": "사용자가 dailyfit 큐 등록을 명시적으로 요청"
  }
 ]
