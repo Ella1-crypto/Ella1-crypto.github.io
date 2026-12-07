@@ -1,6 +1,23 @@
 {
  "items": [
   {
+   "id": "ig-yearend-preview-close-1218",
+   "title": "연말정산 미리보기 12/18 마감 카드 (12/7 21:50 예약됨, 채움)",
+   "kind": "cards",
+   "images": [
+    "ig-yearend-preview-close-1218/01.png",
+    "ig-yearend-preview-close-1218/02.png",
+    "ig-yearend-preview-close-1218/03.png",
+    "ig-yearend-preview-close-1218/04.png",
+    "ig-yearend-preview-close-1218/05.png",
+    "ig-yearend-preview-close-1218/06.png"
+   ],
+   "state": "검수 중",
+   "changes": "오늘 그리드 6개 맞춤용 · 게이트 통과(국세청 인용 언론 2곳 근거) · 「운영 예정(국세청 안내)」 표현",
+   "created": "2026-12-07T13:00:53+09:00",
+   "v": 1796616053
+  },
+  {
    "id": "ig-yearend-practical18-reel-d",
    "title": "연말정산 실전 18편 릴스 · D판 (A안 예약됨, 새 메타 곡)",
    "kind": "video",
@@ -5995,5 +6012,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-07T13:00:46+09:00"
+ "updated": "2026-12-07T13:00:53+09:00"
 }
