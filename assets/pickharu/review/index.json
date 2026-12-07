@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "ig-yearend-practical15-reel-d",
+   "title": "연말정산 실전 15편 릴스 · D판 (A안 예약됨, 새 메타 곡)",
+   "kind": "video",
+   "video": "ig-yearend-practical15-reel-d/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "희야 12/7 「D」 판 · A안 배치로 큐 예약됨 · 메타 사운드 컬렉션 새 곡 · 30초 안 · -11 LUFS · 설명용 목업 표기",
+   "created": "2026-12-07T13:10:47+09:00",
+   "v": 1796616647
+  },
+  {
    "id": "ig-yearend-practical14-reel-d",
    "title": "연말정산 실전 14편 릴스 · D판 (A안 예약됨, 새 메타 곡)",
    "kind": "video",
@@ -6034,5 +6045,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-07T13:10:40+09:00"
+ "updated": "2026-12-07T13:10:47+09:00"
 }
