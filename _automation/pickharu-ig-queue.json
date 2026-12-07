@@ -6249,5 +6249,27 @@
    "license": "Meta Sound Collection"
   },
   "memo": "하루 3개 그리드(실전 릴스 2 + 20:30 고정 카드 1). 실전 카드는 보류(스레드·1월 총정리용). 음악 새 메타 곡(7일 안 겹침 없음)"
+ },
+ {
+  "id": "rl-yearend-preview-poll-d-20261217",
+  "publish_at": "2026-12-17T16:30+09:00",
+  "caption": "연말정산 미리보기, 열어 봤어요? 📅\n댓글로 골라 주세요\n열어 봤어요 = 1 · 아직이에요 = 2\n\n홈택스 미리보기는\n12월 18일(금)까지 운영 예정이에요.\n(국세청 안내 기준)\n\n아직이면 오늘 이렇게 열어요.\n홈택스 → 장려금·연말정산·기부금\n→ 편리한 연말정산\n→ 연말정산 미리보기\n\n올해 1~9월 카드 사용액과\n내년 1월 예상세액이 보여요.\n마이너스면 환급 예상이에요.\n금액은 확정액이 아니라\n12/31까지 지출에 따라 달라져요.\n\n오늘 한 번 열어 보고\n화면을 저장해 두세요.\n친구에게도 공유해 주세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #연말정산미리보기 #홈택스 #직장인연말정산 #환급",
+  "video": "assets/pickharu/ig/rl-yearend-preview-poll-d-20261217/reel.mp4",
+  "share_to_feed": false,
+  "status": "예약",
+  "comment": "2026년 귀속 기준 · 국세청 연말정산 미리보기(홈택스) 2026.10.28~12.18 운영 예정(국세청 안내). 2026-12-07 확인. 화면은 설명용 목업이에요.\nhttps://www.hometax.go.kr\nhttps://www.etaxnews.com/news/articleView.html?idxno=10774\nhttps://www.cwtr.co.kr/news/articleView.html?idxno=18917\n🎵 Bubbly · Meta Sound Collection",
+  "auto": true,
+  "kind": "정보",
+  "label": "연말정산 미리보기 12/18 마감 · 「열어 봤어요?」 투표 릴스 (D판)",
+  "approved_by": "희야 12/7(통합센터 채팅): 빈 칸 후보 1~4 중 「1」(미리보기 열어 봤어요? 투표 릴스) · 판 시트 보고 「이 판으로 가면 훅은 어떤 걸로 할까요?」(A~E)에 「A」 · 수정 「첫 장면 커서를 글자 밖으로」 반영 (IG-YEAREND-PREVIEW-POLL-1217-R1)",
+  "approval_source": "통합센터 전달(희야 원문)",
+  "approved_at": "2026-12-07T18:09+09:00",
+  "bgm": {
+   "file": "bubbly.mp3",
+   "title": "Bubbly",
+   "license": "Meta Sound Collection"
+  },
+  "memo": "12/17 16:30 빈 칸(관계·투표). 투표는 댓글 번호(1·2). 음악 Bubbly(12/10~24 안 쓴 곡)",
+  "note": "job: studio/jobs/20261207-yearend-catchup/미리보기투표 (FACTS = 12/7 미리보기 카드와 같은 근거)"
  }
 ]
