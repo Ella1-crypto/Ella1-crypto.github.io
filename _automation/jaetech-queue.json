@@ -3044,8 +3044,8 @@
     ],
     "source_checked_at": "2026-12-02",
     "note": "THREADS-MUFFLER-5WAYS-20261207-R1. 본글은 blog_design/posts/20261114_winter-muffler/threads.md 그대로(블로그 2장 5가지 방법). 이미지=블로그 실제 코디 사진 p02~p06 5칸(AI 그림 X). 블로그 주소는 발행 뒤 blog_link_sync가 첫 댓글에 붙임(threads.md 첫 줄로 짝).",
-    "approved_by": "희야 2026-12-07 10:45 「12/10 20:30에 캐시미어 머플러 올려주면되겠네」 (통합센터 (3) 채팅, THREADS-MUFFLER-5WAYS-20261207-R1 시각 승인)",
-    "approval_source": "통합센터 (3) 채팅 jsonl 793546d3-464b-4134-8e07-5db54b805378 · message uuid 0abd037b-83c5-44a0-8da7-389b52f9e754",
+    "approved_by": "희야 2026-12-07 10:45 「12/10 20:30에 캐시미어 머플러 올려주면되겠네」(uuid 0abd037b-83c5-44a0-8da7-389b52f9e754) + 10:46 5칸 이미지 보고 「콜라주 1장으로 가」(uuid a69023e2-e0ed-4e65-bceb-5c175872e480) (통합센터 (3) 채팅, THREADS-MUFFLER-5WAYS-20261207-R1)",
+    "approval_source": "통합센터 (3) 채팅 jsonl 793546d3-464b-4134-8e07-5db54b805378 · message uuid 0abd037b-83c5-44a0-8da7-389b52f9e754 · 이미지 확정 uuid a69023e2-e0ed-4e65-bceb-5c175872e480",
     "approved_at": "2026-12-07T10:45:16+09:00",
     "review_approval": {
       "decision": "final_approve",
