@@ -5036,6 +5036,14 @@
   "approved_by": "희야 12/7(통합센터 전달): 「인스타 연말정산 빠진건 다시 순서대로 올리고」 「연말정산이랑 연말정산 실전이랑 다른거잖아」 (IG-YEAREND-TAN-CATCHUP-20261207-R1)",
   "approved_at": "2026-12-07T11:30+09:00",
   "approval_source": "통합센터 전달(희야 채팅 원문)",
-  "note": "11/19 reel_spec 그대로, _engine clipgen 재렌더(또과장, 29.0초, −11.1 LUFS). 음악은 메타 사운드 컬렉션 곡을 reel_music apply --auto로 섞을 예정(그 전엔 manual)."
+  "note": "11/19 reel_spec 그대로, _engine clipgen 재렌더(또과장, 29.0초, −11.1 LUFS). 음악은 메타 사운드 컬렉션 곡을 reel_music apply --auto로 섞을 예정(그 전엔 manual).",
+  "bgm": {
+   "file": "dream-logic.mp3",
+   "title": "Dream Logic",
+   "artist": "The Death Beats",
+   "license": "Meta Sound Collection"
+  },
+  "auto": true,
+  "memo": "🎵 음악 넣어 자동 게시: Dream Logic"
  }
 ]
