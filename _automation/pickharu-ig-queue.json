@@ -5710,19 +5710,26 @@
   "note": "job: studio/jobs/20261207-yearend-catchup/실전11 (FACTS 소득세법 제59조의4 제1항 12/7 원문). review_gate 지적 반영(사실불일치 0), 11/24 기준 통과. PLAN 날짜 12:30."
  },
  {
-  "id": "ig-ig-yearend-practical16",
+  "id": "ig-yearend-practical16",
   "publish_at": "2026-12-24T12:30+09:00",
   "caption": "올해 결혼했다면\n연말정산에서 50만 원을 더 받아요 💍\n\n2026년 12월 31일 이전에 혼인신고를 한\n거주자는 혼인신고한 해의 종합소득\n산출세액에서 50만 원을 공제받아요.\n평생 1회예요.\n\n그리고 표준세액공제 13만 원이 있어요.\n근로소득자가 특별소득공제·특별세액공제·\n월세액 세액공제를 모두 신청하지 않으면\n대신 연 13만 원을 공제해요.\n\n가정 예시로, 올해 혼인신고를 했다면\n50만 원 세액공제예요.\n신청했을 때의 실제 공제액 합계가\n13만 원보다 작다면 신청하지 않고\n표준 13만 원을 받는 쪽이 유리할 수 있고,\n13만 원보다 크다면 신청하는 쪽의\n공제액이 더 커요(단순 비교).\n\n혼인신고일을 공제신고서에 적고\n서류는 회사 안내를 따르세요.\n기부금·월세·자녀 공제도 올해\n해당하면 빠뜨리지 마세요.\n\n오늘은 특별공제 항목 합계가\n13만 원을 넘는지 더해 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #혼인세액공제 #결혼세액공제 #표준세액공제",
   "images": [
-   "assets/pickharu/ig/ig-ig-yearend-practical16/01.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical16/02.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical16/03.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical16/04.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical16/05.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical16/06.jpg"
+   "assets/pickharu/ig/ig-yearend-practical16/01.jpg",
+   "assets/pickharu/ig/ig-yearend-practical16/02.jpg",
+   "assets/pickharu/ig/ig-yearend-practical16/03.jpg",
+   "assets/pickharu/ig/ig-yearend-practical16/04.jpg",
+   "assets/pickharu/ig/ig-yearend-practical16/05.jpg",
+   "assets/pickharu/ig/ig-yearend-practical16/06.jpg"
   ],
   "status": "예약",
-  "story_image": "assets/pickharu/ig/ig-ig-yearend-practical16/story.jpg",
-  "comment": "2026년 귀속 기준 · 조세특례제한법 제92조(혼인 세액공제 50만 원, 2026-12-31 이전 혼인신고, 1회), 소득세법 제59조의4 제9항(표준세액공제: 특별소득공제·특별세액공제·월세 세액공제를 신청하지 않은 근로자 연 13만 원). 2026-12-07 원문 확인. 신청 서류는 회사 안내를 따르세요.\nhttps://www.law.go.kr/법령/조세특례제한법/제92조\nhttps://www.law.go.kr/법령/소득세법/제59조의4"
+  "story_image": "assets/pickharu/ig/ig-yearend-practical16/story.jpg",
+  "comment": "2026년 귀속 기준 · 조세특례제한법 제92조(혼인 세액공제 50만 원, 2026-12-31 이전 혼인신고, 1회), 소득세법 제59조의4 제9항(표준세액공제: 특별소득공제·특별세액공제·월세 세액공제를 신청하지 않은 근로자 연 13만 원). 2026-12-07 원문 확인. 신청 서류는 회사 안내를 따르세요.\nhttps://www.law.go.kr/법령/조세특례제한법/제92조\nhttps://www.law.go.kr/법령/소득세법/제59조의4",
+  "auto": true,
+  "label": "연말정산 실전 16편 · 혼인·표준세액공제",
+  "practical_episode": 16,
+  "approved_by": "희야 12/7(통합센터 전달): 「올려」 + 「실전 02~18을 번호 순서대로 계획 날짜에 맞춰 01에 맡길까요?」에 「그냥 순서대로 만들어」 (IG-YEAREND-PRACTICAL-SERIES-20261207-R1)",
+  "approved_at": "2026-12-07T12:00+09:00",
+  "approval_source": "통합센터 전달(희야 채팅 원문)",
+  "note": "job: studio/jobs/20261207-yearend-catchup/실전16 (FACTS 조특법 제92조·소득세법 제59조의4 제9항 12/7 원문). review_gate 지적 반영(사실불일치 0), 11/24 기준 통과. PLAN 날짜 12:30."
  }
 ]
