@@ -5424,19 +5424,26 @@
   "note": "job: studio/jobs/20261207-yearend-catchup/실전15 (FACTS 조특법 제95조의2·시행령 제95조 12/7 원문). review_gate 지적 반영(사실불일치 0), 11/24 기준 통과. PLAN 날짜 12:30."
  },
  {
-  "id": "ig-ig-yearend-practical17",
+  "id": "ig-yearend-practical17",
   "publish_at": "2026-12-28T12:30+09:00",
   "caption": "맞벌이 공제, 연봉 높은 쪽에\n몰아도 될까요? 👫\n\n항목마다 기준이 달라요.\n의료비는 내가 본인·내 기본공제\n대상자를 위해 낸 것 중 내 총급여의\n3%를 넘는 금액이 대상이에요.\n보험료는 피보험자가, 교육비·기부금은\n대상 가족이 내 기본공제 대상자여야 해요.\n같은 가족을 둘이 중복해서 올릴 수 없어요.\n\n서류는 3묶음으로 정리해요.\n① 의료비 + 돌려받은 실손보험금\n② 월세 계약서 + 등본 + 이체 내역\n③ 기부금 영수증 + 종류\n\n가정 예시로, 남편 총급여 6,000만 원이면\n의료비 문턱이 180만 원,\n아내 총급여 4,000만 원이면 120만 원이에요.\n아내의 기본공제 대상자인 어머니\n병원비 200만 원을 아내가 냈고\n다른 의료비가 없다면\n(200만 − 120만) × 15% = 12만 원이에요.\n\n연봉이 낮다는 이유만으로 옮길 수는 없어요.\n오늘은 영수증마다 낸 사람과\n대상 가족을 적어 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #맞벌이연말정산 #연말정산서류 #의료비공제",
   "images": [
-   "assets/pickharu/ig/ig-ig-yearend-practical17/01.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical17/02.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical17/03.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical17/04.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical17/05.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical17/06.jpg"
+   "assets/pickharu/ig/ig-yearend-practical17/01.jpg",
+   "assets/pickharu/ig/ig-yearend-practical17/02.jpg",
+   "assets/pickharu/ig/ig-yearend-practical17/03.jpg",
+   "assets/pickharu/ig/ig-yearend-practical17/04.jpg",
+   "assets/pickharu/ig/ig-yearend-practical17/05.jpg",
+   "assets/pickharu/ig/ig-yearend-practical17/06.jpg"
   ],
   "status": "예약",
-  "story_image": "assets/pickharu/ig/ig-ig-yearend-practical17/story.jpg",
-  "comment": "2026년 귀속 기준 · 소득세법 제50조(기본공제·중복 공제 불가), 제59조의4(보험료·의료비·교육비·기부금 세액공제 — 지급한 근로자와 기본공제대상자 요건), 같은 법 시행령 제118조의5. 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/소득세법/제50조\nhttps://www.law.go.kr/법령/소득세법/제59조의4"
+  "story_image": "assets/pickharu/ig/ig-yearend-practical17/story.jpg",
+  "comment": "2026년 귀속 기준 · 소득세법 제50조(기본공제·중복 공제 불가), 제59조의4(보험료·의료비·교육비·기부금 세액공제 — 지급한 근로자와 기본공제대상자 요건), 같은 법 시행령 제118조의5. 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/소득세법/제50조\nhttps://www.law.go.kr/법령/소득세법/제59조의4",
+  "auto": true,
+  "label": "연말정산 실전 17편 · 맞벌이 공제·서류 3묶음",
+  "practical_episode": 17,
+  "approved_by": "희야 12/7(통합센터 전달): 「올려」 + 「실전 02~18을 번호 순서대로 계획 날짜에 맞춰 01에 맡길까요?」에 「그냥 순서대로 만들어」 (IG-YEAREND-PRACTICAL-SERIES-20261207-R1)",
+  "approved_at": "2026-12-07T12:00+09:00",
+  "approval_source": "통합센터 전달(희야 채팅 원문)",
+  "note": "job: studio/jobs/20261207-yearend-catchup/실전17 (FACTS 소득세법 제50조·제59조의4 12/7 원문). review_gate 지적 반영(사실불일치 0), 11/24 기준 통과. PLAN 날짜 12:30."
  }
 ]
