@@ -5733,19 +5733,26 @@
   "note": "job: studio/jobs/20261207-yearend-catchup/실전16 (FACTS 조특법 제92조·소득세법 제59조의4 제9항 12/7 원문). review_gate 지적 반영(사실불일치 0), 11/24 기준 통과. PLAN 날짜 12:30."
  },
  {
-  "id": "ig-ig-yearend-practical18",
+  "id": "ig-yearend-practical18",
   "publish_at": "2026-12-29T12:30+09:00",
   "caption": "소득공제 100만 원이면\n얼마나 돌려받을까요? 🧮\n\n연말정산은 이 순서로 계산해요.\n① 근로소득금액에서 소득공제를 빼\n과세표준을 구하고\n② 과세표준을 구간별로 나눠 각 구간에\n세율(6·15·24%…)을 곱해 합한 게\n산출세액이에요.\n③ 여기서 세액공제를 빼 결정세액을\n만들고, 한 해 동안 급여에서 뗀\n세금 합계(기납부세액)와 비교해요.\n결정세액이 더 작으면 차액을 돌려받고,\n더 크면 차액을 더 내요.\n\n가정 예시로, 소득공제로 줄어든\n과세표준 100만 원에 모두 15% 세율이\n적용되면 세금은 15만 원 줄어요.\n세액공제 15만 원은 세금이 15만 원\n그대로 줄어요. 소득공제 금액이\n환급액은 아니에요.\n\n결정세액 120만 원에 기납부세액\n150만 원이면 30만 원 환급,\n결정세액 160만 원이면 10만 원을 더 내요.\n추가 납부세액이 10만 원을 넘으면\n2~4월 급여에서 나눠 낼 수 있어요.\n\n연말정산으로 세금을 냈고 지급명세서가\n제출됐다면, 누락한 공제로 더 낸 세금은\n연말정산세액 납부기한이 지난 뒤 5년 안에\n세무서에 경정청구할 수 있어요.\n공제신고서를 안 내면 본인 기본공제와\n표준세액공제만 적용돼요.\n\n오늘은 작년 원천징수영수증에서\n결정세액·기납부세액 칸을 찾아보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #결정세액 #경정청구 #연말정산환급",
   "images": [
-   "assets/pickharu/ig/ig-ig-yearend-practical18/01.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical18/02.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical18/03.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical18/04.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical18/05.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical18/06.jpg"
+   "assets/pickharu/ig/ig-yearend-practical18/01.jpg",
+   "assets/pickharu/ig/ig-yearend-practical18/02.jpg",
+   "assets/pickharu/ig/ig-yearend-practical18/03.jpg",
+   "assets/pickharu/ig/ig-yearend-practical18/04.jpg",
+   "assets/pickharu/ig/ig-yearend-practical18/05.jpg",
+   "assets/pickharu/ig/ig-yearend-practical18/06.jpg"
   ],
   "status": "예약",
-  "story_image": "assets/pickharu/ig/ig-ig-yearend-practical18/story.jpg",
-  "comment": "2026년 귀속 기준 · 소득세법 제137조(연말정산 계산 순서·환급·추가 납부 분납), 제55조(종합소득세율), 국세기본법 제45조의2(연말정산 납부기한 뒤 5년 이내 경정청구). 2026-12-07 원문 확인. 실제 금액은 개인별로 달라요.\nhttps://www.law.go.kr/법령/소득세법/제137조\nhttps://www.law.go.kr/법령/국세기본법/제45조의2"
+  "story_image": "assets/pickharu/ig/ig-yearend-practical18/story.jpg",
+  "comment": "2026년 귀속 기준 · 소득세법 제137조(연말정산 계산 순서·환급·추가 납부 분납), 제55조(종합소득세율), 국세기본법 제45조의2(연말정산 납부기한 뒤 5년 이내 경정청구). 2026-12-07 원문 확인. 실제 금액은 개인별로 달라요.\nhttps://www.law.go.kr/법령/소득세법/제137조\nhttps://www.law.go.kr/법령/국세기본법/제45조의2",
+  "auto": true,
+  "label": "연말정산 실전 18편 · 최종 점검(결정세액·경정청구)",
+  "practical_episode": 18,
+  "approved_by": "희야 12/7(통합센터 전달): 「올려」 + 「실전 02~18을 번호 순서대로 계획 날짜에 맞춰 01에 맡길까요?」에 「그냥 순서대로 만들어」 (IG-YEAREND-PRACTICAL-SERIES-20261207-R1)",
+  "approved_at": "2026-12-07T12:00+09:00",
+  "approval_source": "통합센터 전달(희야 채팅 원문)",
+  "note": "job: studio/jobs/20261207-yearend-catchup/실전18 (FACTS 소득세법 제137조·제55조·국세기본법 제45조의2 12/7 원문). review_gate 지적 반영(사실불일치 0), 11/24 기준 통과. PLAN 날짜 12:30."
  }
 ]
