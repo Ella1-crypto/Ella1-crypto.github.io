@@ -5494,19 +5494,26 @@
   "memo": "🎵 음악 넣어 자동 게시: Level"
  },
  {
-  "id": "ig-ig-yearend-practical08",
+  "id": "ig-yearend-practical08",
   "publish_at": "2026-12-15T12:30+09:00",
   "caption": "연말정산에서 자동으로 빠지는 칸,\n내가 확인할 칸은 뭘까요? 👶\n\n근로소득세액공제는 자동이에요.\n근로소득 산출세액 130만 원까지 55%,\n넘는 금액은 30%를 빼 주고,\n한도는 총급여 3,300만 원 이하 74만 원,\n4,300만 원이 되면 66만 원까지 줄고\n7천만 원까지는 66만 원이에요.\n\n자녀세액공제는 직접 확인해요.\n내 기본공제 대상자인 13세 이상\n자녀·손자녀가 1명이면 25만 원,\n2명이면 55만 원, 3명째부터는\n1명당 40만 원을 더해요.\n올해 출산·입양 신고를 했다면\n첫째 30만, 둘째 50만,\n셋째 이상 70만 원을 더 빼 줘요.\n\n가정 예시로, 총급여 4,000만 원에\n산출세액 150만 원이면 근로소득세액공제는\n77만 5천 원이지만 한도 68만 4천 원까지예요.\n13세 이상 자녀 2명이면 55만 원,\n올해 둘째를 낳았다면 50만 원을 더해\n자녀세액공제 105만 원이에요.\n\n자녀는 부부 중 한 사람만 기본공제로\n올릴 수 있고, 자녀세액공제도\n그 사람에게 붙어요.\n\n오늘은 13세 이상 자녀 수와\n올해 출산 여부를 적어 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #자녀세액공제 #근로소득세액공제 #출산세액공제",
   "images": [
-   "assets/pickharu/ig/ig-ig-yearend-practical08/01.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical08/02.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical08/03.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical08/04.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical08/05.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical08/06.jpg"
+   "assets/pickharu/ig/ig-yearend-practical08/01.jpg",
+   "assets/pickharu/ig/ig-yearend-practical08/02.jpg",
+   "assets/pickharu/ig/ig-yearend-practical08/03.jpg",
+   "assets/pickharu/ig/ig-yearend-practical08/04.jpg",
+   "assets/pickharu/ig/ig-yearend-practical08/05.jpg",
+   "assets/pickharu/ig/ig-yearend-practical08/06.jpg"
   ],
   "status": "예약",
-  "story_image": "assets/pickharu/ig/ig-ig-yearend-practical08/story.jpg",
-  "comment": "2026년 귀속 기준 · 소득세법 제59조(근로소득세액공제율·한도), 제59조의2(기본공제 대상인 13세 이상 자녀·손자녀 1명 25만 원, 2명 55만 원, 3명부터는 2명 초과 1명당 40만 원 추가; 출산·입양 신고한 해 첫째 30만·둘째 50만·셋째 이상 70만 원), 제50조(기본공제대상자·중복 불가). 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/소득세법/제59조\nhttps://www.law.go.kr/법령/소득세법/제59조의2"
+  "story_image": "assets/pickharu/ig/ig-yearend-practical08/story.jpg",
+  "comment": "2026년 귀속 기준 · 소득세법 제59조(근로소득세액공제율·한도), 제59조의2(기본공제 대상인 13세 이상 자녀·손자녀 1명 25만 원, 2명 55만 원, 3명부터는 2명 초과 1명당 40만 원 추가; 출산·입양 신고한 해 첫째 30만·둘째 50만·셋째 이상 70만 원), 제50조(기본공제대상자·중복 불가). 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/소득세법/제59조\nhttps://www.law.go.kr/법령/소득세법/제59조의2",
+  "auto": true,
+  "label": "연말정산 실전 8편 · 근로소득·자녀 세액공제",
+  "practical_episode": 8,
+  "approved_by": "희야 12/7(통합센터 전달): 「올려」 + 「실전 02~18을 번호 순서대로 계획 날짜에 맞춰 01에 맡길까요?」에 「그냥 순서대로 만들어」 (IG-YEAREND-PRACTICAL-SERIES-20261207-R1)",
+  "approved_at": "2026-12-07T12:00+09:00",
+  "approval_source": "통합센터 전달(희야 채팅 원문)",
+  "note": "job: studio/jobs/20261207-yearend-catchup/실전08 (FACTS 소득세법 제59조·제59조의2 12/7 원문). review_gate 지적 반영(사실불일치 0), 11/24 기준 통과. PLAN 날짜 12:30."
  }
 ]
