@@ -5401,19 +5401,42 @@
   "note": "job: studio/jobs/20261207-yearend-catchup/실전14 (FACTS 소득세법 제59조의4·조특법 제58·76조 12/7 원문). review_gate 지적 반영(사실불일치 0), 11/24 기준 통과. PLAN 날짜 12:30."
  },
  {
-  "id": "ig-ig-yearend-practical15",
+  "id": "ig-yearend-practical15",
   "publish_at": "2026-12-23T12:30+09:00",
   "caption": "월세, 이체만 하면\n공제가 될까요? 🏠\n\n12월 31일 기준 무주택 세대의 세대주\n(세대주가 주택 공제를 안 받으면\n세대원도)로 총급여 8천만 원 이하,\n종합소득금액 7천만 원 이하면\n월세의 15%를 세액공제해요.\n총급여 5,500만 원 이하(종합소득금액\n4,500만 원 이하)는 17%예요.\n월세액은 연 1천만 원까지 들어가요.\n집은 국민주택규모이거나\n기준시가 4억 원 이하(오피스텔·고시원\n포함)여야 해요.\n\n서류 3종: 주민등록등본(계약서와 주소가\n같아야 해요), 본인 또는 기본공제 대상자\n명의 임대차계약서 사본, 이체 내역 등\n월세 지급 증빙이에요.\n(국세청 월세액 세액공제 안내 기준)\n\n가정 예시로, 총급여 4,800만 원이\n월세 60만 원 × 12 = 720만 원을 냈다면\n720만 원 × 17% = 122만 4천 원이에요.\n\n세대주와 배우자 주소지가 다른\n시·군·구고 배우자도 요건을 다 갖추면\n배우자도 추가로 신청할 수 있어요.\n부부 합쳐 연 1천만 원까지예요.\n\n오늘은 등본 주소와 계약서 주소가\n같은지 먼저 대조해 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #월세세액공제 #월세공제 #연말정산서류",
   "images": [
-   "assets/pickharu/ig/ig-ig-yearend-practical15/01.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical15/02.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical15/03.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical15/04.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical15/05.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical15/06.jpg"
+   "assets/pickharu/ig/ig-yearend-practical15/01.jpg",
+   "assets/pickharu/ig/ig-yearend-practical15/02.jpg",
+   "assets/pickharu/ig/ig-yearend-practical15/03.jpg",
+   "assets/pickharu/ig/ig-yearend-practical15/04.jpg",
+   "assets/pickharu/ig/ig-yearend-practical15/05.jpg",
+   "assets/pickharu/ig/ig-yearend-practical15/06.jpg"
   ],
   "status": "예약",
-  "story_image": "assets/pickharu/ig/ig-ig-yearend-practical15/story.jpg",
-  "comment": "2026년 귀속 기준 · 조세특례제한법 제95조의2(월세액 세액공제), 같은 법 시행령 제95조(주택·주소·계약 요건). 2026-12-07 원문 확인. 서류 목록은 국세청 월세액 세액공제 안내(2026-11-29 확인) 기준.\nhttps://www.law.go.kr/법령/조세특례제한법/제95조의2\nhttps://www.law.go.kr/법령/조세특례제한법시행령/제95조"
+  "story_image": "assets/pickharu/ig/ig-yearend-practical15/story.jpg",
+  "comment": "2026년 귀속 기준 · 조세특례제한법 제95조의2(월세액 세액공제), 같은 법 시행령 제95조(주택·주소·계약 요건). 2026-12-07 원문 확인. 서류 목록은 국세청 월세액 세액공제 안내(2026-11-29 확인) 기준.\nhttps://www.law.go.kr/법령/조세특례제한법/제95조의2\nhttps://www.law.go.kr/법령/조세특례제한법시행령/제95조",
+  "auto": true,
+  "label": "연말정산 실전 15편 · 월세 세액공제",
+  "practical_episode": 15,
+  "approved_by": "희야 12/7(통합센터 전달): 「올려」 + 「실전 02~18을 번호 순서대로 계획 날짜에 맞춰 01에 맡길까요?」에 「그냥 순서대로 만들어」 (IG-YEAREND-PRACTICAL-SERIES-20261207-R1)",
+  "approved_at": "2026-12-07T12:00+09:00",
+  "approval_source": "통합센터 전달(희야 채팅 원문)",
+  "note": "job: studio/jobs/20261207-yearend-catchup/실전15 (FACTS 조특법 제95조의2·시행령 제95조 12/7 원문). review_gate 지적 반영(사실불일치 0), 11/24 기준 통과. PLAN 날짜 12:30."
+ },
+ {
+  "id": "ig-ig-yearend-practical17",
+  "publish_at": "2026-12-28T12:30+09:00",
+  "caption": "맞벌이 공제, 연봉 높은 쪽에\n몰아도 될까요? 👫\n\n항목마다 기준이 달라요.\n의료비는 내가 본인·내 기본공제\n대상자를 위해 낸 것 중 내 총급여의\n3%를 넘는 금액이 대상이에요.\n보험료는 피보험자가, 교육비·기부금은\n대상 가족이 내 기본공제 대상자여야 해요.\n같은 가족을 둘이 중복해서 올릴 수 없어요.\n\n서류는 3묶음으로 정리해요.\n① 의료비 + 돌려받은 실손보험금\n② 월세 계약서 + 등본 + 이체 내역\n③ 기부금 영수증 + 종류\n\n가정 예시로, 남편 총급여 6,000만 원이면\n의료비 문턱이 180만 원,\n아내 총급여 4,000만 원이면 120만 원이에요.\n아내의 기본공제 대상자인 어머니\n병원비 200만 원을 아내가 냈고\n다른 의료비가 없다면\n(200만 − 120만) × 15% = 12만 원이에요.\n\n연봉이 낮다는 이유만으로 옮길 수는 없어요.\n오늘은 영수증마다 낸 사람과\n대상 가족을 적어 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #맞벌이연말정산 #연말정산서류 #의료비공제",
+  "images": [
+   "assets/pickharu/ig/ig-ig-yearend-practical17/01.jpg",
+   "assets/pickharu/ig/ig-ig-yearend-practical17/02.jpg",
+   "assets/pickharu/ig/ig-ig-yearend-practical17/03.jpg",
+   "assets/pickharu/ig/ig-ig-yearend-practical17/04.jpg",
+   "assets/pickharu/ig/ig-ig-yearend-practical17/05.jpg",
+   "assets/pickharu/ig/ig-ig-yearend-practical17/06.jpg"
+  ],
+  "status": "예약",
+  "story_image": "assets/pickharu/ig/ig-ig-yearend-practical17/story.jpg",
+  "comment": "2026년 귀속 기준 · 소득세법 제50조(기본공제·중복 공제 불가), 제59조의4(보험료·의료비·교육비·기부금 세액공제 — 지급한 근로자와 기본공제대상자 요건), 같은 법 시행령 제118조의5. 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/소득세법/제50조\nhttps://www.law.go.kr/법령/소득세법/제59조의4"
  }
 ]
