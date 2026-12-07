@@ -5068,5 +5068,21 @@
   "approved_at": "2026-12-07T12:00+09:00",
   "approval_source": "통합센터 전달(희야 채팅 원문)",
   "note": "job: studio/jobs/20261207-yearend-catchup/실전03 (FACTS 소득세법 제51조의3·제52조 12/7 원문). review_gate 지적 8건 반영, 11/24 기준 통과. 12/9 20:30은 ig-sidejob01-shortform라 12:30 자리."
+ },
+ {
+  "id": "ig-ig-yearend-practical04",
+  "publish_at": "2026-12-10T12:30+09:00",
+  "caption": "전세대출·주담대 있는데\n연말정산에 빠뜨린 조건 있나요? 🏠\n\n전세대출 원리금 상환액: 12월 31일\n기준 무주택 세대의 세대주인 근로자가\n대상이에요. 세대주가 주택 관련 공제를\n안 받으면 근로소득 있는 세대원도 돼요.\n올해 갚은 원리금의 40%를 소득공제하고,\n청약저축 공제와 합해 연 400만 원까지예요.\n\n주택담보대출 이자: 12월 31일 기준\n무주택 또는 1주택 세대의 세대주가\n취득 당시 기준시가 6억 원 이하 집에\n저당권을 설정하고 금융회사·주택도시기금\n에서 빌린 장기 대출의 이자를 소득공제해요.\n한도는 전세대출 원리금·청약저축 공제와\n합해서 봐요. 15년 이상이면 기본 800만 원,\n15년 이상·고정금리·비거치식이면\n2,000만 원, 둘 중 하나면 1,800만 원,\n10년 이상·둘 중 하나면 600만 원이에요.\n\n가정 예시로, 전세대출 원리금\n600만 원을 갚았다면 240만 원,\n15년·고정·비거치 주담대 이자\n900만 원이면 900만 원 전액이\n소득공제예요. 세금 감소액은\n세율에 따라 달라요.\n\n전세대출 공제는 무주택 세대만,\n주담대 이자는 세대 구성원 집까지\n2주택 이상이면 안 되고, 세대주가\n아니면 실제 살 때만 돼요.\n공제를 신청해야 적용돼요.\n\n오늘은 올해 갚은 금액을 확인해\n전세대출은 원리금, 주담대는 이자만\n따로 적어 두세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #전세대출공제 #주택담보대출이자공제 #소득공제",
+  "images": [
+   "assets/pickharu/ig/ig-ig-yearend-practical04/01.jpg",
+   "assets/pickharu/ig/ig-ig-yearend-practical04/02.jpg",
+   "assets/pickharu/ig/ig-ig-yearend-practical04/03.jpg",
+   "assets/pickharu/ig/ig-ig-yearend-practical04/04.jpg",
+   "assets/pickharu/ig/ig-ig-yearend-practical04/05.jpg",
+   "assets/pickharu/ig/ig-ig-yearend-practical04/06.jpg"
+  ],
+  "status": "예약",
+  "story_image": "assets/pickharu/ig/ig-ig-yearend-practical04/story.jpg",
+  "comment": "2026년 귀속 기준 · 소득세법 제52조 제4항(주택임차자금 원리금 상환액의 40%, 청약저축 공제와 합해 연 400만 원), 제5·6항(취득 당시 기준시가 6억 원 이하 주택의 장기주택저당차입금 이자, 한도 600만~2,000만 원), 제8항(신청 시 적용). 2026-12-07 원문 확인. 주택 규모·차입금 요건 세부는 회사 안내를 확인하세요.\nhttps://www.law.go.kr/법령/소득세법/제52조"
  }
 ]
