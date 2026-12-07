@@ -2446,5 +2446,35 @@
   "post_id": "18079187510773447",
   "published_at": "2026-12-04T20:30+09:00",
   "reply_id": "18200053219399962"
+ },
+ {
+  "id": "info-20261207-oliveyoung-awards",
+  "publish_at": "2026-12-07T18:55:00+09:00",
+  "status": "예약",
+  "text": "올영 어워즈에서 크림 고를 때, 집이랑 회사에 하나씩 둘 거면 에스네이처부터 볼 듯해 🧴\n60ml 두 개에 21,900원. 에스트라는 25,400원인데 80ml 크림 하나에 립밤 10g이 붙어.\n같은 크림 기획이라도 내 서랍에 뭐가 비었는지 보면 답이 달라져. 스치니들은 크림 두 통이 좋아, 립밤 조합이 좋아?",
+  "reply": "세럼도 구성이 꽤 달라. 아누아는 30ml 두 병에 27,400원, 토리든은 본품 50ml에 리필 50ml 두 팩이 든 기획이 34,900원. 토리든엔 작은 세럼과 크림도 들어 있어. 12/7 기획전 표시가 기준이고, 옵션·쿠폰에 따라 달라질 수 있어.\nhttps://www.oliveyoung.co.kr/store/planshop/getPlanShopDetail.do?dispCatNo=500000100019BUM",
+  "approved_by": "희야",
+  "approval_source": "msg_01a24df8-b319-7573-93e3-6258667999d3",
+  "approved_at": "2026-12-07T09:50:22+09:00",
+  "editorial_slot": "2026-12-07-base",
+  "topic_key": "oliveyoung-awards-skincare",
+  "channel": "threads-pickharu",
+  "account": "pick.haru__1",
+  "kind": "정보",
+  "expires_at": "2026-12-30T23:59:00+09:00",
+  "thread": [
+   "성수 갈 사람은 날짜도 저장해 둬 💚 온라인 기획전은 12/30까지, 올리브영N 성수 트렌드파운틴은 12/28까지, 트렌드팟은 12/27까지야. 두 공간을 한 번에 보려면 27일까지!\nhttps://corp.oliveyoung.com/ko/newsroom/press/386"
+  ],
+  "label": "올리브영 어워즈 스킨케어 6종 비교",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261207-oliveyoung-awards",
+   "at": "2026-12-07T09:47:54+09:00",
+   "via": "chat",
+   "source_message_id": "msg_01a24df8-b319-7573-93e3-6258667999d3",
+   "approval_quote": "Dailyfit pick.haru__1 스레드 계속 안올라간거같은데 확인해보고 큐 올려",
+   "reviewed_content_hash": "5713e413d1c8501d697359bd3c4b3176ecea087d6d0b8b87528bb7a04499c41b"
+  },
+  "approved_content_hash": "5713e413d1c8501d697359bd3c4b3176ecea087d6d0b8b87528bb7a04499c41b"
  }
 ]
