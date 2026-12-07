@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "akarachi-chiikawa-camera-blue6",
+   "title": "아카라치 × 먼작귀 미니 카메라 릴스 2판 (12/7 20:30 auto)",
+   "kind": "video",
+   "video": "akarachi-chiikawa-camera-blue6/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "희야 수정 4가지: 폰 안 실제 사진 · 끝 장 고른 배치 · 지마켓산스 Bold · 2배 렌더 10Mbps, 음성+Pink Confetti −11.6 LUFS 29.2초",
+   "created": "2026-12-07T18:26:53+09:00",
+   "v": 1796635613
+  },
+  {
    "id": "ig-yearend-preview-poll-1217-reel-d",
    "title": "연말정산 미리보기 투표 릴스 (12/17 16:30 auto)",
    "kind": "video",
@@ -10,22 +21,6 @@
    "changes": "희야 확정 판(D판 4장면)·훅 A·첫 장면 커서 글자 밖, 23.3초 −11.0 LUFS, Bubbly",
    "created": "2026-12-07T18:10:15+09:00",
    "v": 1796634615
-  },
-  {
-   "id": "akarachi-chiikawa-camera-blue6",
-   "title": "아카라치 × 먼작귀 미니 카메라 3종 · 라일락 6판",
-   "kind": "video",
-   "video": "akarachi-chiikawa-camera-blue6/reel.mp4",
-   "fps": 25,
-   "state": "확정",
-   "changes": "의자 없는 표지 · 원본 상품 누끼 · 한국어 음성 · 6장",
-   "created": "2026-12-07T16:42:01+09:00",
-   "v": 1796629321,
-   "review_copy": {
-    "caption": "이 얼굴이 렌즈캡이었어요 📸\n파자마 차림을 닮은 실리콘 커버에 캐릭터 얼굴 렌즈캡을 얹은 아카라치 미니 카메라예요. 분홍 치이카와, 하늘색 가르마(하치와레), 노란 토끼(우사기) 중 어떤 색이 취향인가요?\n\n사진·동영상 촬영을 지원하고, 먼작귀 포토 프레임 28종에 데코 스티커와 액정 닦이까지 챙겼어요. 12월 7일 카카오톡 선물하기에서 단독 선공개됐어요. 선물하기에서 ‘먼작귀 미니 카메라’로 찾아보세요.\n#아카라치 #치이카와 #먼작귀 #미니카메라 #카카오톡선물하기",
-    "comment": "제품 사진·구성은 파이낸스투데이 기사에 실린 아카라치 미니 카메라 자료를 참고했어요. https://www.fntoday.co.kr/news/articleView.html?idxno=403617\n카카오톡 선물하기 상품 보기 https://kko.to/WV4npxKSMH"
-   },
-   "replaced_by": "rl-akarachi-chiikawa-camera-20261207"
   },
   {
    "id": "mcd-chiikawa-happymeal-blue6",
@@ -6087,5 +6082,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-07T18:14:06+09:00"
+ "updated": "2026-12-07T18:26:53+09:00"
 }
