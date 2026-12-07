@@ -6278,11 +6278,11 @@
   "caption": "이 얼굴이 렌즈캡이었어요 📸\n파자마 차림을 닮은 실리콘 커버에\n캐릭터 얼굴 렌즈캡을 얹은\n아카라치 먼작귀 미니 카메라예요.\n\n분홍 치이카와, 하늘색 하치와레,\n노란 우사기 중 어떤 색이 취향인가요?\n댓글로 골라 주세요.\n\n사진·동영상 촬영을 지원하고\n먼작귀 포토 프레임 28종에\n데코 스티커, 액정 닦이까지 챙겼어요.\n\n12월 7일 카카오톡 선물하기에서\n단독 선공개됐어요.\n선물하기에서 ‘먼작귀 미니 카메라’로\n찾아보세요.\n\n마음에 들면 저장해 두고\n선물할 친구에게 공유해 주세요.\n지금 선물하세요 🎁\n\n#아카라치 #치이카와 #먼작귀 #미니카메라 #카카오톡선물하기",
   "video": "assets/pickharu/ig/rl-akarachi-chiikawa-camera-20261207/reel.mp4",
   "share_to_feed": false,
-  "status": "보류",
+  "status": "예약",
   "comment": "제품 사진·구성은 파이낸스투데이 기사에 실린 아카라치 미니 카메라 자료를 참고했어요. 2026-12-07 확인.\nhttps://www.fntoday.co.kr/news/articleView.html?idxno=403617\n카카오톡 선물하기 상품 보기 https://kko.to/WV4npxKSMH\n🎵 Pink Confetti · Meta Sound Collection",
-  "auto": false,
+  "auto": true,
   "label": "아카라치 × 먼작귀 미니 카메라 3종 릴스 (카카오 선물하기 선공개, 제휴 링크 미발급·[광고] 없음)",
-  "approved_by": "희야 12/7(통합센터 채팅): 「치아카와 카메라 올려야되지않나」 → 통합센터 안 「오늘 20:30 실전 01 카드 자리를 카메라 릴스로 바꾸기, 메타 음악 섞어 auto」에 「ㅇㅇ」 (IG-AKARACHI-CAMERA-1207-R1) ∥ 희야 12/7 수정 「휴대폰 안에 이미지 넣어주고 / 마지막 장 배치 잘 해주고 / 글씨도 잘 보이는 폰트로」·「해상도 높이고」 반영(2판)",
+  "approved_by": "희야 12/7(통합센터 채팅): 「치아카와 카메라 올려야되지않나」 → 통합센터 안 「오늘 20:30 실전 01 카드 자리를 카메라 릴스로 바꾸기, 메타 음악 섞어 auto」에 「ㅇㅇ」 (IG-AKARACHI-CAMERA-1207-R1) ∥ 희야 12/7 수정 「휴대폰 안에 이미지 넣어주고 / 마지막 장 배치 잘 해주고 / 글씨도 잘 보이는 폰트로」·「해상도 높이고」 반영(2판) ∥ 희야 12/7(통합센터 채팅) R2 판: 「이 판으로 오늘 20:30에 자동 게시로 예약할까요?」에 「Ok」 (IG-AKARACHI-CAMERA-1207-R2)",
   "approval_source": "통합센터 전달(희야 원문)",
   "approved_at": "2026-12-07T18:13+09:00",
   "bgm": {
@@ -6290,8 +6290,7 @@
    "title": "Pink Confetti (Instrumental)",
    "license": "Meta Sound Collection"
   },
-  "memo": "2판(12/7 18:4x): 01 세션이 다시 그림 — 2160×3840→1080×1920, 10Mbps CBR, 지마켓산스 Bold, 폰 안 기사 사진, 끝 장 고른 배치. 한국어 음성(edge-tts) + Pink Confetti 덕킹 −11.6 LUFS, 29.2초. 카카오 CTA 「지금 선물하세요」. 제휴 링크 미발급이라 [광고]·인포크 번호 없음.",
-  "review_id": "akarachi-chiikawa-camera-blue6",
-  "stop_reason": "보류(통합센터 지시 12/7 18:4x): 2판 시트에 희야 OK가 나면 「예약」으로 되돌림. 영상은 이미 2판(7541743)."
+  "memo": "R2(12/7 18:5x): Codex 원본 라일락 6판에서 4가지만 고침(폰 화면 실제 사진·끝 장 고른 배치+「지금 선물하세요」·지마켓산스 Bold·2배 렌더 10Mbps). 원본 음성·타이밍 15.18초 + Pink Confetti 덕킹 −11.5 LUFS. 카카오 CTA. 제휴 링크 미발급이라 [광고]·인포크 번호 없음.",
+  "review_id": "akarachi-chiikawa-camera-blue6"
  }
 ]
