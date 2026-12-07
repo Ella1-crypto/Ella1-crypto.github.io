@@ -5118,19 +5118,26 @@
   "note": "스레드 15탄(jt-20261122) 원문·첫 댓글 범위. 16탄 판(yt-clean 8장). 12/11 20:30. 10분 뒤 릴스(음악 섞어 auto)."
  },
  {
-  "id": "ig-ig-yearend-practical05",
+  "id": "ig-yearend-practical05",
   "publish_at": "2026-12-11T12:30+09:00",
   "caption": "청약통장에 넣은 돈,\n다 공제될까요? 🏦\n\n일용근로자를 뺀 총급여 7천만 원 이하\n근로소득자가 대상이에요.\n올해 내내 무주택인 세대이고\n12월 31일 기준 세대주나 그 배우자라면\n주택청약종합저축에 넣은 돈의 40%를\n소득공제해요.\n연 300만 원까지만 공제 대상이고\n전세대출 원리금 공제와 합해\n연 400만 원 한도예요.\n\n방법: 올해 납입액을 확인하고,\n무주택 확인서를 은행(저축 취급기관)에\n내년 2월 말까지 내야 해요.\n\n가정 예시로, 월 25만 원씩\n300만 원을 넣었다면 120만 원\n소득공제예요. 360만 원을 넣었어도\n300만 원까지만이라 똑같이 120만 원이에요.\n세금 감소액은 세율에 따라 달라요.\n\n주택 당첨 등 외의 사유로 올해\n중도해지하면 올해 납입액은 공제가 안 돼요.\n가입일부터 5년 안에 해지하거나\n국민주택규모 초과 주택에 당첨되면\n공제받은 뒤 납입액(연 300만 원 한도)\n누계의 6%를 추징해요.\n(사망·해외이주 등은 예외)\n\n오늘은 올해 청약 납입액과\n무주택 확인서 제출 여부를 확인해 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #청약통장소득공제 #주택청약종합저축 #소득공제",
   "images": [
-   "assets/pickharu/ig/ig-ig-yearend-practical05/01.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical05/02.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical05/03.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical05/04.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical05/05.jpg",
-   "assets/pickharu/ig/ig-ig-yearend-practical05/06.jpg"
+   "assets/pickharu/ig/ig-yearend-practical05/01.jpg",
+   "assets/pickharu/ig/ig-yearend-practical05/02.jpg",
+   "assets/pickharu/ig/ig-yearend-practical05/03.jpg",
+   "assets/pickharu/ig/ig-yearend-practical05/04.jpg",
+   "assets/pickharu/ig/ig-yearend-practical05/05.jpg",
+   "assets/pickharu/ig/ig-yearend-practical05/06.jpg"
   ],
   "status": "예약",
-  "story_image": "assets/pickharu/ig/ig-ig-yearend-practical05/story.jpg",
-  "comment": "2026년 귀속 기준 · 조세특례제한법 제87조 제2항(공제 대상 납입액 연 300만 원 한도, 공제율 40%, 총급여 7천만 원 이하 무주택 세대의 세대주·배우자), 제4항(무주택 확인서는 다음 해 2월 말까지 취급기관에 제출), 제5항(전세대출 원리금 공제와 합해 연 400만 원), 제7항(5년 내 해지·국민주택규모 초과 당첨 시 6% 추징). 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/조세특례제한법/제87조"
+  "story_image": "assets/pickharu/ig/ig-yearend-practical05/story.jpg",
+  "comment": "2026년 귀속 기준 · 조세특례제한법 제87조 제2항(공제 대상 납입액 연 300만 원 한도, 공제율 40%, 총급여 7천만 원 이하 무주택 세대의 세대주·배우자), 제4항(무주택 확인서는 다음 해 2월 말까지 취급기관에 제출), 제5항(전세대출 원리금 공제와 합해 연 400만 원), 제7항(5년 내 해지·국민주택규모 초과 당첨 시 6% 추징). 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/조세특례제한법/제87조",
+  "auto": true,
+  "label": "연말정산 실전 5편 · 청약통장 소득공제",
+  "practical_episode": 5,
+  "approved_by": "희야 12/7(통합센터 전달): 「올려」 + 「실전 02~18을 번호 순서대로 계획 날짜에 맞춰 01에 맡길까요?」에 「그냥 순서대로 만들어」 (IG-YEAREND-PRACTICAL-SERIES-20261207-R1)",
+  "approved_at": "2026-12-07T12:00+09:00",
+  "approval_source": "통합센터 전달(희야 채팅 원문)",
+  "note": "job: studio/jobs/20261207-yearend-catchup/실전05 (FACTS 조특법 제87조 12/7 원문). review_gate 지적 7건 반영, 11/24 기준 통과. 12/11 20:30은 15탄 자리라 12:30."
  }
 ]
