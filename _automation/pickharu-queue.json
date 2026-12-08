@@ -2553,7 +2553,7 @@
   "reply": "국내 출시 일정·구매 방침 취재 https://www.kukinews.com/article/view/kuk202612070097\n한국맥도날드 이달의 해피밀 https://www.mcdonalds.co.kr/kor/happy-meal",
   "expires_at": "2026-12-10T00:00+09:00",
   "publish_at": "2026-12-08T18:55+09:00",
-  "status": "올리는 중",
+  "status": "올림",
   "review_approval": {
    "via": "chat",
    "at": "2026-12-07T16:23:35+09:00",
@@ -2564,6 +2564,9 @@
    "reviewed_content_hash": "8930b2d175b488c53de50d5fb8e7bbdea90f5e93fa0157e48757da5129c044a4"
   },
   "approved_content_hash": "8930b2d175b488c53de50d5fb8e7bbdea90f5e93fa0157e48757da5129c044a4",
-  "account": "pick.haru__1"
+  "account": "pick.haru__1",
+  "post_id": "18155658343551030",
+  "published_at": "2026-12-08T18:55+09:00",
+  "reply_id": "17919769470491276"
  }
 ]
