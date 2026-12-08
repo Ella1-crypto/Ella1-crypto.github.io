@@ -2691,7 +2691,7 @@
  },
  {
   "id": "jt-20261209-savings-ratio",
-  "publish_at": "2026-12-09T09:30+09:00",
+  "publish_at": "2026-12-10T09:30+09:00",
   "text": "월급날 지나고 일주일,\n남는 돈이 매달 다르지 않아? 💸\n\n순서 하나만 바꾸면 돼\n③에 원문 예시 숫자까지 있어 👇\n\nKB국민은행 「KB의 생각」 글에 따르면\n쓰고 남은 돈을 저축하면\n그달 지출 따라 저축액이 계속 흔들린대\n\n그래서 순서를 바꿔\n실수령액 − 고정지출 − 최소 생활비\n= 저축 가능액\n\n① 고정지출\n월세·관리비·대출 원금과 이자\n보험료·통신비·교통비·구독\n\n② 최소 생활비\n식비·생필품처럼 줄이기 어려운 최소 금액\n외식·쇼핑은 빼고\n\n③ 남는 숫자가 저축 가능액\n원문 예시는 월 소득 250만 원\n→ 50만 원(20%)\n예시일 뿐이라 칸 순서만 가져와\n\n정한 금액은 월급날이나 다음 날\n저축 계좌로 자동이체 걸어 두면\n이어 가기 쉽대 🤍\n\n스치니들은 고정지출 중에\n제일 줄이기 어려운 칸이 뭐야?",
   "reply": "출처: KB국민은행 「KB의 생각」 '월급 받으면 얼마나 저축해야 할까? | 월 저축액 계산하는 법' (11/6 게시, 12/1 확인)\nhttps://kbthink.com/savings/basics/savings-ratio.html\n\n예시표랑 오늘 할 일 3개는 블로그에\nhttps://blog.naver.com/goghibli/224501713214\n\n글 속 금액은 모두 원문 예시야. 특정 금융상품 권유 아님\n\n📅 크몽에서 '출근길 10분 재테크 루틴' 검색",
   "status": "예약",
@@ -2709,20 +2709,21 @@
    "https://kbthink.com/savings/basics/savings-ratio.html"
   ],
   "source_checked_at": "2026-12-01",
-  "note": "블로그 짝 스레드(THREADS-BLOG-CATCHUP-20261207-R1). 재테크 루틴 6일차(5일차 다음). 사실은 20261203_jaetech-day6-savings-ratio/FACTS.md·paste.txt만. 인스타 카드 ig-jaetech01-savings는 표지에 「재테크 10분 1편」이 박혀 스레드 번호와 어긋나 쓰지 않고 블로그 계산 3줄 이미지를 씀. 체험판(7-4077) 뺌, 크몽은 검색 문구만. | 12/8 THREADS-DAILYFIT-FORMAT-FIX: COPY_FORMULA·threads-os·heeya-CLAUDE 양식(짧은 줄 ≤26자·끝까지 읽기 줄·가치 방정식·스치니들 질문)으로 고침. 이미지=스레드 요약 카드(make_ai_cards.py 1080px)",
-  "approved_by": "희야 2026-12-07 09:50 「스레드에고 안올라간거같던데 / 블로그랑 대조해보고 올려」 (통합센터 (3) 채팅. 통합센터 지시 THREADS-BLOG-CATCHUP-20261207-R1: 블로그 대조 뒤 빠진 글 작성·예약까지 승인) / 12/8 양식 수정: 희야 2026-12-08 16:31~16:32 「이거 스레드 양식 왜 안고치고 이렇게 올라갔지? …」 「가치방정식 끝까지 읽기 유도 등 …」 「어떻게 쓰라는 지침이 있었잖아 그거 확인해서 업데이트하고 그렇게 올리라고 해 세션에」 + 16:49 「요약된거나 그런게 올라가야지」 (통합센터 (3) 채팅 uuid 7ac83350-2a5b-4175-b524-4d4e7ef5fb81 · 5274d45b-9ee9-8a45-9033-c9542f4f5f29). 양식만 고침, 사실·시각 그대로",
+  "note": "블로그 짝 스레드(THREADS-BLOG-CATCHUP-20261207-R1). 재테크 루틴 6일차(5일차 다음). 사실은 20261203_jaetech-day6-savings-ratio/FACTS.md·paste.txt만. 인스타 카드 ig-jaetech01-savings는 표지에 「재테크 10분 1편」이 박혀 스레드 번호와 어긋나 쓰지 않고 블로그 계산 3줄 이미지를 씀. 체험판(7-4077) 뺌, 크몽은 검색 문구만. | 12/8 THREADS-DAILYFIT-FORMAT-FIX: COPY_FORMULA·threads-os·heeya-CLAUDE 양식(짧은 줄 ≤26자·끝까지 읽기 줄·가치 방정식·스치니들 질문)으로 고침. 이미지=스레드 요약 카드(make_ai_cards.py 1080px) | 12/8 22시 DAILYFIT-EDITORIAL-PLAN 확정: 12-09T09:30 → 12-10T09:30 (운영기획 2026-12-10-base 자리, 내용 그대로)",
+  "approved_by": "희야 2026-12-07 09:50 「스레드에고 안올라간거같던데 / 블로그랑 대조해보고 올려」 (통합센터 (3) 채팅. 통합센터 지시 THREADS-BLOG-CATCHUP-20261207-R1: 블로그 대조 뒤 빠진 글 작성·예약까지 승인) / 12/8 양식 수정: 희야 2026-12-08 16:31~16:32 「이거 스레드 양식 왜 안고치고 이렇게 올라갔지? …」 「가치방정식 끝까지 읽기 유도 등 …」 「어떻게 쓰라는 지침이 있었잖아 그거 확인해서 업데이트하고 그렇게 올리라고 해 세션에」 + 16:49 「요약된거나 그런게 올라가야지」 (통합센터 (3) 채팅 uuid 7ac83350-2a5b-4175-b524-4d4e7ef5fb81 · 5274d45b-9ee9-8a45-9033-c9542f4f5f29). 양식만 고침, 사실·시각 그대로 / 시각 옮김: 희야 2026-12-08 21:29 「엉 표대로 진행하되 / 양식 지키고 / 이미지는 한장으로 요약 알지? / 블로그랑 맞추고」 (통합센터 (4) 채팅 uuid 19e2ed8a-78df-4add-b8a3-862a73c9c1df, 표 = DAILYFIT-EDITORIAL-PLAN-20261209-R1 + 희야 답 반영)",
   "approval_source": "통합센터 (3) 채팅 jsonl 793546d3-464b-4134-8e07-5db54b805378 · message uuid 7ac83350-2a5b-4175-b524-4d4e7ef5fb81",
   "approved_at": "2026-12-08T16:32:00+09:00",
   "review_approval": {
    "decision": "final_approve",
    "draft_id": "jt-20261209-savings-ratio",
-   "at": "2026-12-08T16:32:00+09:00",
+   "at": "2026-12-08T21:29:22+09:00",
    "via": "chat",
-   "source_message_id": "7ac83350-2a5b-4175-b524-4d4e7ef5fb81",
-   "approval_quote": "어떻게 쓰라는 지침이 있었잖아 그거 확인해서 업데이트하고 그렇게 올리라고 해 세션에",
-   "reviewed_content_hash": "2657fa72b9bbe6af2d99de7a528d36d74c92caac33a63cc5fce7a6a90bc8e0d0"
+   "source_message_id": "19e2ed8a-78df-4add-b8a3-862a73c9c1df",
+   "approval_quote": "엉 표대로 진행하되 / 양식 지키고 / 이미지는 한장으로 요약 알지? / 블로그랑 맞추고",
+   "reviewed_content_hash": "20f6222bff7c7fb296200f33a333669986b029d6656b967cae770212878eaf88"
   },
-  "approved_content_hash": "2657fa72b9bbe6af2d99de7a528d36d74c92caac33a63cc5fce7a6a90bc8e0d0"
+  "approved_content_hash": "20f6222bff7c7fb296200f33a333669986b029d6656b967cae770212878eaf88",
+  "editorial_slot": "2026-12-10-base"
  },
  {
   "id": "jt-20261209-maryjane",
@@ -2765,7 +2766,7 @@
  },
  {
   "id": "ai-20261210-am-work-breakdown",
-  "publish_at": "2026-12-10T09:30+09:00",
+  "publish_at": "2026-12-15T09:30+09:00",
   "text": "AI한테 \"이거 좀 정리해 줘\" 했는데\n답이 애매했다면 🤔\n\n일을 안 쪼개서일 수 있어\n③까지 하면 매번 쓰는 틀이 생겨 👇\n\nGSEEK(경기도 평생학습 포털)\n「AI와 일하는 법 : 컴퓨팅 사고로\n업무를 재설계하다」\n7차시 · 2시간 51분 · 초급\n\n강의 핵심(쪼개기·패턴·순서)을\n선물 고르기에 붙여 본 연습이야\n\n① 끝났을 때 받을 결과부터 정해\n'선물 추천 글 써 줘' 말고\n'후보 3개 비교표 + 추천 문장 1개'\n\n② 한 줄에 행동 하나, 결과물 하나\n조건 메모 → 후보 3개 → 같은 항목 표\n→ 제외 표시 → 추천\n\n③ 반복되는 틀만 남겨\n가격·배송비·구성·출처 칸은 그대로\n받는 사람·예산·날짜만 매번 새로\n\n표부터 받고 확인한 다음 추천을 시키면\n어디서 틀렸는지 찾기 쉬워 🤍\n\n스치니들은 AI한테 뭘 제일 자주 맡겨?",
   "reply": "출처: GSEEK 강좌 페이지 「AI와 일하는 법」 (12/2 확인)\nhttps://www.gseek.kr/course/online/digital/it-technology/ai-computational-work-design\n\n복사해 쓰는 지시문 틀이랑 7차시 목차는 블로그에\nhttps://blog.naver.com/goghibli/224504257898\n\n선물 비교 예시는 우리가 만든 연습이야. 강의 사이트와 제휴·수수료 없음",
   "status": "예약",
@@ -2783,20 +2784,21 @@
    "https://www.gseek.kr/course/online/digital/it-technology/ai-computational-work-design"
   ],
   "source_checked_at": "2026-12-02",
-  "note": "블로그 짝 스레드(THREADS-BLOG-CATCHUP-20261207-R1). 사실은 20261201_ai-tip-08-work-breakdown/FACTS.md·paste.txt만(7차시·2시간 51분·초급). 선물 비교 예시는 강의 실습이 아니라 블로그가 만든 연습이라고 밝힘. 체험판·크몽 없음. 12/8 13:00 편성 AI팁 자리와 겹치지 않게 12/10 09:30. 인스타 ig-ai06-gseek은 다른 주제(회의 메모)라 안 씀. 이미지=블로그 3단계 정리. | 12/8 THREADS-DAILYFIT-FORMAT-FIX: COPY_FORMULA·threads-os·heeya-CLAUDE 양식(짧은 줄 ≤26자·끝까지 읽기 줄·가치 방정식·스치니들 질문)으로 고침. 이미지=스레드 요약 카드(make_ai_cards.py 1080px)",
-  "approved_by": "희야 2026-12-07 09:50 「스레드에고 안올라간거같던데 / 블로그랑 대조해보고 올려」 (통합센터 (3) 채팅. 통합센터 지시 THREADS-BLOG-CATCHUP-20261207-R1: 블로그 대조 뒤 빠진 글 작성·예약까지 승인) / 12/8 양식 수정: 희야 2026-12-08 16:31~16:32 「이거 스레드 양식 왜 안고치고 이렇게 올라갔지? …」 「가치방정식 끝까지 읽기 유도 등 …」 「어떻게 쓰라는 지침이 있었잖아 그거 확인해서 업데이트하고 그렇게 올리라고 해 세션에」 + 16:49 「요약된거나 그런게 올라가야지」 (통합센터 (3) 채팅 uuid 7ac83350-2a5b-4175-b524-4d4e7ef5fb81 · 5274d45b-9ee9-8a45-9033-c9542f4f5f29). 양식만 고침, 사실·시각 그대로",
+  "note": "블로그 짝 스레드(THREADS-BLOG-CATCHUP-20261207-R1). 사실은 20261201_ai-tip-08-work-breakdown/FACTS.md·paste.txt만(7차시·2시간 51분·초급). 선물 비교 예시는 강의 실습이 아니라 블로그가 만든 연습이라고 밝힘. 체험판·크몽 없음. 12/8 13:00 편성 AI팁 자리와 겹치지 않게 12/10 09:30. 인스타 ig-ai06-gseek은 다른 주제(회의 메모)라 안 씀. 이미지=블로그 3단계 정리. | 12/8 THREADS-DAILYFIT-FORMAT-FIX: COPY_FORMULA·threads-os·heeya-CLAUDE 양식(짧은 줄 ≤26자·끝까지 읽기 줄·가치 방정식·스치니들 질문)으로 고침. 이미지=스레드 요약 카드(make_ai_cards.py 1080px) | 12/8 22시 DAILYFIT-EDITORIAL-PLAN 확정: 12-10T09:30 → 12-15T09:30 (운영기획 2026-12-15-base 자리, 내용 그대로)",
+  "approved_by": "희야 2026-12-07 09:50 「스레드에고 안올라간거같던데 / 블로그랑 대조해보고 올려」 (통합센터 (3) 채팅. 통합센터 지시 THREADS-BLOG-CATCHUP-20261207-R1: 블로그 대조 뒤 빠진 글 작성·예약까지 승인) / 12/8 양식 수정: 희야 2026-12-08 16:31~16:32 「이거 스레드 양식 왜 안고치고 이렇게 올라갔지? …」 「가치방정식 끝까지 읽기 유도 등 …」 「어떻게 쓰라는 지침이 있었잖아 그거 확인해서 업데이트하고 그렇게 올리라고 해 세션에」 + 16:49 「요약된거나 그런게 올라가야지」 (통합센터 (3) 채팅 uuid 7ac83350-2a5b-4175-b524-4d4e7ef5fb81 · 5274d45b-9ee9-8a45-9033-c9542f4f5f29). 양식만 고침, 사실·시각 그대로 / 시각 옮김: 희야 2026-12-08 21:29 「엉 표대로 진행하되 / 양식 지키고 / 이미지는 한장으로 요약 알지? / 블로그랑 맞추고」 (통합센터 (4) 채팅 uuid 19e2ed8a-78df-4add-b8a3-862a73c9c1df, 표 = DAILYFIT-EDITORIAL-PLAN-20261209-R1 + 희야 답 반영)",
   "approval_source": "통합센터 (3) 채팅 jsonl 793546d3-464b-4134-8e07-5db54b805378 · message uuid 7ac83350-2a5b-4175-b524-4d4e7ef5fb81",
   "approved_at": "2026-12-08T16:32:00+09:00",
   "review_approval": {
    "decision": "final_approve",
    "draft_id": "ai-20261210-am-work-breakdown",
-   "at": "2026-12-08T16:32:00+09:00",
+   "at": "2026-12-08T21:29:22+09:00",
    "via": "chat",
-   "source_message_id": "7ac83350-2a5b-4175-b524-4d4e7ef5fb81",
-   "approval_quote": "어떻게 쓰라는 지침이 있었잖아 그거 확인해서 업데이트하고 그렇게 올리라고 해 세션에",
-   "reviewed_content_hash": "1f71255764a3523c6428ae178be43d256bf5178e2046c8997b5e23a175acc82f"
+   "source_message_id": "19e2ed8a-78df-4add-b8a3-862a73c9c1df",
+   "approval_quote": "엉 표대로 진행하되 / 양식 지키고 / 이미지는 한장으로 요약 알지? / 블로그랑 맞추고",
+   "reviewed_content_hash": "57a439638f51574c2932906787bdf7489978b5754540ab6cedd23d3c78721dcf"
   },
-  "approved_content_hash": "1f71255764a3523c6428ae178be43d256bf5178e2046c8997b5e23a175acc82f"
+  "approved_content_hash": "57a439638f51574c2932906787bdf7489978b5754540ab6cedd23d3c78721dcf",
+  "editorial_slot": "2026-12-15-base"
  },
  {
   "id": "jt-20261208-yearend-practical02",
@@ -2975,7 +2977,7 @@
  },
  {
   "id": "jt-20261211-am-sidejob-three-boxes",
-  "publish_at": "2026-12-11T09:30+09:00",
+  "publish_at": "2026-12-09T09:30+09:00",
   "text": "부업 하고 싶은데\n하루에 낼 수 있는 시간, 적어 본 적 있어? ⏰\n\n뭐부터 할지 막막하면\n세 칸부터 채워 봐\n다 채우면 고를 후보가 좁혀져 👇\n\n① 시간\n실제 가능한 요일·분량,\n연락 가능한 때까지\n예) 화·목 저녁 30분, 토요일 1시간\n\n② 기술\n'잘해요' 말고 지금 만들 수 있는 결과물\n예) 내 영상 컷 자르기, 자막 오타 고치기\n\n③ 비용\n첫 연습에 쓸 총액과 구독·장비 항목\n모르면 0원 말고 '요금 확인'이라고 남겨\n\n세 칸에 맞는 후보 하나만 골라서\n샘플 하나를 끝내 보고\n걸린 시간을 적어 둬 🤍\n강의 듣거나 영상 하나 만들었다고\n바로 수익이 생기는 건 아니야\n\n스치니들은 세 칸 중 어디가 제일 적기 어려워?",
   "reply": "후보별 샘플 표랑 숏폼 연습 순서는 블로그에 정리했어\nhttps://blog.naver.com/goghibli/224504260627\n\n숏폼이 끌리면: 에듀코카(한국콘텐츠진흥원) 「숏폼 시대, 나만의 콘텐츠 기획하기」 (12/1 확인)\nhttps://edu.kocca.kr/edu/onlineEdu/openLecture/view.do?menuNo=500085&pSeq=1348&pLectureCls=GC01\n\n표 속 예시는 우리가 만든 연습이야. 제휴·수수료 없음",
   "status": "예약",
@@ -2991,20 +2993,21 @@
    "https://edu.kocca.kr/edu/onlineEdu/openLecture/view.do?menuNo=500085&pSeq=1348&pLectureCls=GC01"
   ],
   "source_checked_at": "2026-12-02",
-  "note": "THREADS-DAILYFIT-SERIES-QUEUE-20261207-R1 + 희야 부업=dailyfit 「ㅇㅇ」. 사실은 blog_design/posts/20261202_sidejob-01-shortform-example/FACTS.md·paste.txt만. 수익 약속 없음, 체험판·크몽 없음. 12/9(수) 부업 자리가 09:30·20:30 차 있고 13:00은 실전이라 다음 빈 09:30(12/11). 이미지=블로그 세 칸 표. | 12/8 THREADS-DAILYFIT-FORMAT-FIX: COPY_FORMULA·threads-os·heeya-CLAUDE 양식(짧은 줄 ≤26자·끝까지 읽기 줄·가치 방정식·스치니들 질문)으로 고침. 이미지=스레드 요약 카드(make_ai_cards.py 1080px)",
-  "approved_by": "희야 2026-12-07 10:43 「dailyfit 스레드 계획 어떻게 되는지 확인해주고 연재 큐 올려줘」 (통합센터 (3) 채팅. 통합센터 지시 THREADS-DAILYFIT-SERIES-QUEUE-20261207-R1: 확인 뒤 연재 큐 예약까지 승인) + 부업 계정 「부업 글은 dailyfit에 넣을까요?」→「ㅇㅇ」(10:45, uuid 47fa7fb3-96be-4146-9121-3dad62ce3199) / 12/8 양식 수정: 희야 2026-12-08 16:31~16:32 「이거 스레드 양식 왜 안고치고 이렇게 올라갔지? …」 「가치방정식 끝까지 읽기 유도 등 …」 「어떻게 쓰라는 지침이 있었잖아 그거 확인해서 업데이트하고 그렇게 올리라고 해 세션에」 + 16:49 「요약된거나 그런게 올라가야지」 (통합센터 (3) 채팅 uuid 7ac83350-2a5b-4175-b524-4d4e7ef5fb81 · 5274d45b-9ee9-8a45-9033-c9542f4f5f29). 양식만 고침, 사실·시각 그대로",
+  "note": "THREADS-DAILYFIT-SERIES-QUEUE-20261207-R1 + 희야 부업=dailyfit 「ㅇㅇ」. 사실은 blog_design/posts/20261202_sidejob-01-shortform-example/FACTS.md·paste.txt만. 수익 약속 없음, 체험판·크몽 없음. 12/9(수) 부업 자리가 09:30·20:30 차 있고 13:00은 실전이라 다음 빈 09:30(12/11). 이미지=블로그 세 칸 표. | 12/8 THREADS-DAILYFIT-FORMAT-FIX: COPY_FORMULA·threads-os·heeya-CLAUDE 양식(짧은 줄 ≤26자·끝까지 읽기 줄·가치 방정식·스치니들 질문)으로 고침. 이미지=스레드 요약 카드(make_ai_cards.py 1080px) | 12/8 22시 DAILYFIT-EDITORIAL-PLAN 확정: 12-11T09:30 → 12-09T09:30 (운영기획 2026-12-09-base 자리, 내용 그대로)",
+  "approved_by": "희야 2026-12-07 10:43 「dailyfit 스레드 계획 어떻게 되는지 확인해주고 연재 큐 올려줘」 (통합센터 (3) 채팅. 통합센터 지시 THREADS-DAILYFIT-SERIES-QUEUE-20261207-R1: 확인 뒤 연재 큐 예약까지 승인) + 부업 계정 「부업 글은 dailyfit에 넣을까요?」→「ㅇㅇ」(10:45, uuid 47fa7fb3-96be-4146-9121-3dad62ce3199) / 12/8 양식 수정: 희야 2026-12-08 16:31~16:32 「이거 스레드 양식 왜 안고치고 이렇게 올라갔지? …」 「가치방정식 끝까지 읽기 유도 등 …」 「어떻게 쓰라는 지침이 있었잖아 그거 확인해서 업데이트하고 그렇게 올리라고 해 세션에」 + 16:49 「요약된거나 그런게 올라가야지」 (통합센터 (3) 채팅 uuid 7ac83350-2a5b-4175-b524-4d4e7ef5fb81 · 5274d45b-9ee9-8a45-9033-c9542f4f5f29). 양식만 고침, 사실·시각 그대로 / 시각 옮김: 희야 2026-12-08 21:29 「엉 표대로 진행하되 / 양식 지키고 / 이미지는 한장으로 요약 알지? / 블로그랑 맞추고」 (통합센터 (4) 채팅 uuid 19e2ed8a-78df-4add-b8a3-862a73c9c1df, 표 = DAILYFIT-EDITORIAL-PLAN-20261209-R1 + 희야 답 반영)",
   "approval_source": "통합센터 (3) 채팅 jsonl 793546d3-464b-4134-8e07-5db54b805378 · message uuid 7ac83350-2a5b-4175-b524-4d4e7ef5fb81",
   "approved_at": "2026-12-08T16:32:00+09:00",
   "review_approval": {
    "decision": "final_approve",
    "draft_id": "jt-20261211-am-sidejob-three-boxes",
-   "at": "2026-12-08T16:32:00+09:00",
+   "at": "2026-12-08T21:29:22+09:00",
    "via": "chat",
-   "source_message_id": "7ac83350-2a5b-4175-b524-4d4e7ef5fb81",
-   "approval_quote": "어떻게 쓰라는 지침이 있었잖아 그거 확인해서 업데이트하고 그렇게 올리라고 해 세션에",
-   "reviewed_content_hash": "5973490dc0447954399a37a58022e585196f8b0119cd67a8742afaf99ddcf5ec"
+   "source_message_id": "19e2ed8a-78df-4add-b8a3-862a73c9c1df",
+   "approval_quote": "엉 표대로 진행하되 / 양식 지키고 / 이미지는 한장으로 요약 알지? / 블로그랑 맞추고",
+   "reviewed_content_hash": "f7c2e42177aa8acce097e42f63c4ddeff702498867ae2b5bbc3175fbece8bdf1"
   },
-  "approved_content_hash": "5973490dc0447954399a37a58022e585196f8b0119cd67a8742afaf99ddcf5ec"
+  "approved_content_hash": "f7c2e42177aa8acce097e42f63c4ddeff702498867ae2b5bbc3175fbece8bdf1",
+  "editorial_slot": "2026-12-09-base"
  },
  {
   "id": "jt-20261210-muffler-5ways",
