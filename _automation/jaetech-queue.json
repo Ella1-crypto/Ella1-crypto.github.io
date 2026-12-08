@@ -3123,5 +3123,111 @@
    "reviewed_content_hash": "01a37021c5a8651811a165891e1651238cd8501b7b8124705fbc5085774bf340"
   },
   "approved_content_hash": "01a37021c5a8651811a165891e1651238cd8501b7b8124705fbc5085774bf340"
+ },
+ {
+  "id": "jt-20261207-yearend-family01-r2",
+  "publish_at": "2026-12-08T21:00+09:00",
+  "status": "예약",
+  "text": "따로 사는 엄마, 알바하는 자녀,\n맞벌이 배우자 👨‍👩‍👧\n우리 집 연말정산엔 누구까지 될까?\n\n나이·소득·중복 세 칸만 보면 갈려\n맨 아래 예시에 우리 집 대입해 봐 👇\n\n① 나이\n부모님 만 60세 이상\n자녀 만 20세 이하\n배우자는 나이 제한 없음\n(장애인은 나이 제한 없음)\n\n② 소득\n연간 소득금액 합계 100만 원 이하\n근로소득만 있으면\n총급여 500만 원 이하면 통과\n일한 곳이 여럿이면 다 더해서 봐\n\n③ 부양·중복\n따로 사는 부모님도\n실제로 부양하면 올릴 수 있어\n같은 가족은 한 사람만 올려\n\n예) 우리 집이 이렇다면\n65세 엄마 (소득 없음) → 가능\n19세 자녀 (총급여 480만) → 가능\n배우자 (총급여 520만) → 제외\n2명 × 150만 원 = 300만 원 소득공제 🤍\n\n연말정산 실전 1편\n스치니들 집은 몇 명 올려?",
+  "reply": "3단계로 정리하면\n사실: 1명당 150만 원, 같은 가족은 한 명만\n나와의 관계: 가족마다 나이·소득 칸 채우기\n다음 행동: 누가 누구를 올릴지 미리 정하기\n\n2026년 귀속 · 소득세법 제50조·제53조\nhttps://www.law.go.kr/법령/소득세법/제50조\nhttps://www.law.go.kr/법령/소득세법/제53조\n\n환급액은 세율이랑 낸 세금에 따라 달라\n회사 연말정산 안내도 같이 확인해 줘",
+  "approved_by": "희야 2026-12-08 19:23 「오늘 다 올려」 (통합센터 (4) 채팅, THREADS-REDO-3-20261208)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid ecc3643d-2d28-8a70-bcc3-9ced147c0f79",
+  "approved_at": "2026-12-08T19:23:39+09:00",
+  "editorial_slot": "2026-12-07-base",
+  "topic_key": "yearend-family-basic-deduction",
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "kind": "정보",
+  "series_category": "연말정산 실전",
+  "purpose": "전문성",
+  "note": "THREADS-REDO-3-20261208. 옛 글 jt-20261207-yearend-family01(희야가 보관 처리)을 스레드 지침대로 다시 만든 글: 짧은 줄(한 줄 22자 안팎·15px 330px 이하), 훅→결과→끝까지 읽기 줄→①②③→질문, 이미지=스레드 요약 카드 1080×1350(make_ai_cards 판, spec jaetech-routine/content/threads/cards_threads-redo-20261208.json). 사실·숫자는 FACTS·옛 글 범위 안.",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-redo-20261207-yearend-family01.png",
+  "sources": [
+   "https://www.law.go.kr/법령/소득세법/제50조",
+   "https://www.law.go.kr/법령/소득세법/제53조"
+  ],
+  "source": "연말정산 실전 1편 · studio/jobs/20261207-yearend-catchup/실전01/FACTS.md",
+  "practical_episode": 1,
+  "source_checked_at": "2026-12-07",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261207-yearend-family01-r2",
+   "at": "2026-12-08T19:23:39+09:00",
+   "via": "chat",
+   "source_message_id": "ecc3643d-2d28-8a70-bcc3-9ced147c0f79",
+   "approval_quote": "오늘 다 올려",
+   "reviewed_content_hash": "fce1a9dd8f69cee143f4e3b94026c9858d9c4f0aa0467124670b19bf8094484b"
+  },
+  "approved_content_hash": "fce1a9dd8f69cee143f4e3b94026c9858d9c4f0aa0467124670b19bf8094484b"
+ },
+ {
+  "id": "jt-20261208-yearend-practical02-r2",
+  "publish_at": "2026-12-08T21:40+09:00",
+  "text": "부모님 공제, 형제랑 겹치면\n누가 받을까? 👨‍👩‍👧\n\n같은 가족은 한 사람만 올릴 수 있어\n누가 올릴지 미리 정해 두면 돼\n맨 아래 예시로 내 금액 가늠해 봐 👇\n\n① 추가공제부터 확인\n기본공제 1명당 150만 원에\n70세 이상은 연 100만 원,\n장애인은 연 200만 원이 얹혀\n배우자 없이 자녀 올리는 한부모는\n연 100만 원\n(부녀자 50만 원과 겹치면 한부모만)\n\n② 둘 다 적었다면 판정 순서\n배우자 공제\n→ 작년에 그 가족을 공제받은 쪽\n→ 종합소득금액이 더 많은 쪽\n\n③ 그래서 미리 정하기\n형제·배우자랑 누가 올릴지\n먼저 말 맞춰 둬\n\n예) 소득 없는 72세 엄마를\n내가 실제로 부양하면\n기본 150만 + 경로우대 100만\n= 250만 원 소득공제 🤍\n환급액은 세율이랑 낸 세금에 따라 달라\n\n연말정산 실전 2편\n스치니들 집은 누가 부모님 올려?",
+  "reply": "2026년 귀속 기준 · 소득세법 제50조(기본공제·중복 시 한 사람)·제51조(추가공제), 같은 법 시행령 제106조(중복 판정 순서). 12/7 원문 확인\nhttps://www.law.go.kr/법령/소득세법/제51조\nhttps://www.law.go.kr/법령/소득세법시행령/제106조\n\n환급액 보장 아니고, 회사 연말정산 안내도 같이 확인해 줘",
+  "status": "예약",
+  "kind": "정보",
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "source": "연말정산 실전 2편 · 인스타 ig-yearend-practical02와 같은 사실",
+  "series_category": "연말정산 실전",
+  "purpose": "전문성",
+  "topic_key": "yearend-practical02-additional-duplicate",
+  "practical_episode": 2,
+  "sources": [
+   "https://www.law.go.kr/법령/소득세법/제51조",
+   "https://www.law.go.kr/법령/소득세법시행령/제106조"
+  ],
+  "source_checked_at": "2026-12-07",
+  "note": "THREADS-REDO-3-20261208. 옛 글 jt-20261208-yearend-practical02(희야가 보관 처리)을 스레드 지침대로 다시 만든 글: 짧은 줄(한 줄 22자 안팎·15px 330px 이하), 훅→결과→끝까지 읽기 줄→①②③→질문, 이미지=스레드 요약 카드 1080×1350(make_ai_cards 판, spec jaetech-routine/content/threads/cards_threads-redo-20261208.json). 사실·숫자는 FACTS·옛 글 범위 안.",
+  "approved_by": "희야 2026-12-08 19:23 「오늘 다 올려」 (통합센터 (4) 채팅, THREADS-REDO-3-20261208)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid ecc3643d-2d28-8a70-bcc3-9ced147c0f79",
+  "approved_at": "2026-12-08T19:23:39+09:00",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-redo-20261208-yearend-practical02.png",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261208-yearend-practical02-r2",
+   "at": "2026-12-08T19:23:39+09:00",
+   "via": "chat",
+   "source_message_id": "ecc3643d-2d28-8a70-bcc3-9ced147c0f79",
+   "approval_quote": "오늘 다 올려",
+   "reviewed_content_hash": "8e977b7f88d349c4ae48194a5b2340e2fe3c694dd41020cc867c3ee49897de66"
+  },
+  "approved_content_hash": "8e977b7f88d349c4ae48194a5b2340e2fe3c694dd41020cc867c3ee49897de66"
+ },
+ {
+  "id": "jt-20261208-market-words-r2",
+  "publish_at": "2026-12-08T22:20+09:00",
+  "text": "마감 뉴스에 숫자 세 개 나오면\n그냥 넘기는 스치니들 🤍\n\n코스피·환율·금리\n단어 세 개만 잡으면 한 줄로 읽혀\n맨 아래 예시처럼 읽으면 돼 👇\n\n① 코스피\n1980년 1월 4일 시가총액을\n100으로 놓고 잰 숫자\n1,000이면 그때의 10배라는 뜻\n\n② 원/달러 환율\n1달러 사는 데 드는 원화\n숫자가 오르면\n원화 가치는 내려간 거야\n\n③ 국고채 금리\n대표적인 시장금리 지표\n금리가 오르면 채권 가격은 내려가\n(둘은 반대로 움직여)\n\n읽는 순서는 딱 세 단계\n단어 → 오름·내림 → 나와의 관계\n이유까지 맞히려고 안 해도 돼\n\n예) 환율 오름\n→ 다음 달 해외 결제는\n원화로 더 들 수 있겠다 📌\n\n스치니들은 셋 중에 뭐가 제일 헷갈려?",
+  "reply": "출처: 지표누리(e-나라지표) 「주가지수」「환율」 지표 설명 (11/17 확인, 환율 설명 12/2 재확인) · 한국은행 「채권시장의 이해」\nhttps://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1068\n\n단어표·3단계 읽는 법·체크리스트는 블로그에\nhttps://blog.naver.com/goghibli/224503974433\n\n경제 공부 기록이고 특정 상품·종목 추천 아님\n\n📅 크몽에서 '출근길 10분 재테크 루틴' 검색",
+  "status": "예약",
+  "kind": "정보",
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "source": "재테크 10분 · 블로그 짝 2026-12-07 시장 뉴스 단어 3개 (224503974433)",
+  "series_category": "10분 재테크",
+  "topic_key": "jaetech-day5-market-news-words",
+  "purpose": "전문성",
+  "blog_series": "jaetech-routine",
+  "blog_episode": 5,
+  "sources": [
+   "https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1068"
+  ],
+  "source_checked_at": "2026-12-02",
+  "note": "THREADS-REDO-3-20261208. 옛 글 jt-20261208-market-words(희야가 보관 처리)을 스레드 지침대로 다시 만든 글: 짧은 줄(한 줄 22자 안팎·15px 330px 이하), 훅→결과→끝까지 읽기 줄→①②③→질문, 이미지=스레드 요약 카드 1080×1350(make_ai_cards 판, spec jaetech-routine/content/threads/cards_threads-redo-20261208.json). 사실·숫자는 FACTS·옛 글 범위 안.",
+  "approved_by": "희야 2026-12-08 19:23 「오늘 다 올려」 (통합센터 (4) 채팅, THREADS-REDO-3-20261208)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid ecc3643d-2d28-8a70-bcc3-9ced147c0f79",
+  "approved_at": "2026-12-08T19:23:39+09:00",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-redo-20261208-market-words.png",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261208-market-words-r2",
+   "at": "2026-12-08T19:23:39+09:00",
+   "via": "chat",
+   "source_message_id": "ecc3643d-2d28-8a70-bcc3-9ced147c0f79",
+   "approval_quote": "오늘 다 올려",
+   "reviewed_content_hash": "cad214099ef4792000db3686e259753ab2f0508b494ab6ca2780062783b393fd"
+  },
+  "approved_content_hash": "cad214099ef4792000db3686e259753ab2f0508b494ab6ca2780062783b393fd"
  }
 ]

@@ -2568,5 +2568,60 @@
   "post_id": "18155658343551030",
   "published_at": "2026-12-08T18:55+09:00",
   "reply_id": "17919769470491276"
+ },
+ {
+  "id": "info-20261208-mcdonalds-chiikawa-happymeal-r2",
+  "kind": "정보",
+  "text": "치이카와 해피밀 기다렸다면\n목요일 두 번에 동그라미 🍔\n\n첫날 가도 8종이 다 있진 않아\n12/10에 4종, 12/17에 4종이 나와\n매장에 물어볼 말까지 아래에 👇\n\n① 날짜\n12/10(목) 토이 4종\n12/17(목) 4종 더, 합해서 8종\n\n② 수량\n국내는 구매 수량 제한을\n따로 두지 않을 방침이래\n(쿠키뉴스가 한국맥도날드에 확인)\n\n③ 가기 전에 매장에 물어보기\n\"오늘 어떤 종류 남아 있어요?\"\n\"종류 고를 수 있어요?\"\n\n차수별 캐릭터·시작 시각은\n아직 공식 안내 전이야 🤍\n스치니들은 어떤 캐릭터 노려?",
+  "reply": "국내 출시 일정·구매 방침: 쿠키뉴스 12/7\nhttps://www.kukinews.com/article/view/kuk202612070097\n\n한국맥도날드 이달의 해피밀 (12/8 확인)\nhttps://www.mcdonalds.co.kr/kor/happy-meal\n\n가까운 매장 찾기\nhttps://www.mcdonalds.co.kr/kor/store/main",
+  "expires_at": "2026-12-10T00:00+09:00",
+  "publish_at": "2026-12-08T20:00+09:00",
+  "status": "예약",
+  "account": "pick.haru__1",
+  "images": [
+   "assets/pickharu/tcard-redo-20261208-mcdonalds-chiikawa-happymeal.png"
+  ],
+  "note": "THREADS-REDO-3-20261208. 옛 글 info-20261208-mcdonalds-chiikawa-happymeal(희야가 보관 처리)을 스레드 지침대로 다시 만든 글: 짧은 줄(한 줄 22자 안팎·15px 330px 이하), 훅→결과→끝까지 읽기 줄→①②③→질문, 이미지=스레드 요약 카드 1080×1350(make_ai_cards 판, spec jaetech-routine/content/threads/cards_threads-redo-20261208.json). 사실·숫자는 FACTS·옛 글 범위 안.",
+  "approved_by": "희야 2026-12-08 19:23 「오늘 다 올려」 (통합센터 (4) 채팅, THREADS-REDO-3-20261208)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid ecc3643d-2d28-8a70-bcc3-9ced147c0f79",
+  "approved_at": "2026-12-08T19:23:39+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261208-mcdonalds-chiikawa-happymeal-r2",
+   "at": "2026-12-08T19:23:39+09:00",
+   "via": "chat",
+   "source_message_id": "ecc3643d-2d28-8a70-bcc3-9ced147c0f79",
+   "approval_quote": "오늘 다 올려",
+   "reviewed_content_hash": "80f960e6f049a43e59baddd33e2a8acb402269d81674d4c69c13c62dd429f0f3"
+  },
+  "approved_content_hash": "80f960e6f049a43e59baddd33e2a8acb402269d81674d4c69c13c62dd429f0f3"
+ },
+ {
+  "id": "info-20261207-mounjaro-china-check3-r2",
+  "kind": "정보",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "label": "중국 마운자로 구매 전 확인 3가지 (블로그 짝)",
+  "text": "중국 마운자로 후기 읽다가\n숫자가 하나로 안 모였다면 🧐\n\n후기값이랑 공식 안내만 나눠 봐도\n헷갈리던 세 가지가 정리돼\n수수료 붙는 방식은 ②에 👇\n\n① 약값 324위안\n한 매장 가격표를 적은 개인 후기값\n지금 판매가도, 확정 결제액도 아니야\n\n② 알리페이 수수료 3%\n해외 발급 카드로 결제할 때\n1회 200위안 이하는 면제\n넘으면 결제액 전체에 3%\n(넘는 부분에만 붙는 게 아니야)\n카드사 해외결제 수수료는 따로\n\n③ 추적코드(药品追溯码)\n생산·유통 정보를 보는 확인 수단\n한 번 조회 = 정품 확정 아니고\n여러 번 기록 = 가품 단정도 아니야\n\n전문의약품이라 처방·현지 규정이 먼저 💊\n스치니들은 셋 중에 뭐가 제일 헷갈렸어?",
+  "reply": "출처: 해외 발급 카드 알리페이 결제 안내 (아멕스 FAQ, 11/26 확인)\nhttps://www.americanexpress.com/content/dam/amex/en-ca/customer-service/Updated_EN_CA_AlipayFAQs.pdf\n\n후기값·공식 안내 구분표랑 추적코드 설명은 블로그에\nhttps://blog.naver.com/goghibli/224499437072\n\n나라별 비용을 같은 기준으로 보는 계산기도 있어\nhttps://heeya-calc.pages.dev/mounjaro/\n내 숫자로 저장하고 싶으면 블로그 「일본 여행 예산 엑셀 나눔」 글 참고\n\n가격·규정은 바뀔 수 있어서 공식 안내를 꼭 다시 봐",
+  "publish_at": "2026-12-08T21:20+09:00",
+  "status": "예약",
+  "note": "THREADS-REDO-3-20261208. 옛 글 info-20261207-mounjaro-china-check3(희야가 보관 처리)을 스레드 지침대로 다시 만든 글: 짧은 줄(한 줄 22자 안팎·15px 330px 이하), 훅→결과→끝까지 읽기 줄→①②③→질문, 이미지=스레드 요약 카드 1080×1350(make_ai_cards 판, spec jaetech-routine/content/threads/cards_threads-redo-20261208.json). 사실·숫자는 FACTS·옛 글 범위 안.",
+  "approved_by": "희야 2026-12-08 19:23 「오늘 다 올려」 (통합센터 (4) 채팅, THREADS-REDO-3-20261208)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid ecc3643d-2d28-8a70-bcc3-9ced147c0f79",
+  "approved_at": "2026-12-08T19:23:39+09:00",
+  "images": [
+   "assets/pickharu/tcard-redo-20261207-mounjaro-china-check3.png"
+  ],
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261207-mounjaro-china-check3-r2",
+   "at": "2026-12-08T19:23:39+09:00",
+   "via": "chat",
+   "source_message_id": "ecc3643d-2d28-8a70-bcc3-9ced147c0f79",
+   "approval_quote": "오늘 다 올려",
+   "reviewed_content_hash": "377d61871908774535a668716a19aeb6809fea24e0c4f1d5a58ee3f43e8e1202"
+  },
+  "approved_content_hash": "377d61871908774535a668716a19aeb6809fea24e0c4f1d5a58ee3f43e8e1202"
  }
 ]
