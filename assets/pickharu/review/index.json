@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "fashion-earmuff-1208",
+   "title": "W컨셉 이어머프 릴스(번호 목록)",
+   "kind": "video",
+   "video": "fashion-earmuff-1208/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "12/8 첫 판 · 예약 X · 인포크 번호 대기",
+   "created": "2026-12-08T22:33:34+09:00",
+   "v": 1796736814
+  },
+  {
    "id": "fashion-maryjane-1208",
    "title": "W컨셉 뽀글이 메리제인 릴스(폴라로이드)",
    "kind": "video",
@@ -6150,5 +6161,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-08T22:33:27+09:00"
+ "updated": "2026-12-08T22:33:34+09:00"
 }
