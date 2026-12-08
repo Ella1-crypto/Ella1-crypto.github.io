@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "id": "mj-core10-hl-cards-1208",
+   "title": "마운자로 핵심 10편 카드 · 형광펜 판",
+   "kind": "cards",
+   "images": [
+    "mj-core10-hl-cards-1208/01.png",
+    "mj-core10-hl-cards-1208/02.png",
+    "mj-core10-hl-cards-1208/03.png",
+    "mj-core10-hl-cards-1208/04.png",
+    "mj-core10-hl-cards-1208/05.png"
+   ],
+   "state": "검수 중",
+   "changes": "",
+   "created": "2026-12-08T22:40:53+09:00",
+   "v": 1796737253
+  },
+  {
    "id": "mj-core09-hl-cards-1208",
    "title": "마운자로 핵심 9편 카드 · 형광펜 판",
    "kind": "cards",
@@ -6210,5 +6226,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-08T22:40:49+09:00"
+ "updated": "2026-12-08T22:40:53+09:00"
 }
