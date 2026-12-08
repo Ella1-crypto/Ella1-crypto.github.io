@@ -2626,5 +2626,74 @@
    "reviewed_content_hash": "377d61871908774535a668716a19aeb6809fea24e0c4f1d5a58ee3f43e8e1202"
   },
   "approved_content_hash": "377d61871908774535a668716a19aeb6809fea24e0c4f1d5a58ee3f43e8e1202"
+ },
+ {
+  "id": "info-20261209-mounjaro-japan-16clinics",
+  "kind": "정보",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "label": "일본 마운자로 클리닉 16곳 12월 변경 (블로그 224499427222 짝)",
+  "publish_at": "2026-12-09T19:30+09:00",
+  "status": "예약",
+  "text": "일본 마운자로 받으러 가기 전\n12월에 바뀐 곳부터 봐 😵\n\n12/8 기준 클리닉 16곳의\n공지·가격표·약관을 비교했더니\n멈춘 곳, 값이 바뀐 곳,\n그대로인 곳이 갈렸어\n대마도 소식은 ③에 👇\n\n① 신규 접수 멈춘 곳\n라이트: 11/30부터\n신규 예약·구매·처방 일시 중지\n스마루나: 12/4 16시부터\n신규 처방 중지\n긴자 미뇽: 12/3 이후\n신규 접수 잠시 중단(12/5 공지)\n\n② 값 바뀐 곳 · 그대로인 곳\nDMM: 12/4 12시 진료분부터\n2.5mg 단월 18,200엔\n2·3개월분 묶음은 중단\n라피스 덴진: 12/4 공지에\n\"처방 제한 조치는 없음\"\n\n③ 대마도 수령\n12/1부터 대마도 밖에서 보내는\n우체국 보관 냉장 유팩 접수가 멈췄어\n\n가려던 곳 공지의 적용 날짜부터 봐\n스치니들은 어디 가려고 했어?\n※ 의학적 조언 아님",
+  "reply": "확인 못 한 곳도 적어 둘게 (12/8)\n· 마마클리: 오전엔 접수 일시정지 표시\n오후 상태는 미확인\n· 실크: 가격표는 봤고\n처방 수량 제한은 미확인\n· CKK: 접수 재개 여부 미확인\n· UB: 최신 비용 미확인\n\n클리닉별 공지 원문 링크는 여기 모았어\n🧮 https://heeya-calc.pages.dev/mounjaro-japan/\n📝 블로그 정정본\nhttps://blog.naver.com/goghibli/224499427222\n\n처방 여부와 개수는 진찰한 의사가 정해\n마운자로는 전문의약품이야",
+  "images": [
+   "assets/pickharu/tcard-20261209-mounjaro-japan-16clinics.png"
+  ],
+  "sources": [
+   "https://light-clinic.co.jp/news/mounjaro-suspension/",
+   "https://smaluna.com/news/t9955simut/",
+   "https://korea-m.clinic/ko-mounjaro/",
+   "https://clinic.dmm.com/uploads/pdf/20261203/diet.pdf",
+   "https://tenjin.lapis-clinic.com/column/tirzepatide-news-consultation-policy/",
+   "https://www.post.japanpost.jp/newsrelease/pressrelease/9674830481.html"
+  ],
+  "source_checked_at": "2026-12-08",
+  "note": "12/8 희야 승인 예약. 원고 /Users/jebbi/sns/blog_design/posts/20261129_mounjaro-japan-mamacli/channels-1208/threads_jp-16clinics.md 를 스레드 지침대로 다듬음: 한 줄 22자 안팎(15px 330px 이하), 훅→결과→①②③→질문, 본글 1+첫 댓글 1. 사실은 /Users/jebbi/sns/blog_design/posts/20261129_mounjaro-japan-mamacli/FACTS.md 범위 안. 이미지=스레드 요약 카드 1080×1350(spec jaetech-routine/content/threads/cards_threads-mounjaro-20261209.json), channels-1208 th_*-summary.png(dailyfit 표기)는 안 씀. 기관 전화 유도 없음. 희야 블로그 정정본 발행이 늦어지면 미루기로 함(통합센터 지시).",
+  "approved_by": "희야 2026-12-08 21:17 「그리고 스레드에도 올리게 예약큐 해놓고 / 이미지는 요약 한장으로 알지? / pick.haru__1 계정으로」 (통합센터 (4) 채팅, 마운자로 일본·중국 스레드 예약)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid 35070b55-a173-4191-a0fe-328aeee1eddc",
+  "approved_at": "2026-12-08T21:17:06+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261209-mounjaro-japan-16clinics",
+   "at": "2026-12-08T21:17:06+09:00",
+   "via": "chat",
+   "source_message_id": "35070b55-a173-4191-a0fe-328aeee1eddc",
+   "approval_quote": "그리고 스레드에도 올리게 예약큐 해놓고 / 이미지는 요약 한장으로 알지? / pick.haru__1 계정으로",
+   "reviewed_content_hash": "bcaeaf6175be60e468cde5280bf8a4180e5259c9478274ec5956d844ca5b432d"
+  },
+  "approved_content_hash": "bcaeaf6175be60e468cde5280bf8a4180e5259c9478274ec5956d844ca5b432d"
+ },
+ {
+  "id": "info-20261209-mounjaro-china-kwikpen6",
+  "kind": "정보",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "label": "중국 마운자로 퀵펜 6개 반입 (블로그 224490210365 짝)",
+  "publish_at": "2026-12-09T21:00+09:00",
+  "status": "예약",
+  "text": "중국에서 받은 마운자로 퀵펜 6개\n한국에 들고 와도 될까? 🧳\n\n숫자부터 맞추고\n관세청 공개 상담 두 건을 보면\n어디까지 확인된 건지 갈려\n법적 효력 얘기는 ③에 👇\n\n① 퀵펜 6개 = 24회분\n퀵펜 1개가 4회분이라\n3개면 12회분, 6개면 24회분이야\n\n② 한국 기준 원문\n「총 6병, 6병 넘으면\n용법상 3개월 복용량」\n퀵펜을 몇 병으로 세는지는\n고시에 따로 없어\n\n③ 관세청 공개 상담 두 건\n12/1 퀵펜 6개 질문 → 상담원 의견\n「우선 6병까지 인정받을 것으로 사료」\n11/25 답변 → 월 1회 약 전제로\n「3개월 복용량까지」\n둘 다 법적 효력은 없다고 적혀 있어\n통관은 입국하는 곳 세관이\n현품을 보고 판단해\n\n스치니들은 몇 개 챙겨 올 생각이었어?\n※ 의학적 조언 아님",
+  "reply": "상담사례 찾는 법 (12/8 확인)\n관세청 고객지원센터 상담사례 목록\n→ 상담제목에 「퀵펜」\n· M-20261201-0003 (12/1)\n· I-20261125-0005 (11/25)\nhttps://customs.go.kr/call/ad/crmcc/selectBoardList.do\n\n12/1 답변엔 이것도 있어\n검사 대상이 되면 처방전이나\n약국 영수증을 내야 하니 꼭 챙기래\n언어 제한은 없대\n\n약값에 가는 값까지 더해 비교하려면\n🧮 https://heeya-calc.pages.dev/mounjaro-china/\n📝 블로그 정정본\nhttps://blog.naver.com/goghibli/224490210365\n\n마운자로는 전문의약품이야\n투여 여부와 용량은 의료진이 정해\n상담 답변은 통관 보장이 아니야",
+  "images": [
+   "assets/pickharu/tcard-20261209-mounjaro-china-kwikpen6.png"
+  ],
+  "sources": [
+   "https://customs.go.kr/call/ad/crmcc/selectBoardList.do"
+  ],
+  "source_checked_at": "2026-12-08",
+  "note": "12/8 희야 승인 예약. 원고 /Users/jebbi/sns/blog_design/posts/20261124_mounjaro-china-carry-in/channels-1208/threads_cn-kwikpen6.md 를 스레드 지침대로 다듬음: 한 줄 22자 안팎(15px 330px 이하), 훅→결과→①②③→질문, 본글 1+첫 댓글 1. 사실은 /Users/jebbi/sns/blog_design/posts/20261124_mounjaro-china-carry-in/FACTS.md 범위 안. 이미지=스레드 요약 카드 1080×1350(spec jaetech-routine/content/threads/cards_threads-mounjaro-20261209.json), channels-1208 th_*-summary.png(dailyfit 표기)는 안 씀. 기관 전화 유도 없음. 희야 블로그 정정본 발행이 늦어지면 미루기로 함(통합센터 지시).",
+  "approved_by": "희야 2026-12-08 21:17 「그리고 스레드에도 올리게 예약큐 해놓고 / 이미지는 요약 한장으로 알지? / pick.haru__1 계정으로」 (통합센터 (4) 채팅, 마운자로 일본·중국 스레드 예약)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid 35070b55-a173-4191-a0fe-328aeee1eddc",
+  "approved_at": "2026-12-08T21:17:06+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261209-mounjaro-china-kwikpen6",
+   "at": "2026-12-08T21:17:06+09:00",
+   "via": "chat",
+   "source_message_id": "35070b55-a173-4191-a0fe-328aeee1eddc",
+   "approval_quote": "그리고 스레드에도 올리게 예약큐 해놓고 / 이미지는 요약 한장으로 알지? / pick.haru__1 계정으로",
+   "reviewed_content_hash": "3ce9de90b2400c5dfbed690f0c6e2ab166b8e25981ebbeaf56e96a376438da64"
+  },
+  "approved_content_hash": "3ce9de90b2400c5dfbed690f0c6e2ab166b8e25981ebbeaf56e96a376438da64"
  }
 ]
