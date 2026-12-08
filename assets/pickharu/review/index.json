@@ -1,6 +1,23 @@
 {
  "items": [
   {
+   "id": "cards-yearend-practical08-20261207",
+   "title": "연말정산 실전 08편 카드 6장 (보류 · r2 4장 한 줄)",
+   "kind": "cards",
+   "images": [
+    "cards-yearend-practical08-20261207/01.png",
+    "cards-yearend-practical08-20261207/02.png",
+    "cards-yearend-practical08-20261207/03.png",
+    "cards-yearend-practical08-20261207/04.png",
+    "cards-yearend-practical08-20261207/05.png",
+    "cards-yearend-practical08-20261207/06.png"
+   ],
+   "state": "검수 중",
+   "changes": "4장 2번 「13세 이상 자녀 2명」→「자녀 1명+손자녀 1명」(블로그 FACTS 12/8, 둘째 출산과 모순 해소). 다른 장 동일. 예약 아님",
+   "created": "2026-12-08T16:59:36+09:00",
+   "v": 1796716776
+  },
+  {
    "id": "cards-yearend-practical04-20261207",
    "title": "연말정산 실전 04편 카드 6장 (보류 · r2 4장 한 줄)",
    "kind": "cards",
@@ -677,23 +694,6 @@
    "changes": "실전01 판(TEMPLATE.md). FACTS 1차 자료(법령 원문 12/7), review_gate 지적 반영, 글리프 0. 큐 ig-yearend-practical09 auto, PLAN 날짜 12:30.",
    "created": "2026-12-07T10:57:55+09:00",
    "v": 1796608675
-  },
-  {
-   "id": "cards-yearend-practical08-20261207",
-   "title": "연말정산 실전 08편 카드 6장 (예약됨, 12:30)",
-   "kind": "cards",
-   "images": [
-    "cards-yearend-practical08-20261207/01.png",
-    "cards-yearend-practical08-20261207/02.png",
-    "cards-yearend-practical08-20261207/03.png",
-    "cards-yearend-practical08-20261207/04.png",
-    "cards-yearend-practical08-20261207/05.png",
-    "cards-yearend-practical08-20261207/06.png"
-   ],
-   "state": "검수 중",
-   "changes": "실전01 판(TEMPLATE.md). FACTS 1차 자료(법령 원문 12/7), review_gate 지적 반영, 글리프 0. 큐 ig-yearend-practical08 auto, PLAN 날짜 12:30.",
-   "created": "2026-12-07T10:57:52+09:00",
-   "v": 1796608672
   },
   {
    "id": "cards-yearend-practical07-20261207",
@@ -6083,5 +6083,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-08T16:59:33+09:00"
+ "updated": "2026-12-08T16:59:36+09:00"
 }
