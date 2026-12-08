@@ -3244,5 +3244,73 @@
   "post_id": "18136115557838004",
   "published_at": "2026-12-08T21:21+09:00",
   "reply_id": "17882336022562850"
+ },
+ {
+  "id": "jt-20261212-relationship-ab",
+  "publish_at": "2026-12-12T09:30+09:00",
+  "text": "스레드 사진, 두 가지로 올려 봤어\n뭐가 더 읽기 쉬웠어? 🤔\n\nA는 블로그 그림을 그대로 붙인 것\nB는 핵심만 한 장에 모은 요약 카드\n댓글에 A나 B 한 글자면 충분해 👇\n\n① 처음엔 A로 올렸어\n블로그랑 같은 그림이라\n만들기는 빨랐어\n\n② 그런데 스레드에선\n그림 속 핵심을 찾기 어려웠어\n그래서 이번 주에 B로 다시 만들었어\n\n③ B로 바꾸면서 정한 것\n숫자·조건만 남기고 표 한 장\n날짜와 출처는 맨 아래 한 줄\n\n해 보니 넘겨 보는 곳에선\n한 장에 답이 보여야 하더라 📌\n\n스치니들은 A, B 중 뭐가 더 편해?",
+  "reply": "B 카드에 더 넣었으면 하는 것도 적어 줘\n예) 마감 날짜, 계산 예시, 체크 칸\n\n답해 준 건 다음 카드 만들 때\n하나씩 반영해 볼게 🙌",
+  "status": "예약",
+  "kind": "정보",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20261212-relationship-ab.png",
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "source": "관계 · 운영기획 2026-12-12-base 「두 가지 시안 중 무엇이 더 이해하기 쉬웠나요?」 — 12/8 스레드 사진을 블로그 그림 → 한 장 요약 카드로 바꾼 실제 과정",
+  "series_category": "관계",
+  "topic_key": "common-2026w2-6",
+  "editorial_slot": "2026-12-12-base",
+  "purpose": "관계",
+  "blog_series": null,
+  "blog_episode": null,
+  "sources": [],
+  "source_checked_at": "2026-12-08",
+  "note": "DAILYFIT-EDITORIAL-PLAN 확정. 짝 블로그 없음. 사실 = 12/8 희야 「요약된거나 그런게 올라가야지」로 dailyfit 스레드 이미지를 요약 카드로 바꾼 일(-r2 다시 올림). 성과 숫자·조회수는 안 씀. 답변은 다음 카드에 반영한다는 약속만(발송 약속 X). 이미지=요약 카드 1장(violet, 1080×1350)",
+  "approved_by": "희야 2026-12-08 21:29 「엉 표대로 진행하되 / 양식 지키고 / 이미지는 한장으로 요약 알지? / 블로그랑 맞추고」 (통합센터 (4) 채팅 uuid 19e2ed8a-78df-4add-b8a3-862a73c9c1df, 표 = DAILYFIT-EDITORIAL-PLAN-20261209-R1 + 희야 답 반영)",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261212-relationship-ab",
+   "at": "2026-12-08T21:29:22+09:00",
+   "via": "chat",
+   "source_message_id": "19e2ed8a-78df-4add-b8a3-862a73c9c1df",
+   "approval_quote": "엉 표대로 진행하되 / 양식 지키고 / 이미지는 한장으로 요약 알지? / 블로그랑 맞추고",
+   "reviewed_content_hash": "0551b2991280681d4303d1b3cf8b4a56d9a26079cad484d8c934318bdd7fb179"
+  },
+  "approved_content_hash": "0551b2991280681d4303d1b3cf8b4a56d9a26079cad484d8c934318bdd7fb179"
+ },
+ {
+  "id": "jt-20261214-ai-video-transition",
+  "publish_at": "2026-12-14T09:30+09:00",
+  "text": "AI 영상 두 개 붙였더니\n장면이 툭 끊겨 보였어? 🎬\n\n연결은 세 군데만 고치면 돼\n맨 아래 예시 그대로 따라 해 봐 👇\n\n① 사이에 잇는 클립 하나\n구글 Flow 동영상 > 프레임에서\n앞 장면 마지막 화면을 시작 프레임,\n뒤 장면 첫 화면을 종료 프레임으로\n넣고 사이 움직임만 적어\n\n② 사람·물건이 바뀌면 소재\n동영상 > 소재에 같은 사진을 넣으면\n클립마다 같은 인물·물건을\n일관되게 쓸 수 있어\n\n③ 남은 어색함은 자르기\n장면 빌더에 클립을 순서대로 놓고\n핸들로 앞뒤를 잘라 미리 봐\n\n예) 카페 문 앞 → 자리에 앉음\n시작: 문 앞에 선 화면\n종료: 자리에 앉은 화면\n글: 문을 열고 걸어 들어가 앉는다 ☕\n\nAI 영상 만들기 · 연결 장면 편\n스치니들은 어디서 제일 끊겨 보였어?",
+  "reply": "구글 Flow 도움말 (12/8 확인)\n· 프레임·소재\nhttps://support.google.com/flow/answer/16353334?hl=ko\n· 장면 빌더·연장\nhttps://support.google.com/flow/answer/16935718?hl=ko\n\n알아 둘 것\n· 시작·종료 프레임 둘 다 되는 모델은\nVeo 3.1 Lite·Fast·Quality\nOmni Flash 1.1\n· 연장은 Omni Flash 1.2에서\n구독자만 돼\nVeo 연장은 11/5에 끝났어\n· 한 번에 만드는 길이는 모델마다 달라\nVeo 3.1은 4·6·8초\n· 나라·지역마다 기능이 다를 수 있어\n\nFlow 처음이면 1편부터 봐\nhttps://blog.naver.com/goghibli/224476270126",
+  "status": "예약",
+  "kind": "정보",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20261214-ai-video-transition.png",
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "source": "AI 영상 만들기 · 운영기획 2026-12-14-base 「짧은 영상이 어색해지는 연결 장면 고치기」 — 구글 Flow 공식 도움말",
+  "series_category": "AI 영상 만들기",
+  "topic_key": "common-2026w3-1",
+  "editorial_slot": "2026-12-14-base",
+  "purpose": "유입",
+  "blog_series": "ai-video",
+  "blog_episode": null,
+  "sources": [
+   "https://support.google.com/flow/answer/16353334?hl=ko",
+   "https://support.google.com/flow/answer/16935718?hl=ko",
+   "https://support.google.com/flow/answer/16352836?hl=ko"
+  ],
+  "source_checked_at": "2026-12-08",
+  "note": "DAILYFIT-EDITORIAL-PLAN 확정. 짝 블로그 없음 → 사실은 jaetech-routine/content/threads/dailyfit-plan-20261209/FACTS-1214-ai-video-transition.md(구글 Flow 도움말 12/8 확인)만. 예시는 연습 예시, 생성 결과 봤다고 안 씀. 블로그 AI 영상 1편(224476270126) 링크. 이미지=요약 카드 1장(blue, 1080×1350)",
+  "approved_by": "희야 2026-12-08 21:29 「엉 표대로 진행하되 / 양식 지키고 / 이미지는 한장으로 요약 알지? / 블로그랑 맞추고」 (통합센터 (4) 채팅 uuid 19e2ed8a-78df-4add-b8a3-862a73c9c1df, 표 = DAILYFIT-EDITORIAL-PLAN-20261209-R1 + 희야 답 반영)",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261214-ai-video-transition",
+   "at": "2026-12-08T21:29:22+09:00",
+   "via": "chat",
+   "source_message_id": "19e2ed8a-78df-4add-b8a3-862a73c9c1df",
+   "approval_quote": "엉 표대로 진행하되 / 양식 지키고 / 이미지는 한장으로 요약 알지? / 블로그랑 맞추고",
+   "reviewed_content_hash": "043ab3a2c3bd123b612f24fdf4f608a0d480474503e54039aa257ec62ffd2998"
+  },
+  "approved_content_hash": "043ab3a2c3bd123b612f24fdf4f608a0d480474503e54039aa257ec62ffd2998"
  }
 ]
