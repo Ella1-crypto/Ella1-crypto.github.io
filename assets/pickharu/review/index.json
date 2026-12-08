@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "ig-yearend-practical03-reel-d",
+   "title": "연말정산 실전 3편 릴스 · D판 r2 (예약됨 12/9 12:30, 새 메타 곡)",
+   "kind": "video",
+   "video": "ig-yearend-practical03-reel-d/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "12/8 r2: 3장 팝업 「원천징수영수증과 대조」 → 「두 합계를 따로 적어 두는 법」, 항목·음성 같이 고침(블로그 교차검수 FACTS 5행)",
+   "created": "2026-12-08T17:37:10+09:00",
+   "v": 1796719030
+  },
+  {
    "id": "cards-yearend-practical08-20261207",
    "title": "연말정산 실전 08편 카드 6장 (보류 · r2 4장 한 줄)",
    "kind": "cards",
@@ -253,17 +264,6 @@
    "changes": "희야 12/7 「D」 판 · A안 배치로 큐 예약됨(그리드 6/6/…/3/3) · 메타 사운드 컬렉션 새 곡(7일 안 겹침 없음) · 30초 안 · -11 LUFS · 설명용 목업 표기",
    "created": "2026-12-07T12:59:33+09:00",
    "v": 1796615973
-  },
-  {
-   "id": "ig-yearend-practical03-reel-d",
-   "title": "연말정산 실전 3편 릴스 · D판 (A안 예약됨, 새 메타 곡)",
-   "kind": "video",
-   "video": "ig-yearend-practical03-reel-d/reel.mp4",
-   "fps": 30,
-   "state": "검수 중",
-   "changes": "희야 12/7 「D」 판 · A안 배치로 큐 예약됨(그리드 6/6/…/3/3) · 메타 사운드 컬렉션 새 곡(7일 안 겹침 없음) · 30초 안 · -11 LUFS · 설명용 목업 표기",
-   "created": "2026-12-07T12:59:26+09:00",
-   "v": 1796615966
   },
   {
    "id": "ig-yearend-practical02-reel-d",
@@ -6083,5 +6083,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-08T16:59:36+09:00"
+ "updated": "2026-12-08T17:37:10+09:00"
 }
