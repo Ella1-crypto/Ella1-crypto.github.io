@@ -3688,14 +3688,14 @@
   "label": "쿠로미 TV 무드등 v3",
   "note": "릴스는 사용자가 음악을 골라 직접 올림 — 발행기는 올리지 않음 · 11/23 12:27 텔레그램 검수 확정(kuromi-tv-v3). 캡션의 배경 3종 줄은 상세 사진과 안 맞을 수 있어 뺌. 음악 = 시나모롤 무드등과 같은 결(music-guide 11/9)",
   "bgm": {
-   "file": "merry-go.mp3",
-   "title": "Merry Go",
-   "artist": "Kevin MacLeod",
-   "license": "CC BY 4.0"
+   "file": "sugarplum-dancefloor.mp3",
+   "title": "Sugarplum Dancefloor",
+   "artist": "Oshi",
+   "license": "Meta Sound Collection"
   },
-  "comment": "침대맡에 켜 둔다면? 💜 쿠로미 vs ☁️ 시나모롤\n댓글로 골라 주세요.\n\nMusic: Merry Go by Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "comment": "침대맡에 켜 둔다면? 💜 쿠로미 vs ☁️ 시나모롤\n댓글로 골라 주세요.",
   "auto": true,
-  "memo": "12/9 희야 확정으로 보류 해제(에스더버니 대신). 첫 댓글 = Codex #39 질문 + 음악 크레딧. 음악은 메타 사운드 컬렉션 곡으로 reel_music.py apply. (이전 보류 기록: auto true·approved_by 없음으로 11/25 보류)"
+  "memo": "12/9 희야 확정으로 보류 해제(에스더버니 대신). 첫 댓글 = Codex #39 질문 + 음악 크레딧. 음악은 메타 사운드 컬렉션 곡으로 reel_music.py apply. (이전 보류 기록: auto true·approved_by 없음으로 11/25 보류) · 🎵 음악 넣어 자동 게시: Sugarplum Dancefloor"
  },
  {
   "id": "rl-inpock-031-red-potion",
