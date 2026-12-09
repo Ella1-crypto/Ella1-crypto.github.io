@@ -70,7 +70,7 @@ FOLLOWUP = "덧글"
 BLOG_LINK_RE = re.compile(r"https://blog\.naver\.com/goghibli/\d+")
 COUPANG, KAKAO, NAVER = "쿠팡", "카카오", "네이버"
 KAKAO_DISCLOSURE = "이 포스팅은 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공 받습니다."
-KAKAO_LINK_RE = re.compile(r"https://gift-link\.kakao\.com/c/[A-Za-z0-9_-]+")
+KAKAO_LINK_RE = re.compile(r"https://(gift-link\.kakao\.com/c/[A-Za-z0-9_-]+|kko\.to/[A-Za-z0-9]+)")
 # 2026-11-24 사용자 "네이버 고지 문구를 쇼핑 커넥트 원문으로 바꾸기 / 고쳐" (11/19 원문 지정).
 NAVER_DISCLOSURE = "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다."
 NAVER_LINK_RE = re.compile(r"https://naver\.me/[A-Za-z0-9]+")  # 브랜드 커넥트 링크는 naver.me 단축 주소(2026-10-27 사용자 예시)
@@ -81,6 +81,14 @@ OY_LINK_RE = re.compile(r"https://oy\.run/[A-Za-z0-9]+")  # 앱 '링크 생성' 
 # 블프(11/1~11/7) 동안만 올영 하루 6개(2026-11-02 사용자 "블프 전에 다 올려야 돼", 11/3에 6개 지정). 끝나면 SHOPS의 2개로 돌아간다.
 OY_BF_END = date(2026, 11, 7)
 OY_BF_CAP = 6
+# 링크프라이스 제휴마케팅(2026-11-29). G마켓·옥션 등 승인 머천트 딥링크를 여기로 묶는다.
+# 링크프라이스는 공식 지정 고지 문구를 내놓지 않아, 다른 네 종류와 같은 틀로 썼다
+# (공정위 「추천·보증 등에 관한 표시·광고 심사지침」: 경제적 이해관계와 대가를 명확히).
+# 표시 위치도 다른 종류와 같게 — 첫 댓글 첫 줄 [광고], 그 아래 고지, 그 아래 링크.
+LINKPRICE = "링크프라이스"
+LP_DISCLOSURE = "이 포스팅은 링크프라이스 제휴마케팅 활동의 일환으로, 구매 발생 시 일정액의 수수료를 제공받습니다."
+# 단축 주소 app.ac/<id> 와 click.linkprice.com 추적 주소 둘 다 받는다(2026-11-28 실제 링크로 확인).
+LP_LINK_RE = re.compile(r"https?://(app\.ac/[A-Za-z0-9]+|click\.linkprice\.com/\S+)")
 # 할인·신상·행사 소식 글(2026-11-03 사용자, pickharu/INFO_POST.md). 광고가 아니라 광고 표시·고지 없이, 첫 댓글에 공식 출처 링크만 단다.
 INFO = "정보"
 INFO_CAP = 4
@@ -92,11 +100,14 @@ COPY_MIN = 8  # 첫 댓글에 이 글자 수 이상인 본문 줄이 그대로 �
 # 종류별 규칙: 광고 표시(첫 댓글 첫 줄), 댓글 고지 문구, 댓글 링크, 하루 상한 (카카오 문구·링크 형식은 2026-10-27 사용자가 준 그대로)
 SHOPS = {
     COUPANG: {"tag": AD_TAG, "disclosure": DISCLOSURE, "link": LINK_RE, "cap": DAILY_CAP},
-    KAKAO: {"tag": "[광고] 카카오 선물하기", "disclosure": KAKAO_DISCLOSURE, "link": KAKAO_LINK_RE, "cap": 3},  # 2026-10-30 사용자 지정: 하루 3개까지
+    KAKAO: {"tag": "[광고] 카카오 선물하기", "disclosure": KAKAO_DISCLOSURE, "link": KAKAO_LINK_RE, "cap": 3,
+            "max_links": 5},  # 2026-10-30 사용자 지정: 하루 3개까지. 2026-12-01 사용자: 상품별 kko.to 링크(최대 4개)+기획전 링크(1개)=5개까지
     NAVER: {"tag": "[광고] 네이버 쇼핑 커넥트", "disclosure": NAVER_DISCLOSURE, "link": NAVER_LINK_RE, "cap": 3,
             "max_links": 3},  # 2026-10-30 사용자 지정: 하루 3개까지. 11-01: 같은 상품 옵션(1개·2개·세트) 링크는 한 글에 3개까지
     # 2026-11-02 사용자: 하루 1개 → 같은 날 "블프 안에 끝내"로 2개. 11-03 사용자: 본문 첫머리 문구 빼고 다른 종류처럼 마지막 줄 [광고]+댓글 고지
     OLIVEYOUNG: {"tag": "[광고] 올리브영 쇼핑 큐레이터", "disclosure": OY_DISCLOSURE, "link": OY_LINK_RE, "cap": 2},
+    # 2026-11-29: 하루 2개로 시작(쿠팡과 같게). 실제 운영을 보고 희야가 조정한다.
+    LINKPRICE: {"tag": "[광고] 링크프라이스 제휴마케팅", "disclosure": LP_DISCLOSURE, "link": LP_LINK_RE, "cap": 2},
 }
 
 

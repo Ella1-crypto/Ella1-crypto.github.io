@@ -2736,5 +2736,41 @@
    "reviewed_content_hash": "b2f7507729a60bfc154611298cab8952434af04e834e47525c7b6bbd91ad28a0"
   },
   "approved_content_hash": "b2f7507729a60bfc154611298cab8952434af04e834e47525c7b6bbd91ad28a0"
+ },
+ {
+  "id": "lp-20261209-8seconds-supersale-3looks",
+  "kind": "링크프라이스",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "publish_at": "2026-12-09T21:00+09:00",
+  "status": "예약",
+  "text": "에잇세컨즈 슈퍼세일 시작했어 🧥\n\n내일(12/10)부터 1/6까지\n전국 매장이랑 SSF샵에서 최대 50%.\n명동점·홍대입구역점·SSF샵은\n오늘부터 먼저 열었어.\n\n세일 뜨면 뭘 담을지부터 막막하잖아.\n아우터 3개로 3룩 짜 봤어.\n\n룩1 무스탕 + 반터틀 니트\n룩2 발마칸 롱 코트 + 코듀로이 맥시 스커트\n룩3 경량 패딩 + 같은 코듀로이 스커트\n\n검정 코듀로이 스커트 하나면\n코트에도 패딩에도 돌려 입을 수 있어.\n\n일부 품목은 세일에서 빠져서\n담기 전에 할인 표시부터 봐.\n\n스치니들은 몇 번 룩?",
+  "reply": "[광고] 링크프라이스 제휴마케팅\n이 포스팅은 링크프라이스 제휴마케팅 활동의 일환으로, 구매 발생 시 일정액의 수수료를 제공받습니다.\n\n같은 품번이 W컨셉에도 있어서 걸어 둘게\n(12/9 W컨셉 확인, 8% 할인가)\n\n① 후디드 미디 무스탕 155,640원\nhttps://click.linkprice.com/click.php?m=wconcept&a=A100707445&l=9999&l_cd1=3&l_cd2=0&tu=https://www.wconcept.co.kr/Product/309256349",
+  "images": [
+   "assets/pickharu/tcard-20261209-8seconds-supersale-3looks.jpg"
+  ],
+  "thread": [
+   "② 발마칸 롱 코트 164,800원\nhttps://click.linkprice.com/click.php?m=wconcept&a=A100707445&l=9999&l_cd1=3&l_cd2=0&tu=https://www.wconcept.co.kr/Product/309192812",
+   "③ 본딩 코듀로이 맥시 스커트 54,880원\nhttps://click.linkprice.com/click.php?m=wconcept&a=A100707445&l=9999&l_cd1=3&l_cd2=0&tu=https://www.wconcept.co.kr/Product/309256359\n\n슈퍼세일 할인은 SSF샵·매장 기준이야\nSSF샵 앱 프리세일가는 앱에서만 보여서\n값 비교는 담기 전에 한 번 더 해 봐"
+  ],
+  "label": "에잇세컨즈 슈퍼세일 3룩 (Codex #45, W컨셉 링크프라이스)",
+  "sources": [
+   "https://www.ssfshop.com/"
+  ],
+  "source_checked_at": "2026-12-09",
+  "note": "10 세션 초안(/Users/jebbi/sns/pickharu/drafts/threads-20261209-codex/8seconds-supersale.*, FACTS·REVIEW 같은 폴더), 이미지 v2(누끼 흰 네모 제거·문구 두 줄). 첫 댓글 첫 두 줄은 발행기 고지 형식([광고] 링크프라이스 제휴마케팅 + 공식 고지)으로 바꿈, 링크 3개는 댓글 1개+타래 2개(링크프라이스 댓글당 링크 1개 규칙). 무신사 제외, 하프클럽 0건.",
+  "approved_by": "희야 2026-12-09 16:41 「올릴 시각: 오늘 21:00 / 스치니들은 놔둬 / 스레드에 올라가는거지?」 (통합센터 (4) 채팅, 에잇세컨즈 v2 이미지·본문·첫 댓글 확인 뒤)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid 53c25584-2579-4f3f-bea1-da94e9ed3edb",
+  "approved_at": "2026-12-09T16:41:10+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "lp-20261209-8seconds-supersale-3looks",
+   "at": "2026-12-09T16:41:10+09:00",
+   "via": "chat",
+   "source_message_id": "53c25584-2579-4f3f-bea1-da94e9ed3edb",
+   "approval_quote": "올릴 시각: 오늘 21:00 / 스치니들은 놔둬 / 스레드에 올라가는거지?",
+   "reviewed_content_hash": "19c034efbf22f54122d88849fb40f6a9e747f5361fa208bfe10c9239b99516d4"
+  },
+  "approved_content_hash": "19c034efbf22f54122d88849fb40f6a9e747f5361fa208bfe10c9239b99516d4"
  }
 ]
