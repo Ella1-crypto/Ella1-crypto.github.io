@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "fashion-maryjane-pin18-cards-1209",
+   "title": "패션 메리제인 판 11장 v3",
+   "kind": "cards",
+   "images": [
+    "fashion-maryjane-pin18-cards-1209/01.png",
+    "fashion-maryjane-pin18-cards-1209/02.png",
+    "fashion-maryjane-pin18-cards-1209/03.png",
+    "fashion-maryjane-pin18-cards-1209/04.png",
+    "fashion-maryjane-pin18-cards-1209/05.png",
+    "fashion-maryjane-pin18-cards-1209/06.png",
+    "fashion-maryjane-pin18-cards-1209/07.png",
+    "fashion-maryjane-pin18-cards-1209/08.png",
+    "fashion-maryjane-pin18-cards-1209/09.png",
+    "fashion-maryjane-pin18-cards-1209/10.png",
+    "fashion-maryjane-pin18-cards-1209/11.png"
+   ],
+   "state": "검수 중",
+   "changes": "",
+   "created": "2026-12-09T18:34:15+09:00",
+   "v": 1796808855
+  },
+  {
    "id": "fashion-maryjane-pin18-1209",
    "title": "패션 메리제인 릴스 v3 (블로그 p01~p15 중 10장 + 끝판)",
    "kind": "video",
@@ -6482,5 +6504,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T18:34:03+09:00"
+ "updated": "2026-12-09T18:34:15+09:00"
 }
