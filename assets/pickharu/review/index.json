@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "fashion-muffler-pin18-1209",
+   "title": "패션 머플러 릴스 v2 (블로그 사진·지마켓산스)",
+   "kind": "video",
+   "video": "fashion-muffler-pin18-1209/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "v2: 블로그 글 사진 + 지마켓산스 Bold 외곽선(희야 12/9 ③), 글씨 1.6~2배, 없는 글자 0",
+   "created": "2026-12-09T18:26:32+09:00",
+   "v": 1796808392
+  },
+  {
    "id": "fashion-earmuff-pin18-cards-1209",
    "title": "패션 귀마개 판 6장 v2",
    "kind": "cards",
@@ -49,17 +60,6 @@
    "changes": "",
    "created": "2026-12-09T17:00:28+09:00",
    "v": 1796803228
-  },
-  {
-   "id": "fashion-muffler-pin18-1209",
-   "title": "[패션 #59] 캐시미어 머플러 — Codex 판 11장 릴스 19.7초 (검수본·예약 X · 메타 곡 Dream Logic)",
-   "kind": "video",
-   "video": "fashion-muffler-pin18-1209/reel.mp4",
-   "fps": 30,
-   "state": "검수 중",
-   "changes": "01 1.2초, 02~11 판당 1.85초 짧은 fade 컷. 08 우크라이나어·10 워터마크 지움. 기존 fashion-muffler-1208 보존",
-   "created": "2026-12-09T17:00:16+09:00",
-   "v": 1796803216
   },
   {
    "id": "fashion-maryjane-pin18-1209",
@@ -6482,5 +6482,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T18:26:26+09:00"
+ "updated": "2026-12-09T18:26:32+09:00"
 }
