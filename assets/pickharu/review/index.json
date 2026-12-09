@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "seveneleven-hellokitty-xmas-1209",
+   "title": "[#44 세븐일레븐×헬로키티] 굿즈 릴스 v2 25.4초 — 흰 배경 상품컷 누끼·보도 기준 표기·메타 곡 Jingle Bells Disco (검수본·예약 X)",
+   "kind": "video",
+   "video": "seveneleven-hellokitty-xmas-1209/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "누끼 4종을 세븐일레븐 제공 흰 배경 상품컷(10 세션 rembg)으로 교체, 글씨 잘림 없게 재배치, 「가격은 보도 기준 · 매장에서 확인」 줄 추가, 「오늘 공개」 표기, 목소리 -14 LUFS로 올린 뒤 음악 ducking",
+   "created": "2026-12-09T16:54:26+09:00",
+   "v": 1796802866
+  },
+  {
    "id": "seveneleven-hellokitty-xmas-cards-1209",
    "title": "[#44 세븐일레븐×헬로키티] 굿즈 릴스 카드 6장 v2 — 흰 배경 상품컷 누끼·보도 기준 표기 (검수본·예약 X)",
    "kind": "cards",
@@ -39,17 +50,6 @@
    "changes": "",
    "created": "2026-12-09T16:43:27+09:00",
    "v": 1796802207
-  },
-  {
-   "id": "seveneleven-hellokitty-xmas-1209",
-   "title": "세븐일레븐×헬로키티 크리스마스 굿즈 4종 릴스 25초 (Codex #44, 검수본·예약 X)",
-   "kind": "video",
-   "video": "seveneleven-hellokitty-xmas-1209/reel.mp4",
-   "fps": 30,
-   "state": "검수 중",
-   "changes": "훅 「키링 둘 다 19,900원」+포장 키링 2개 → 산타 vs 눈사람 → 트리 쿠션 75,900 → 리스 54,900 → 4종 한눈에 → 매장별 입고 안내. 세븐일레븐 제공 사진에서 상품 누끼, 음성 SunHi, 음악 Jingle Bells Disco(메타) 미리 섞음",
-   "created": "2026-12-09T16:32:06+09:00",
-   "v": 1796801526
   },
   {
    "id": "fashion-muffler-1208",
@@ -6410,5 +6410,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T16:53:50+09:00"
+ "updated": "2026-12-09T16:54:26+09:00"
 }
