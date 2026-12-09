@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "seveneleven-hellokitty-xmas-1209",
+   "title": "세븐일레븐×헬로키티 크리스마스 굿즈 4종 릴스 25초 (Codex #44, 검수본·예약 X)",
+   "kind": "video",
+   "video": "seveneleven-hellokitty-xmas-1209/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "훅 「키링 둘 다 19,900원」+포장 키링 2개 → 산타 vs 눈사람 → 트리 쿠션 75,900 → 리스 54,900 → 4종 한눈에 → 매장별 입고 안내. 세븐일레븐 제공 사진에서 상품 누끼, 음성 SunHi, 음악 Jingle Bells Disco(메타) 미리 섞음",
+   "created": "2026-12-09T16:32:06+09:00",
+   "v": 1796801526
+  },
+  {
    "id": "fashion-muffler-1208",
    "title": "패션 03 캐시미어 머플러 22.7초 (핀터레스트 코디 사진 훅, 12/9 교체)",
    "kind": "video",
@@ -6359,5 +6370,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T16:09:41+09:00"
+ "updated": "2026-12-09T16:32:06+09:00"
 }
