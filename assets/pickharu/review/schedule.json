@@ -1,1657 +1,3700 @@
 {
-  "generated": "2026-12-06T11:06+09:00",
-  "channel": "인스타그램 @pick.haru.daily",
-  "slots": [
-    "09:00",
-    "10:00",
-    "12:30",
-    "15:30",
-    "18:00",
-    "18:30",
-    "20:30",
-    "21:30"
-  ],
-  "open": "09:00~23:00",
-  "gap_min": 30,
-  "days": {
-    "2026-12-06": [
-      {
-        "t": "12:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "15:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "20:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "21:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      }
-    ],
-    "2026-12-07": [
-      {
-        "t": "09:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "10:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "12:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "15:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "20:30",
-        "free": false,
-        "by": "연말정산 실전 1편 · 부양가족 기본공제",
-        "ids": [
-          "ig-yearend-practical01"
-        ]
-      },
-      {
-        "t": "21:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      }
-    ],
-    "2026-12-08": [
-      {
-        "t": "09:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "10:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "12:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "15:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "20:30",
-        "free": false,
-        "by": "AI 노하우 6편 · 회의 메모에서 빠진 내용 찾기",
-        "ids": [
-          "ig-ai06-gseek"
-        ]
-      },
-      {
-        "t": "21:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      }
-    ],
-    "2026-12-09": [
-      {
-        "t": "09:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "10:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "12:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "15:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "20:30",
-        "free": false,
-        "by": "부업 시작 1편 · 숏폼 샘플 한 편 만들기",
-        "ids": [
-          "ig-sidejob01-shortform"
-        ]
-      },
-      {
-        "t": "21:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      }
-    ],
-    "2026-12-10": [
-      {
-        "t": "09:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "10:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "12:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "15:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "20:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "21:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      }
-    ],
-    "2026-12-11": [
-      {
-        "t": "09:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "10:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "12:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "15:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "20:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "21:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      }
-    ],
-    "2026-12-12": [
-      {
-        "t": "09:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "10:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "12:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "15:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "20:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "21:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      }
-    ],
-    "2026-12-13": [
-      {
-        "t": "09:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "10:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "12:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "15:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "20:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "21:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      }
-    ],
-    "2026-12-14": [
-      {
-        "t": "09:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "10:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "12:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "15:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "20:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "21:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      }
-    ],
-    "2026-12-15": [
-      {
-        "t": "09:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "10:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "12:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "15:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "20:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "21:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      }
-    ],
-    "2026-12-16": [
-      {
-        "t": "09:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "10:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "12:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "15:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "20:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "21:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      }
-    ],
-    "2026-12-17": [
-      {
-        "t": "09:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "10:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "12:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "15:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "20:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "21:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      }
-    ],
-    "2026-12-18": [
-      {
-        "t": "09:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "10:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "12:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "15:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "20:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "21:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      }
-    ],
-    "2026-12-19": [
-      {
-        "t": "09:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "10:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "12:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "15:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:00",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "18:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "20:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      },
-      {
-        "t": "21:30",
-        "free": true,
-        "by": "",
-        "ids": []
-      }
+ "generated": "2026-12-09T16:24+09:00",
+ "channel": "인스타그램 @pick.haru.daily",
+ "slots": [
+  "09:00",
+  "10:00",
+  "12:30",
+  "15:30",
+  "18:00",
+  "18:30",
+  "20:30",
+  "21:30"
+ ],
+ "open": "09:00~23:00",
+ "gap_min": 30,
+ "days": {
+  "2026-12-09": [
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": false,
+    "by": "재테크 10분 1편 릴스",
+    "ids": [
+     "rl-jaetech01-20261203"
     ]
-  },
-  "busy": [
-    {
-      "id": "ig-yearend-practical01",
-      "at": "2026-12-07T20:30+09:00",
-      "status": "예약",
-      "label": "연말정산 실전 1편 · 부양가족 기본공제",
-      "hold": false
-    },
-    {
-      "id": "ig-ai06-gseek",
-      "at": "2026-12-08T20:30+09:00",
-      "status": "예약",
-      "label": "AI 노하우 6편 · 회의 메모에서 빠진 내용 찾기",
-      "hold": false
-    },
-    {
-      "id": "ig-sidejob01-shortform",
-      "at": "2026-12-09T20:30+09:00",
-      "status": "예약",
-      "label": "부업 시작 1편 · 숏폼 샘플 한 편 만들기",
-      "hold": false
-    }
+   },
+   {
+    "t": "20:30",
+    "free": false,
+    "by": "부업 시작 1편 · 숏폼 샘플 한 편 만들기",
+    "ids": [
+     "ig-sidejob01-shortform"
+    ]
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
   ],
-  "items": {
-    "ganadi-postoffice-reel": {
-      "queue_id": "rl-ganadi-postoffice-v6-20261203",
-      "kind": "릴스",
-      "publish_mode": "auto",
-      "status": "올림",
-      "publish_at": "2026-12-03T21:00+09:00",
-      "caption": "가나디 우체국, 팝업 날짜보다\n예약 날짜부터 저장해요 💌\n\n📍 더현대 서울 B1 아이코닉존\n🗓 12/15(화)~12/31(목)\n🎟 1차 예약 12/4(금) 오후 7시\n    → 12/15~20 입장분\n🎟 2차 예약 12/11(금) 오후 7시\n\n사전예약은 30분 단위 회차예요.\n회차별로 ID 1개당 1회 예약할 수 있고,\n예약자 본인만 입장해요(신분증 확인).\n\n공식 안내에 나온 예약 주소예요.\nhttps://booking.naver.com/booking/6/bizes/1442920\n오픈하면 행사명과 입장 날짜를\n꼭 확인하고 예약해 주세요.\n\n굿즈 가격은 운영사가 공개한\nMD 리스트 이미지 기준이에요.\n실제 제품·판매 여부·재고는\n현장에서 달라질 수 있어요.\n\n저장해 두고 4일 저녁 7시에 꺼내 보세요.\n같이 갈 친구한테 공유해 주세요 💌\n\n#가나디 #가나디우체국 #더현대서울 #가나디팝업 #가나디굿즈",
-      "comment": "사진·정보: 운영사 HNF 공식 채널\n예약 안내 https://x.com/HNFCorpOfficial/status/2126176099331949014\nMD 리스트 1 https://x.com/HNFCorpOfficial/status/2125409139010547828\nMD 리스트 2 https://x.com/HNFCorpOfficial/status/2125409385077788987",
-      "editable": true,
-      "copy_status": "큐 연결됨",
-      "ch": "74a8f8b14b10",
-      "music": {
-        "state": "적용됨",
-        "title": "",
-        "artist": "",
-        "license": "",
-        "note": "큐에 등록된 곡이 영상에 섞여 있어요"
-      }
-    },
-    "chiikawa-yongsan-xmas-board": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "",
-      "comment": "",
-      "editable": false,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "",
-      "music": {
-        "state": "확인 못 함",
-        "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
-      }
-    },
-    "cards-jaetech01-20261203": {
-      "queue_id": "ig-jaetech01-savings",
-      "kind": "카드(피드)",
-      "publish_mode": "direct",
-      "status": "보류",
-      "publish_at": "",
-      "caption": "월급 받아도 돈이 안 모인다면 💰\n\n저축액이 매달 왜 다른지 궁금하셨죠?\n쓰고 남은 돈을 저축하면, 그달 지출에 따라\n저축액이 매달 달라져서 그래요.\n\n저축 가능액은 이렇게 계산해요.\n실수령액 - 고정지출 - 최소 생활비 = 저축 가능액\n\n가상의 예시로 계산해 볼게요. 실수령액 250만 원이면\n① 고정지출 100만 원을 빼면 150만 원\n② 최소 생활비 100만 원을 더 빼면\n③ 저축 가능액 50만 원, 소득의 20%예요.\n\n저축액을 정했으면 월급날(또는 다음 날)로\n자동이체 날짜를 정해두면 이어가기 쉬워요.\n\n오늘 할 일: 최근 3개월 고정지출 적어보고, 내 저축 가능액 계산해보기.\n저장해 두고 자동이체 날짜부터 정해보세요.\n\n#재테크 #재테크10분 #저축액계산 #월저축액 #고정지출",
-      "comment": "출처: KB국민은행 「KB의 생각」(KBthink) '월급 받으면 얼마나 저축해야 할까? | 월 저축액 계산하는 법'(2026.11.06. 게시, 2026-12-01 확인)\nhttps://kbthink.com/savings/basics/savings-ratio.html",
-      "editable": true,
-      "copy_status": "큐 연결됨",
-      "ch": "c22fa5fbcfd7",
-      "music": {
-        "state": "확인 못 함",
-        "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
-      }
-    },
-    "cards-sidejob01-20261202": {
-      "queue_id": "ig-sidejob01-shortform",
-      "kind": "카드(피드)",
-      "publish_mode": "auto",
-      "status": "예약",
-      "publish_at": "2026-12-09T20:30+09:00",
-      "caption": "부업을 알아보다 멈췄다면, 오늘은 샘플 한 편만 목표로 잡아 보세요.\n\n숏폼 편집에 관심 있는 초보라면 종이에 세 칸을 그려요.\n① 시간  예를 들어 토요일 오전 30분\n② 기술  내 폰에 있는 영상 한 컷을 자르고 자막 한 줄 넣기\n③ 비용  이미 가진 폰과 앱의 무료 기능부터 쓰기\n\n에듀코카의 숏폼 입문 강의는 약 12분이에요. 강의 길이와 내 연습 시간은 따로 잡으세요. 이번 주에 저장한 샘플이 하나 생기면 첫 목표를 달성한 거예요.\n\n#부업시작 #숏폼편집 #초보편집 #에듀코카",
-      "comment": "출처: 에듀코카(한국콘텐츠진흥원) '숏폼 시대, 나만의 콘텐츠 기획하기 - 간단하지만 완성도 있게, 나만의 숏폼 콘텐츠', 강사 김종래(KT ENA PD), 12분 05초·초급(2026-12-01 확인, 로그인 없이 바로 재생)\nhttps://edu.kocca.kr/edu/onlineEdu/openLecture/view.do?menuNo=500085&pSeq=1348&pLectureCls=GC01",
-      "editable": true,
-      "copy_status": "큐 연결됨",
-      "ch": "48f4abecc4f2",
-      "music": {
-        "state": "확인 못 함",
-        "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
-      }
-    },
-    "cards-aitip06-20261201": {
-      "queue_id": "ig-ai06-gseek",
-      "kind": "카드(피드)",
-      "publish_mode": "auto",
-      "status": "예약",
-      "publish_at": "2026-12-08T20:30+09:00",
-      "caption": "AI가 회의 메모를 요약했는데 담당자가 빠졌다면? 매번 확인할 칸부터 정해요.\n\n예를 들어 ‘수진이 금요일에 시안 전달’이라는 메모를 넣고 이렇게 요청해 보세요.\n“날짜·담당자·할 일을 표로 정리해 줘. 메모에 없는 칸은 ‘미정’으로 써 줘.”\n\n기대하는 한 줄은 ‘금요일 | 수진 | 시안 전달’이에요. 원문에 없던 담당자나 날짜가 추가됐다면 그 칸을 고치세요.\n\nGSEEK 강의 목차의 문제 분해·패턴 인식을 회의 메모에 적용한 편집부 연습 예시예요. 다음 회의 때 복사해 쓰도록 저장해 두세요.\n\n#AI노하우 #업무자동화 #회의록 #프롬프트",
-      "comment": "출처: GSEEK(경기도평생학습포털) 'AI와 일하는 법 : 컴퓨팅 사고로 업무를 재설계하다', 강사 김용담, 7차시 2시간 51분(2026-12-01 확인, 과정 소개·목차 기준)\nhttps://www.gseek.kr/course/online/digital/it-technology/ai-computational-work-design",
-      "editable": true,
-      "copy_status": "큐 연결됨",
-      "ch": "56673f88c381",
-      "music": {
-        "state": "확인 못 함",
-        "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
-      }
-    },
-    "rl-jaetech01-20261203": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "",
-      "comment": "",
-      "editable": false,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "",
-      "music": {
-        "state": "음악 확인 필요",
-        "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-      }
-    },
-    "rl-sidejob01-20261202": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "",
-      "comment": "",
-      "editable": false,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "",
-      "music": {
-        "state": "음악 확인 필요",
-        "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-      }
-    },
-    "rl-aitip06-20261201": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "",
-      "comment": "",
-      "editable": false,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "",
-      "music": {
-        "state": "음악 확인 필요",
-        "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-      }
-    },
-    "inpock-045-v6": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "",
-      "comment": "",
-      "editable": false,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "",
-      "music": {
-        "state": "음악 확인 필요",
-        "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-      }
-    },
-    "kitty-lunchbag-v4": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "",
-      "comment": "",
-      "editable": false,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "",
-      "music": {
-        "state": "음악 확인 필요",
-        "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-      }
-    },
-    "mj-core08-tts": {
-      "queue_id": "rl-mj-core08-20261130",
-      "kind": "릴스",
-      "publish_mode": "auto",
-      "status": "올림",
-      "publish_at": "2026-11-30T22:27+09:00",
-      "caption": "\"한국인 일괄 금지\" 발표는 이 회견에 없었어요\n\n커뮤니티에 도는 이야기가 있어서\n11월 27일 후생노동성 장관 회견 기록을\n직접 열어 봤어요.\n\n회견에 있는 말\n· 체류 중 필요한 양만 처방이 적절\n· 귀국 뒤엔 자국 주치의 진료가 적절\n· 귀국 후 쓰려고 길게 받는 건 부적절\n\n회견에 없는 말\n· 한국 국적이면 처방 안 해 준다 ✕\n· 전국 출하를 멈춘다 ✕\n· 몇 개월분까지만 된다 ✕\n\n다만 접수를 멈춘 개별 클리닉은\n실제로 있어요. 회견과는 별개예요.\n11/30 확인한 클리닉 상황은\n카드에 정리해 뒀어요.\n\n가시기 전에 확인할 것 네 가지도\n마지막 장에 적어 뒀어요.\n\n의학적 조언이 아니에요.\n\n저장해 두고 헷갈리는 친구에게\n공유해 주세요 🤍\n\n약값+가는 값 계산기는\n프로필 인포크 099번이에요\n\n#마운자로 #마운자로일본 #일본클리닉 #마운자로회견 #마운자로처방",
-      "comment": "📌 출처: 후생노동성 2026-11-27 장관 회견 기록(처방 기간 관련 발언) · 개별 클리닉 11/30 공식 페이지 확인(MAMACLI·메가미는 11/30 17시경, AURELIA·재팬넷클리닉은 11/30 공지·공식 페이지 기준 — AURELIA 12/1부터 외국인 여행자 대상 신규 진료 중지, MAMACLI 진료 예약 접수 일시정지, 재팬넷클리닉 10mg 현장 수령분 품절, 메가미 중지 표기 없음) · 제조사(다나베미쓰비시제약) 2026-11-09 공급 재검토 발표는 별개 사안 · 전국 일괄 중단·국적 일괄 금지로 단정하지 않음 · 가격·접수·재고는 수시로 바뀔 수 있어 방문 전 해당 클리닉 공식 안내 재확인 권장 · 구매·처방 권유 아님\n\nMusic: Daily Beetle by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "큐 연결됨",
-      "ch": "ca1a6e9777a4",
-      "music": {
-        "state": "적용됨",
-        "title": "Daily Beetle",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "note": "큐에 등록된 곡이 영상에 섞여 있어요"
-      }
-    },
-    "pf-20261125-7-reel-v4": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "",
-      "comment": "",
-      "editable": false,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "",
-      "music": {
-        "state": "음악 확인 필요",
-        "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-      }
-    },
-    "inpock-048-v3": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "auto",
-      "status": "",
-      "publish_at": "",
-      "caption": "",
-      "comment": "",
-      "editable": false,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "",
-      "music": {
-        "state": "음악 확인 필요",
-        "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-      }
-    },
-    "inpock-025-v4": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "",
-      "comment": "",
-      "editable": false,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "",
-      "music": {
-        "state": "음악 확인 필요",
-        "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-      }
-    },
-    "inpock-008-v4": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "",
-      "comment": "",
-      "editable": false,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "",
-      "music": {
-        "state": "음악 확인 필요",
-        "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-      }
-    },
-    "inpock-029-v4": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "",
-      "comment": "",
-      "editable": false,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "",
-      "music": {
-        "file": "happy-alley.mp3",
-        "title": "Happy Alley",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "video_md5": "1b89e4a6cb392477bba429937f750a39",
-        "mode": "목소리+음악(ducking)",
-        "mixed_at": "2026-11-30T17:47+09:00",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "pf-20261125-8-reel-v1": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "작은 양은 이름이 달라요 🐑\n\n새해 인형을 미리 고른다면\n이번 상품은 작은 베비치치 S 단품이에요.\n젖꼭지와 ひつじ 자수 디자인을 확인했어요.\n큰 몬치치와 세트가 아니에요.\n\n11/27 확인 화면에는\n2027년 1월 5일 도착 예정으로 표시됐어요.\n연내 수령을 전제로 고르지 마세요.\n배송 일정은 달라질 수 있고\n개별 판매자의 정품 보증은 미확인이에요.\n\n두 인형을 비교할 때 보게 저장해 주세요.\n\n프로필 인포크 129번\n\n[광고] 쿠팡파트너스\n이 포스팅은 쿠팡 파트너스 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.",
-      "comment": "선택 상품 확인: https://link.coupang.com/a/iZPOQdBs6u\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "d61787ac54b9",
-      "music": {
-        "file": "carefree.mp3",
-        "title": "Carefree",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "cute",
-          "upbeat",
-          "daily"
-        ],
-        "energy": 3,
-        "video_md5": "3741bcd5e8b1957434f4f8d6a3dc28e7",
-        "mode": "음악+자막 (내레이션 없음)",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "pf-20261125-6-reel-v1": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "겨울 실내화 고를 때 ☁️\n\n시나모롤 입체 얼굴과 파란 안감,\n뒤꿈치 밴드 형태를 살펴봤어요.\n선택한 옵션은 시나모롤 250이에요.\n\n캐릭터 실내화를 찾는 분께 비교 후보예요.\n사이즈는 상세 실측과 소재 안내를 확인해 주세요.\n직접 신어 본 후기가 아니므로\n착화감·미끄럼 방지 성능은 단정하지 않아요.\n\n겨울 실내화 비교할 때 보게 저장해 주세요.\n\n프로필 인포크 127번\n\n[광고] 쿠팡파트너스\n이 포스팅은 쿠팡 파트너스 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.",
-      "comment": "선택 상품 확인: https://link.coupang.com/a/iZPNV20UeW\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "938bb3dec3c8",
-      "music": {
-        "file": "carefree.mp3",
-        "title": "Carefree",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "cute",
-          "upbeat",
-          "daily"
-        ],
-        "energy": 3,
-        "video_md5": "5c576d9a55940f56cb9e53eb81b9d440",
-        "mode": "음악+자막 (내레이션 없음)",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "pf-20261125-5-reel-v1": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "이 키티 카메라, 장난감 아니에요 📷\n야시카 정식 헬로키티 콜라보\nDZ-100 핑크 디카예요\n\n연말 모임 사진을\n폰 말고 이걸로 찍으면\n꺼내는 순간부터 분위기가 달라요\n\n셀프 촬영, 내장 플래시 되고\n충전 단자는 USB-C예요\n\n프로필 인포크 126번\n\n#헬로키티굿즈 #디지털카메라 #야시카 #레트로디카 #연말모임\n\n[광고] 쿠팡파트너스\n이 포스팅은 쿠팡 파트너스 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.",
-      "comment": "선택 상품 확인: https://link.coupang.com/a/iXZzXjg6mW\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "6248595face0",
-      "music": {
-        "file": "carefree.mp3",
-        "title": "Carefree",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "cute",
-          "upbeat",
-          "daily"
-        ],
-        "energy": 3,
-        "video_md5": "e94360bf1d4f853c47fe9e8738fd39d1",
-        "mode": "음악+자막 (내레이션 없음)",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "pf-20261125-4-reel-v1": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "가방에 작은 TV를 단다면 📺\nTV 모양 뚜껑을 열면\n안에 산리오 친구가 들어 있어요\n\n누가 나올진 랜덤,\n열 캐릭터 중 하나예요\n겹치는 게 싫으면\n캐릭터 지정 옵션도 있어요\n\n고리에 걸면 끝이에요\n\n프로필 인포크 125번\n\n#산리오키링 #헬로키티굿즈 #블라인드박스 #가방키링 #미니소\n\n[광고] 쿠팡파트너스\n이 포스팅은 쿠팡 파트너스 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.",
-      "comment": "선택 상품 확인: https://link.coupang.com/a/iXZziFBK0a\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "e04fff5bf3d4",
-      "music": {
-        "file": "carefree.mp3",
-        "title": "Carefree",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "cute",
-          "upbeat",
-          "daily"
-        ],
-        "energy": 3,
-        "video_md5": "bbb4d2c40d2dcca9e2ac717bb24a44f6",
-        "mode": "음악+자막 (내레이션 없음)",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "pf-20261125-2-reel-v1": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "이 블록, 다 맞추면 음악이 나와요 🎶\n키티가 장미 정원에서 춤추는 오르골을\n조각조각 직접 맞추는 거예요\n\n밤에 불 끄면 달 조명이 켜지고\n음악 따라 키티가 돌아요\n\n주말 하루 느긋하게 맞추면\n그대로 장식이 돼요\n\n프로필 인포크 123번\n\n#헬로키티굿즈 #오르골 #산리오 #블록조립 #미니소\n\n[광고] 쿠팡파트너스\n이 포스팅은 쿠팡 파트너스 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.",
-      "comment": "선택 상품 확인: https://link.coupang.com/a/iXZxNhdOg0\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "f5dc0230cde2",
-      "music": {
-        "file": "carefree.mp3",
-        "title": "Carefree",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "cute",
-          "upbeat",
-          "daily"
-        ],
-        "energy": 3,
-        "video_md5": "92e424f689e0974aa5ce0ff717cd9914",
-        "mode": "음악+자막 (내레이션 없음)",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "pf-20261125-3-reel-v1": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "이 키티, 사실 서랍장이에요\n핑크 원통 안에 서랍이 층층이,\n서랍마다 키티 얼굴이 있어요\n\n손잡이는 하트랑 꽃,\n짐이 많으면 4단·5단도 있어요\n\n화장대 옆에 세우고\n서랍 당기면 끝이에요\n\n프로필 인포크 124번\n\n#헬로키티굿즈 #수납장 #화장대정리 #핑크인테리어 #산리오\n\n[광고] 쿠팡파트너스\n이 포스팅은 쿠팡 파트너스 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.",
-      "comment": "선택한 상품 확인: https://link.coupang.com/a/iXZyuP3MZ2\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "47a190238741",
-      "music": {
-        "file": "carefree.mp3",
-        "title": "Carefree",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "cute",
-          "upbeat",
-          "daily"
-        ],
-        "energy": 3,
-        "video_md5": "5ca1d2ce310ef80340e61f6af3098e58",
-        "mode": "음악+자막 (내레이션 없음)",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "inpock-059-v3": {
-      "queue_id": "rl-inpock-059-v3-20261127",
-      "kind": "릴스",
-      "publish_mode": "trial_auto",
-      "status": "실패",
-      "publish_at": "2026-11-27T20:30:00+09:00",
-      "caption": "(광고) 쿠팡 파트너스 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n인형처럼 보이는 의자 방석\n\n치이카와 일체형 의자 방석을 담았어요.\n책상 앞에 캐릭터 포인트를 주고 싶다면\n등받이와 좌판 모양을 살펴보세요.\n\n사용하는 의자의 좌판 크기와 방석 치수를 비교해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 059번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
-      "comment": "상품 정보: 프로필 인포크 059번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Carefree by Kevin MacLeod",
-      "editable": true,
-      "copy_status": "큐 연결됨",
-      "ch": "217494b7ca6d",
-      "music": {
-        "state": "적용됨",
-        "title": "Carefree",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "note": "큐에 등록된 곡이 영상에 섞여 있어요"
-      }
-    },
-    "inpock-047-v2": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n산리오 친구들이 교복을 입어요\n\n산리오 스쿨룩 인형 키링을 담았어요.\n캐릭터마다 다른 교복 디테일을 살펴보세요.\n\n크기와 캐릭터별 구성품은 선택한 옵션에서 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 047번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
-      "comment": "상품 정보: 프로필 인포크 047번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "8053a9300aac",
-      "music": {
-        "file": "carefree.mp3",
-        "title": "Carefree",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "cute",
-          "upbeat",
-          "daily"
-        ],
-        "energy": 3,
-        "video_md5": "f483d87f670fccb218f8fde5ace9c3b3",
-        "mode": "목소리+음악(ducking)",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "inpock-043-v2": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n책상 위에도 키티 얼굴\n\n헬로키티 산리오 페이스 머그컵을 담았어요.\n컵의 앞모습과 손잡이, 바닥 디테일까지\n하나씩 살펴보세요.\n\n용량과 전자레인지·식기세척기 사용 여부를 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 043번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
-      "comment": "상품 정보: 프로필 인포크 043번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Daily Beetle by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "b913b22e71b7",
-      "music": {
-        "file": "daily-beetle.mp3",
-        "title": "Daily Beetle",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Daily Beetle by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "upbeat",
-          "sale",
-          "fashion"
-        ],
-        "energy": 4,
-        "video_md5": "01ed140e4441a59228aafe05612f1529",
-        "mode": "목소리+음악(ducking)",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "inpock-041-v2": {
-      "queue_id": "rl-inpock-041-v2-20261130",
-      "kind": "릴스",
-      "publish_mode": "auto",
-      "status": "올림",
-      "publish_at": "2026-12-01T10:00:00+09:00",
-      "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n휴대폰 위에 작은 가나디\n\n가나디 스마트폰 미니 피규어를 담았어요.\n휴대폰에 작은 포인트를 주고 싶다면\n각 디자인과 붙이는 위치를 살펴보세요.\n\n케이스 모양과 부착 가능한 면을 먼저 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 041번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
-      "comment": "상품 정보: 프로필 인포크 041번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "큐 연결됨",
-      "ch": "405b77b713d3",
-      "music": {
-        "state": "적용됨",
-        "title": "Happy Alley",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "note": "큐에 등록된 곡이 영상에 섞여 있어요"
-      }
-    },
-    "inpock-034-v3": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n아임비타 이뮨샷, 상자 안 구성부터\n\n제품 포장과 액상·정제 구성을 담았어요.\n선물로 고를 때 선택 옵션의 구성과 제품 표시사항을 확인해 주세요.\n\n다시 비교할 때 꺼내 보게 저장해 두세요.\n구매 링크는 프로필 인포크 034번에 있어요.\n\n#아임비타 #이뮨샷 #선물기록",
-      "comment": "상품 정보: 프로필 인포크 034번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Life of Riley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "2e16dbd88fac",
-      "music": {
-        "file": "life-of-riley.mp3",
-        "title": "Life of Riley",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Life of Riley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "upbeat",
-          "daily",
-          "sale"
-        ],
-        "energy": 4,
-        "video_md5": "fcfeb51550b2c1c46dfc9d32986d8450",
-        "mode": "목소리+음악(ducking)",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "inpock-021-v2": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n붕어빵처럼 생긴 손난로\n\n부이 붕어빵 손난로 보조배터리를 담았어요.\n겨울 외출 소품으로 고를 때\n모양과 손에 쥐는 모습을 살펴보세요.\n\n사용 시간과 충전 방법, 발열 주의사항은 제품 안내를 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 021번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
-      "comment": "상품 정보: 프로필 인포크 021번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Merry Go by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "119d4fb55798",
-      "music": {
-        "file": "merry-go.mp3",
-        "title": "Merry Go",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Merry Go by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "cute",
-          "whimsical"
-        ],
-        "energy": 3,
-        "video_md5": "eadbd480e7b746b8d67c8f53e14e3a83",
-        "mode": "목소리+음악(ducking)",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "core07-reel-v6": {
-      "queue_id": "rl-core07-ig-20261126",
-      "kind": "릴스",
-      "publish_mode": "auto",
-      "status": "올림",
-      "publish_at": "2026-11-25T18:30:00+09:00",
-      "caption": "마운자로 핵심 7편 약값 순서랑 다 더한 순서는 달라요 🧳\n\n3개월분(펜 12개)으로 맞춰\n약값·왕복·현지 지출을 다 더했어요.\n출발지는 줄마다 달라요(11/24 계산기 기준).\n현지 지출은 계산기 어림값이에요\n(당일 2만·1박 12만·2박 25만 원).\n\n약값만 놓고 보면(진료비·가는 값 제외)\n한국 889,920 · 도쿄 203,011\n후쿠오카 305,280(대마도도 같은 값으로 가정,\n섬 안 수령처는 미확인) · 칭다오·대련 196,733\n징동 363,713원이에요.\n\n한국\n· 한국에서 받기 952,590원\n  (약값 889,920 + 3개월 진료비 62,670)\n일본\n· 대마도 당일치기 410,509원(부산 출발)\n  섬 안에서 직접 받을 곳은\n  찾지 못했어요(11/22 확인)\n· 후쿠오카 항공 532,980원(부산 출발)\n· 도쿄 항공 587,711원(서울 출발·2박)\n중국(2026년 1월 보도값으로 넣은 추정치)\n· 칭다오 553,933원(서울·2박)\n· 대련 596,733원(항공은 대략치)\n  두 곳 약값은 1월 난징 병원 보도값\n· 징동 앱→호텔 수령 720,913원\n  (599위안은 온라인 약국 보도값,\n  앱 처방이 반입 요건에 드는지는\n  당국 설명이 없어요)\n\n약값만 보면 한국이 약 2.4~4.5배,\n다 더하면 1.3~2.3배로 줄어요.\n2.3배는 섬 안 수령처를 확인 못 한\n대마도 당일치기까지 넣은 값이에요.\n환율 100엔 848원 · 1위안 202.4원\n(계산기 적용값)\n\n의학적 조언이 아니고 구매 권유도 아니에요.\n\n출처는 첫 댓글에 정리했어요.\n저장해 두고 필요한 친구에게\n공유해 주세요 🤍\n\n받으러 갈 때 챙기면 편한 것은\n프로필 인포크 106~122번\n(보냉 파우치·온도계·유심·\n기내용 캐리어·서류 케이스)\n약값+가는 값 계산기는\n프로필 인포크 099번이에요\n\n#마운자로 #마운자로가격 #마운자로일본 #마운자로중국 #약값비교\n\n[광고] 쿠팡파트너스\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[광고] 네이버 쇼핑 커넥트\n이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
-      "comment": "📌 출처: 값은 여행·직구 비용 계산기 '한눈에 보기'(2026-11-24) — 한국 약국 평균 4주분 296,640원(공개 가격비교 플랫폼 11/18 집계) × 3, 진료비 평균 20,890원 × 3 · 일본 클리닉 공식 요금표(후쿠오카 1본 3,000엔 → 4본 12,000엔, 도쿄 4펜 7,980엔) · 중국 병원 324.12위안(2026년 1월 난징 병원 보도, 4회분 · 계산기는 324위안) · 온라인 약국 599위안(같은 시기 보도값, 11월 현재가 미확인) · 왕복은 계산기 경로값(인천→칭다오 비교 사이트 집계 11/22, 다롄 대략치, 부산 출발 경로는 여행사 판매가·비교 사이트 집계) · 현지 지출 당일치기 2만·2박 25만 원 · 환율 100엔 848원 · 1위안 202.4원 · 앱 처방의 반입 요건 해당 여부는 당국 설명 없음 · 2026년 11월 24일 확인 · 구매 권유 아님\n\nMusic: Local Forecast - Elevator by Kevin MacLeod, CC BY 4.0",
-      "editable": true,
-      "copy_status": "큐 연결됨",
-      "ch": "cd37e551f8cf",
-      "music": {
-        "state": "적용됨",
-        "title": "Local Forecast - Elevator",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "note": "큐에 등록된 곡이 영상에 섞여 있어요"
-      }
-    },
-    "spao-bf-v3": {
-      "queue_id": "rl-20261123-spao-blackfriday",
-      "kind": "릴스",
-      "publish_mode": "auto",
-      "status": "올림",
-      "publish_at": "2026-11-26T14:46:23+09:00",
-      "caption": "출근길엔 춥고 회사선 더운 사람? 🧊\n겉옷 말고 이너부터 보세요.\n\n스파오 블프가 11/23(월)~29(일)이에요.\n겉옷을 얇게 하고 이너로 버티는 쪽이\n훨씬 가벼워요.\n\n그대로 따라 입는 코디 셋\n코디 1 출근룩: 웜테크 이너+씬라이트+롱코트\n코디 2 주말룩: 웜테크 이너+시어 후드 푸퍼\n코디 3 추운 날: 이너+씬라이트+시어 푸퍼\n\n· [씬라이트] 후드 재킷\n  59,900→53,910원 (10%↓)\n· 시어 후드 푸퍼 69,900원 (22%↓)\n(11/23 기준, 값은 바뀔 수 있어요)\n품번마다 달라요. 같은 이름의 다른 품번이 있어요.\n\n장바구니 담기 전에 꺼내 보게 저장해 두고,\n추위 타는 친구한테 공유해 주세요\n\n#스파오 #경량패딩 #스파오패딩 #스파오세일 #스파오블프",
-      "comment": "값은 색·품번마다 달라서 살 때 품번을 한 번 더 확인해 주세요.\n\nMusic: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "큐 연결됨",
-      "ch": "3bfdc0d41020",
-      "music": {
-        "state": "적용됨",
-        "title": "Monkeys Spinning Monkeys",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "note": "큐에 등록된 곡이 영상에 섞여 있어요"
-      }
-    },
-    "inpock-022-v1": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "(광고) 쿠팡 파트너스 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n작은 가방에 작은 텀블러\n\n락앤락 데일리 포켓 텀블러를 담았어요.\n작은 용량의 텀블러를 찾는 분이라면\n손에 쥔 모습과 크기를 살펴보세요.\n\n평소 마시는 양에 맞는 용량인지 먼저 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 022번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
-      "comment": "상품 정보: 프로필 인포크 022번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "45bde55a123a",
-      "music": {
-        "file": "carefree.mp3",
-        "title": "Carefree",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "cute",
-          "upbeat",
-          "daily"
-        ],
-        "energy": 3,
-        "video_md5": "6bce5df2ddc5b703e8e403e52516cb8f",
-        "mode": "목소리+음악(ducking)",
-        "remixed_at": "2026-11-30T17:11+09:00",
-        "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "inpock-037-v1": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "(광고) 올리브영 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n샴푸 기획에 키티 파우치\n\n로레알 샴푸 헬로키티 기획을 담았어요.\n욕실에서 쓰는 제품과 파우치를 함께 살펴보는 구성이에요.\n\n샴푸 용량과 파우치 증정 조건은 구매할 옵션에서 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 037번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
-      "comment": "상품 정보: 프로필 인포크 037번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "cbcbef43ec3c",
-      "music": {
-        "file": "happy-alley.mp3",
-        "title": "Happy Alley",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "cute",
-          "daily",
-          "fashion"
-        ],
-        "energy": 3,
-        "video_md5": "b2380ff08f9cbf9310efb6a03fa10341",
-        "mode": "목소리+음악(ducking)",
-        "remixed_at": "2026-11-30T17:11+09:00",
-        "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "inpock-027-v1": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n샤워 뒤, 바람으로 마무리\n\n부이 바디 에어 드라이어를 소개해요.\n욕실에서 사용하는 모습과 설치할 공간을 함께 살펴보세요.\n\n설치 위치와 물기 관련 사용 주의사항은 제품 설명서를 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 027번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
-      "comment": "상품 정보: 프로필 인포크 027번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "6154127ae952",
-      "music": {
-        "file": "carefree.mp3",
-        "title": "Carefree",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "cute",
-          "upbeat",
-          "daily"
-        ],
-        "energy": 3,
-        "video_md5": "a6dfa99483dedffc3125852d7029ca8a",
-        "mode": "목소리+음악(ducking)",
-        "remixed_at": "2026-11-30T17:11+09:00",
-        "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "inpock-014-v1": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n선물할 비타민, 구성부터\n\n뉴트리포유 듀얼+ 이뮨 멀티비타민 기획을 담았어요.\n선물 상자의 구성과 포장 형태를 살펴보세요.\n\n건강기능식품은 표시된 섭취량과 주의사항을 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 014번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
-      "comment": "상품 정보: 프로필 인포크 014번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "a38a903bd4b4",
-      "music": {
-        "file": "happy-alley.mp3",
-        "title": "Happy Alley",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "cute",
-          "daily",
-          "fashion"
-        ],
-        "energy": 3,
-        "video_md5": "e1eaf5802581a4ba9a43278693675d49",
-        "mode": "목소리+음악(ducking)",
-        "remixed_at": "2026-11-30T17:11+09:00",
-        "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "inpock-013-v1": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n비타민 고를 때 라벨부터\n\n오쏘몰 비타민C 디포를 담았어요.\n제품 형태와 포장 구성을 살펴보는 영상이에요.\n\n표시된 섭취량과 주의사항을 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 013번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
-      "comment": "상품 정보: 프로필 인포크 013번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "68e38169fdd5",
-      "music": {
-        "file": "happy-alley.mp3",
-        "title": "Happy Alley",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "cute",
-          "daily",
-          "fashion"
-        ],
-        "energy": 3,
-        "video_md5": "60261ee5c2d050ce4d76d5338828087f",
-        "mode": "목소리+음악(ducking)",
-        "remixed_at": "2026-11-30T17:11+09:00",
-        "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "inpock-042-v1": {
-      "queue_id": "rl-inpock-042-v1-20261201",
-      "kind": "릴스",
-      "publish_mode": "auto",
-      "status": "올림",
-      "publish_at": "2026-12-01T15:30:00+09:00",
-      "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n병아리 손난로가 둘로\n\n데이로 삐약이 듀얼 손난로를 담았어요.\n두 손에 나눠 쥐는 모습을 살펴보세요.\n\n충전 방법과 사용 시간, 발열 주의사항을 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 042번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
-      "comment": "상품 정보: 프로필 인포크 042번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Merry Go by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "큐 연결됨",
-      "ch": "6187148373e2",
-      "music": {
-        "state": "적용됨",
-        "title": "Merry Go",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "note": "큐에 등록된 곡이 영상에 섞여 있어요"
-      }
-    },
-    "inpock-046-v1": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n키링 뒤에도 작은 디테일\n\n산리오 룰루랄라 인형 키링을 담았어요.\n앞모습뿐 아니라 뒤쪽 디테일까지\n살펴보고 취향에 맞는 캐릭터를 골라보세요.\n\n영상에 나온 캐릭터와 실제 선택 옵션이 같은지 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 046번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
-      "comment": "상품 정보: 프로필 인포크 046번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "5045b9643a47",
-      "music": {
-        "file": "happy-alley.mp3",
-        "title": "Happy Alley",
-        "artist": "Kevin MacLeod",
-        "license": "CC BY 4.0",
-        "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
-        "moods": [
-          "cute",
-          "daily",
-          "fashion"
-        ],
-        "energy": 3,
-        "video_md5": "811d8e5cb7280f000fd3e9241345ba99",
-        "mode": "목소리+음악(ducking)",
-        "remixed_at": "2026-11-30T17:11+09:00",
-        "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
-        "state": "적용됨",
-        "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
-      }
-    },
-    "cards-yearend-practical01-20261207": {
-      "queue_id": "ig-yearend-practical01",
-      "kind": "카드(피드)",
-      "publish_mode": "auto",
-      "status": "예약",
-      "publish_at": "2026-12-07T20:30+09:00",
-      "caption": "따로 사는 엄마도 연말정산에 올릴 수 있을까요? 주거 형편상 주소가 달라도 실제로 부양하고 나이·소득 요건을 충족하면 가능해요.\n\n예를 들어 내가 부양하는 65세 어머니는 소득이 없고, 19세 자녀는 아르바이트 총급여가 480만 원이에요. 배우자의 총급여는 520만 원이고요. 배우자와 자녀 모두 근로소득만 있고 다른 가족이 중복 신청하지 않았다면, 어머니와 자녀 두 명이 대상이에요.\n\n두 명 × 150만 원 = 300만 원 소득공제. 실제 환급액은 내 세율과 이미 낸 세금에 따라 달라져요. 오늘은 가족과 ‘올해 누가 누구를 신청할지’부터 맞춰 보세요.\n\n#연말정산 #부양가족 #기본공제 #직장인연말정산",
-      "comment": "2026년 귀속 기준 · 소득세법 제50조(기본공제), 제53조(생계를 같이 하는 부양가족의 범위와 판정시기). 세법상 장애인은 나이 제한이 없고 소득 요건은 적용돼요.\nhttps://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260701&lsiSeq=280405",
-      "editable": true,
-      "copy_status": "큐 연결됨",
-      "ch": "2f1524f40237",
-      "music": {
-        "state": "확인 못 함",
-        "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
-      }
-    },
-    "akarachi-chiikawa-camera-blue6": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "이 얼굴이 렌즈캡이었어요 📸\n파자마 차림을 닮은 실리콘 커버에 캐릭터 얼굴 렌즈캡을 얹은 아카라치 미니 카메라예요. 분홍 치이카와, 하늘색 가르마(하치와레), 노란 토끼(우사기) 중 어떤 색이 취향인가요?\n\n사진·동영상 촬영을 지원하고, 먼작귀 포토 프레임 28종에 데코 스티커와 액정 닦이까지 챙겼어요. 12월 7일 카카오톡 선물하기에서 단독 선공개됐어요. 선물하기에서 ‘먼작귀 미니 카메라’로 찾아보세요.\n#아카라치 #치이카와 #먼작귀 #미니카메라 #카카오톡선물하기",
-      "comment": "제품 사진·구성은 파이낸스투데이 기사에 실린 아카라치 미니 카메라 자료를 참고했어요. https://www.fntoday.co.kr/news/articleView.html?idxno=403617\n카카오톡 선물하기 상품 보기 https://kko.to/WV4npxKSMH",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "58b97e175291",
-      "music": {
-        "state": "음악 확인 필요",
-        "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-      }
-    },
-    "mcd-chiikawa-happymeal-blue6": {
-      "queue_id": "",
-      "kind": "릴스",
-      "publish_mode": "direct",
-      "status": "",
-      "publish_at": "",
-      "caption": "해피밀 달력에 목요일 두 번 저장 🍔\n12월 10일(목)에 치이카와 해피밀 토이 4종, 17일(목)에 4종이 더 나와요. 두 차수를 합쳐 여덟 종이에요.\n\n국내에서 별도 구매 수량 제한을 두지 않을 방침이라고 한국맥도날드가 밝혔어요. 특정 캐릭터를 찾는다면 방문할 매장에 당일 제공 종류와 재고를 먼저 확인해 보세요.\n\n영상 속 피규어는 앞서 출시된 일본판 참고 사진이에요.\n#치이카와 #먼작귀 #맥도날드해피밀 #해피밀",
-      "comment": "국내 일정·구매 방침 https://www.kukinews.com/article/view/kuk202612070097\n일본판 예시 사진 일본맥도날드 https://www.mcdonalds.co.jp/company/news/2026/0508a/",
-      "editable": true,
-      "copy_status": "검수 초안 · 예약 전",
-      "ch": "a5fa6fced78e",
-      "music": {
-        "state": "음악 확인 필요",
-        "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
-      }
-    }
-  },
-  "reservations": [
-    {
-      "at": "2026-12-07T20:30+09:00",
-      "title": "연말정산 실전 1편 · 부양가족 기본공제",
-      "kind": "카드(피드)",
-      "status": "예약",
-      "auto": true,
-      "approved": true,
-      "type": "예약",
-      "post_id": ""
-    },
-    {
-      "at": "2026-12-08T20:30+09:00",
-      "title": "AI 노하우 6편 · 회의 메모에서 빠진 내용 찾기",
-      "kind": "카드(피드)",
-      "status": "예약",
-      "auto": true,
-      "approved": true,
-      "type": "예약",
-      "post_id": ""
-    },
-    {
-      "at": "2026-12-09T20:30+09:00",
-      "title": "부업 시작 1편 · 숏폼 샘플 한 편 만들기",
-      "kind": "카드(피드)",
-      "status": "예약",
-      "auto": true,
-      "approved": true,
-      "type": "예약",
-      "post_id": ""
-    }
+  "2026-12-10": [
+   {
+    "t": "09:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "10:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "12:30",
+    "free": false,
+    "by": "연말정산 실전 4편 릴스 · D판 화면 따라가기",
+    "ids": [
+     "rl-yearend-practical04-d-20261210"
+    ]
+   },
+   {
+    "t": "15:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": false,
+    "by": "마운자로 핵심 9편 카드뉴스 · 중국 퀵펜 6개 (12",
+    "ids": [
+     "ig-mj-core09-cards-20261210",
+     "rl-mj-core09-20261210"
+    ]
+   },
+   {
+    "t": "20:30",
+    "free": false,
+    "by": "연말정산 14탄 · 중소기업 취업자 소득세 감면",
+    "ids": [
+     "ig-yt14-clean-20261210"
+    ]
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
+  ],
+  "2026-12-11": [
+   {
+    "t": "09:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "10:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "12:30",
+    "free": false,
+    "by": "연말정산 실전 6편 릴스 · D판 화면 따라가기",
+    "ids": [
+     "rl-yearend-practical06-d-20261211"
+    ]
+   },
+   {
+    "t": "15:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": false,
+    "by": "마운자로 핵심 10편 카드뉴스 · 일본 클리닉 12월 ",
+    "ids": [
+     "ig-mj-core10-cards-20261211",
+     "rl-mj-core10-20261211"
+    ]
+   },
+   {
+    "t": "20:30",
+    "free": false,
+    "by": "연말정산 15탄 · 연금저축·IRP 세액공제",
+    "ids": [
+     "ig-yt15-clean-20261211"
+    ]
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
+  ],
+  "2026-12-12": [
+   {
+    "t": "09:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "10:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "12:30",
+    "free": false,
+    "by": "연말정산 실전 8편 릴스 · D판 화면 따라가기",
+    "ids": [
+     "rl-yearend-practical08-d-20261212"
+    ]
+   },
+   {
+    "t": "15:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "20:30",
+    "free": false,
+    "by": "연말정산 17탄 · 의료비 세액공제",
+    "ids": [
+     "ig-yt17-clean-20261212"
+    ]
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
+  ],
+  "2026-12-13": [
+   {
+    "t": "09:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "10:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "12:30",
+    "free": false,
+    "by": "연말정산 실전 10편 릴스 · D판 화면 따라가기",
+    "ids": [
+     "rl-yearend-practical10-d-20261213"
+    ]
+   },
+   {
+    "t": "15:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "20:30",
+    "free": false,
+    "by": "연말정산 18탄 · 교육비 세액공제",
+    "ids": [
+     "ig-yt18-clean-20261213"
+    ]
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
+  ],
+  "2026-12-14": [
+   {
+    "t": "09:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "10:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "12:30",
+    "free": false,
+    "by": "연말정산 실전 12편 릴스 · D판 화면 따라가기",
+    "ids": [
+     "rl-yearend-practical12-d-20261214"
+    ]
+   },
+   {
+    "t": "15:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "20:30",
+    "free": false,
+    "by": "연말정산 19탄 · 기부금 세액공제",
+    "ids": [
+     "ig-yt19-clean-20261214"
+    ]
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
+  ],
+  "2026-12-15": [
+   {
+    "t": "09:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "10:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "12:30",
+    "free": false,
+    "by": "연말정산 실전 14편 릴스 · D판 화면 따라가기",
+    "ids": [
+     "rl-yearend-practical14-d-20261215"
+    ]
+   },
+   {
+    "t": "15:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "20:30",
+    "free": false,
+    "by": "연말정산 20탄 · 월세 공제 서류 3장",
+    "ids": [
+     "ig-yt20-clean-20261215"
+    ]
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
+  ],
+  "2026-12-16": [
+   {
+    "t": "09:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "10:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "12:30",
+    "free": false,
+    "by": "연말정산 실전 16편 릴스 · D판 화면 따라가기",
+    "ids": [
+     "rl-yearend-practical16-d-20261216"
+    ]
+   },
+   {
+    "t": "15:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "20:30",
+    "free": false,
+    "by": "연말정산 21탄 · 맞벌이 공제 대조",
+    "ids": [
+     "ig-yt21-clean-20261216"
+    ]
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
+  ],
+  "2026-12-17": [
+   {
+    "t": "09:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "10:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "12:30",
+    "free": false,
+    "by": "연말정산 실전 18편 릴스 · D판 화면 따라가기",
+    "ids": [
+     "rl-yearend-practical18-d-20261217"
+    ]
+   },
+   {
+    "t": "15:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "20:30",
+    "free": false,
+    "by": "연말정산 22탄 · 서류 3묶음",
+    "ids": [
+     "ig-yt22-clean-20261217"
+    ]
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
+  ],
+  "2026-12-18": [
+   {
+    "t": "09:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "10:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "12:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "15:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "20:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
+  ],
+  "2026-12-19": [
+   {
+    "t": "09:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "10:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "12:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "15:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "20:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
+  ],
+  "2026-12-20": [
+   {
+    "t": "09:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "10:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "12:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "15:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "20:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
+  ],
+  "2026-12-21": [
+   {
+    "t": "09:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "10:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "12:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "15:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "20:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
+  ],
+  "2026-12-22": [
+   {
+    "t": "09:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "10:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "12:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "15:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:00",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "18:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "20:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   },
+   {
+    "t": "21:30",
+    "free": true,
+    "by": "",
+    "ids": []
+   }
   ]
+ },
+ "busy": [
+  {
+   "id": "rl-jaetech01-20261203",
+   "at": "2026-12-09T18:30+09:00",
+   "status": "예약",
+   "label": "재테크 10분 1편 릴스",
+   "hold": false
+  },
+  {
+   "id": "ig-sidejob01-shortform",
+   "at": "2026-12-09T20:30+09:00",
+   "status": "예약",
+   "label": "부업 시작 1편 · 숏폼 샘플 한 편 만들기",
+   "hold": false
+  },
+  {
+   "id": "ig-yearend-practical06",
+   "at": "2026-12-10T10:00+09:00",
+   "status": "보류",
+   "label": "연말정산 실전 6편 · 신용카드 소득공제 계산",
+   "hold": true
+  },
+  {
+   "id": "ig-yearend-practical07",
+   "at": "2026-12-10T12:30+09:00",
+   "status": "보류",
+   "label": "연말정산 실전 7편 · 중소기업 취업자 감면 신청",
+   "hold": true
+  },
+  {
+   "id": "rl-yearend-practical04-d-20261210",
+   "at": "2026-12-10T12:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 4편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "rl-yearend-practical05-d-20261210",
+   "at": "2026-12-10T16:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 5편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "ig-mj-core09-cards-20261210",
+   "at": "2026-12-10T18:30+09:00",
+   "status": "예약",
+   "label": "마운자로 핵심 9편 카드뉴스 · 중국 퀵펜 6개 (12/10 18:30)",
+   "hold": false
+  },
+  {
+   "id": "rl-mj-core09-20261210",
+   "at": "2026-12-10T18:40+09:00",
+   "status": "예약",
+   "label": "마운자로 핵심 9편 릴스 · 중국 퀵펜 6개 (12/10 18:40)",
+   "hold": false
+  },
+  {
+   "id": "ig-yt14-clean-20261210",
+   "at": "2026-12-10T20:30+09:00",
+   "status": "예약",
+   "label": "연말정산 14탄 · 중소기업 취업자 소득세 감면",
+   "hold": false
+  },
+  {
+   "id": "rl-yt14-clean-20261210",
+   "at": "2026-12-10T20:40+09:00",
+   "status": "보류",
+   "label": "연말정산 14탄 릴스 · 중소기업 취업자 소득세 감면",
+   "hold": true
+  },
+  {
+   "id": "rl-kakao-hangyodon-stand",
+   "at": "2026-12-10T21:30+09:00",
+   "status": "보류",
+   "label": "한교동 스탠드",
+   "hold": true
+  },
+  {
+   "id": "ig-yearend-practical08",
+   "at": "2026-12-11T10:00+09:00",
+   "status": "보류",
+   "label": "연말정산 실전 8편 · 근로소득·자녀 세액공제",
+   "hold": true
+  },
+  {
+   "id": "ig-yearend-practical09",
+   "at": "2026-12-11T12:30+09:00",
+   "status": "보류",
+   "label": "연말정산 실전 9편 · 연금저축·IRP 세액공제",
+   "hold": true
+  },
+  {
+   "id": "rl-yearend-practical06-d-20261211",
+   "at": "2026-12-11T12:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 6편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "rl-yearend-practical07-d-20261211",
+   "at": "2026-12-11T16:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 7편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "ig-mj-core10-cards-20261211",
+   "at": "2026-12-11T18:30+09:00",
+   "status": "예약",
+   "label": "마운자로 핵심 10편 카드뉴스 · 일본 클리닉 12월 변경 (12/11 ",
+   "hold": false
+  },
+  {
+   "id": "rl-mj-core10-20261211",
+   "at": "2026-12-11T18:40+09:00",
+   "status": "예약",
+   "label": "마운자로 핵심 10편 릴스 · 일본 클리닉 12월 변경 (12/11 18",
+   "hold": false
+  },
+  {
+   "id": "ig-yt15-clean-20261211",
+   "at": "2026-12-11T20:30+09:00",
+   "status": "예약",
+   "label": "연말정산 15탄 · 연금저축·IRP 세액공제",
+   "hold": false
+  },
+  {
+   "id": "rl-yt15-clean-20261211",
+   "at": "2026-12-11T20:40+09:00",
+   "status": "보류",
+   "label": "연말정산 15탄 릴스 · 연금저축·IRP",
+   "hold": true
+  },
+  {
+   "id": "rl-kakao-096-kuromi-tv",
+   "at": "2026-12-11T21:30+09:00",
+   "status": "보류",
+   "label": "쿠로미 TV 무드등 v3",
+   "hold": true
+  },
+  {
+   "id": "ig-yearend-practical10",
+   "at": "2026-12-12T10:00+09:00",
+   "status": "보류",
+   "label": "연말정산 실전 10편 · ISA와 연금계좌 전환",
+   "hold": true
+  },
+  {
+   "id": "ig-yearend-practical11",
+   "at": "2026-12-12T12:30+09:00",
+   "status": "보류",
+   "label": "연말정산 실전 11편 · 보장성보험료 세액공제",
+   "hold": true
+  },
+  {
+   "id": "rl-yearend-practical08-d-20261212",
+   "at": "2026-12-12T12:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 8편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "rl-yearend-practical09-d-20261212",
+   "at": "2026-12-12T16:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 9편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "ig-yt17-clean-20261212",
+   "at": "2026-12-12T20:30+09:00",
+   "status": "예약",
+   "label": "연말정산 17탄 · 의료비 세액공제",
+   "hold": false
+  },
+  {
+   "id": "rl-yt17-clean-20261212",
+   "at": "2026-12-12T20:40+09:00",
+   "status": "보류",
+   "label": "연말정산 17탄 릴스 · 의료비 세액공제",
+   "hold": true
+  },
+  {
+   "id": "ig-yearend-practical12",
+   "at": "2026-12-13T10:00+09:00",
+   "status": "보류",
+   "label": "연말정산 실전 12편 · 의료비 세액공제",
+   "hold": true
+  },
+  {
+   "id": "ig-yearend-practical13",
+   "at": "2026-12-13T12:30+09:00",
+   "status": "보류",
+   "label": "연말정산 실전 13편 · 교육비 세액공제",
+   "hold": true
+  },
+  {
+   "id": "rl-yearend-practical10-d-20261213",
+   "at": "2026-12-13T12:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 10편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "rl-yearend-practical11-d-20261213",
+   "at": "2026-12-13T16:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 11편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "ig-yt18-clean-20261213",
+   "at": "2026-12-13T20:30+09:00",
+   "status": "예약",
+   "label": "연말정산 18탄 · 교육비 세액공제",
+   "hold": false
+  },
+  {
+   "id": "rl-yt18-clean-20261213",
+   "at": "2026-12-13T20:40+09:00",
+   "status": "보류",
+   "label": "연말정산 18탄 릴스 · 교육비 세액공제",
+   "hold": true
+  },
+  {
+   "id": "ig-yearend-practical14",
+   "at": "2026-12-14T10:00+09:00",
+   "status": "보류",
+   "label": "연말정산 실전 14편 · 기부금 세액공제",
+   "hold": true
+  },
+  {
+   "id": "ig-yearend-practical15",
+   "at": "2026-12-14T12:30+09:00",
+   "status": "보류",
+   "label": "연말정산 실전 15편 · 월세 세액공제",
+   "hold": true
+  },
+  {
+   "id": "rl-yearend-practical12-d-20261214",
+   "at": "2026-12-14T12:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 12편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "rl-yearend-practical13-d-20261214",
+   "at": "2026-12-14T16:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 13편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "ig-yt19-clean-20261214",
+   "at": "2026-12-14T20:30+09:00",
+   "status": "예약",
+   "label": "연말정산 19탄 · 기부금 세액공제",
+   "hold": false
+  },
+  {
+   "id": "rl-yt19-clean-20261214",
+   "at": "2026-12-14T20:40+09:00",
+   "status": "보류",
+   "label": "연말정산 19탄 릴스 · 기부금 세액공제",
+   "hold": true
+  },
+  {
+   "id": "ig-yearend-practical16",
+   "at": "2026-12-15T10:00+09:00",
+   "status": "보류",
+   "label": "연말정산 실전 16편 · 혼인·표준세액공제",
+   "hold": true
+  },
+  {
+   "id": "ig-yearend-practical17",
+   "at": "2026-12-15T12:30+09:00",
+   "status": "보류",
+   "label": "연말정산 실전 17편 · 맞벌이 공제·서류 3묶음",
+   "hold": true
+  },
+  {
+   "id": "rl-yearend-practical14-d-20261215",
+   "at": "2026-12-15T12:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 14편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "rl-yearend-practical15-d-20261215",
+   "at": "2026-12-15T16:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 15편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "ig-yt20-clean-20261215",
+   "at": "2026-12-15T20:30+09:00",
+   "status": "예약",
+   "label": "연말정산 20탄 · 월세 공제 서류 3장",
+   "hold": false
+  },
+  {
+   "id": "rl-yt20-clean-20261215",
+   "at": "2026-12-15T20:40+09:00",
+   "status": "보류",
+   "label": "연말정산 20탄 릴스 · 월세 공제 서류",
+   "hold": true
+  },
+  {
+   "id": "ig-yearend-practical18",
+   "at": "2026-12-16T12:30+09:00",
+   "status": "보류",
+   "label": "연말정산 실전 18편 · 최종 점검(결정세액·경정청구)",
+   "hold": true
+  },
+  {
+   "id": "rl-yearend-practical16-d-20261216",
+   "at": "2026-12-16T12:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 16편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "rl-yearend-practical17-d-20261216",
+   "at": "2026-12-16T16:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 17편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "ig-yt21-clean-20261216",
+   "at": "2026-12-16T20:30+09:00",
+   "status": "예약",
+   "label": "연말정산 21탄 · 맞벌이 공제 대조",
+   "hold": false
+  },
+  {
+   "id": "rl-yt21-clean-20261216",
+   "at": "2026-12-16T20:40+09:00",
+   "status": "보류",
+   "label": "연말정산 21탄 릴스 · 맞벌이 공제 대조",
+   "hold": true
+  },
+  {
+   "id": "rl-yearend-practical18-d-20261217",
+   "at": "2026-12-17T12:30+09:00",
+   "status": "예약",
+   "label": "연말정산 실전 18편 릴스 · D판 화면 따라가기",
+   "hold": false
+  },
+  {
+   "id": "rl-yearend-preview-poll-d-20261217",
+   "at": "2026-12-17T16:30+09:00",
+   "status": "예약",
+   "label": "연말정산 미리보기 12/18 마감 · 「열어 봤어요?」 투표 릴스 (D판",
+   "hold": false
+  },
+  {
+   "id": "ig-yt22-clean-20261217",
+   "at": "2026-12-17T20:30+09:00",
+   "status": "예약",
+   "label": "연말정산 22탄 · 서류 3묶음",
+   "hold": false
+  },
+  {
+   "id": "rl-yt22-clean-20261217",
+   "at": "2026-12-17T20:40+09:00",
+   "status": "보류",
+   "label": "연말정산 22탄 릴스 · 서류 3묶음",
+   "hold": true
+  }
+ ],
+ "items": {
+  "fashion-muffler-1208": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "fashion-earmuff-1208": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "fashion-maryjane-1208": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "kakao-kuromi-tv-final-1211": {
+   "queue_id": "rl-kakao-096-kuromi-tv",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "보류",
+   "publish_at": "2026-12-11T21:30+09:00",
+   "caption": "자기 전 불 끄면 TV 속에 쿠로미가 켜져요 📺\n\n큰 불 끄고 누우면 침대맡이 깜깜하죠.\n그 자리에 두는 산리오 TV 무드등이에요.\n버튼을 꾹 누르면 화면 속에 불이 들어와요.\n\n생각보다 작을까 봐 고민되시죠?\n8×11cm, 손바닥만 한 크기라\n침대맡이나 책상 구석에 딱 들어가요.\n\n마이멜로디·쿠로미·시나모롤 중에 고르고\nTV마다 화면 속 배경이 달라요.\n\n무료배송에 카톡으로 보내면 끝이라\n주소 몰라도 연말 선물로 보내기 편해요.\n\n캐릭터별 TV 배경 사진은 상세에 다 있어요\n📍 프로필 인포크 096번에 있어요\n\n선물 고를 때 꺼내 보게 저장해 두세요\n방 꾸미기 좋아하는 친구한테 공유해 주세요\n\n#무드등 #산리오 #쿠로미 #카카오선물하기 #연말선물\n\n[광고] 카카오 선물하기\n이 포스팅은 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공 받습니다.",
+   "comment": "침대맡에 켜 둔다면? 💜 쿠로미 vs ☁️ 시나모롤\n댓글로 골라 주세요.",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "6d0e68411394",
+   "music": {
+    "state": "적용됨",
+    "title": "Sugarplum Dancefloor",
+    "artist": "Oshi",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "kakao-hangyodon-final-1210": {
+   "queue_id": "rl-kakao-hangyodon-stand",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "보류",
+   "publish_at": "2026-12-10T21:30+09:00",
+   "caption": "폰 세우는 곳에 한교동이 있다면 🐟\n\n산리오 휴대폰 거치대예요.\n키티·한교동·포차코 중에 고를 수 있고\n책상에도 침대 옆에도 두기 좋아요.\n숨은 디테일은\n포차코 받침에 별이 콕콕 박혀 있어요.\n\n직장 동료 선물로도 부담 없고\n카톡으로 보내면 끝이에요.\n📍 프로필 인포크 091번에 있어요\n\n책상 꾸밀 때 꺼내 보게 저장해 두고 🐟\n책상 꾸미기 좋아하는 친구한테 공유해 주세요\n\n#휴대폰거치대 #산리오 #한교동 #카카오선물하기 #책상꾸미기\n\n[광고] 카카오 선물하기\n이 포스팅은 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공 받습니다.",
+   "comment": "책상에 하나만 둔다면? 🐟 한교동 vs 🐰 키티\n댓글로 골라 주세요.",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "668d01ae3e5e",
+   "music": {
+    "state": "적용됨",
+    "title": "Golden Flowers",
+    "artist": "Bloom",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "codex30-the8-coat-reel-1209": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "codex30-the8-coat-cards-1209": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "codex30-miles-reel-1209": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "codex30-miles-cards-1209": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "codex30-solo-trip-reel-1209": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "codex30-solo-trip-cards-1209": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "mj-core10-hl-cards-1208": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "mj-core09-hl-cards-1208": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "mj-core10-hl-1208": {
+   "queue_id": "rl-mj-core10-20261211",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-11T18:40:00+09:00",
+   "caption": "일본 마운자로, 가려던 클리닉이\n12월에도 받아 줄까요?\n\n12/8 기준으로 클리닉 16곳의\n공지·가격표·약관과 이전 확인\n기록을 비교했어요.\n\n· 라이트: 11/30 공지, 전 지점\n  신규 예약·구매·처방 일시 중지\n· 스마루나: 12/4 16시부터\n  신규 처방 중지\n· 긴자 미뇽: 12/3 이후\n  신규 접수 잠시 중단\n· DMM: 12/4 12시 진료분부터\n  2.5mg 단월 18,200엔\n· 라피스 덴진: 12/4 기준 이 클리닉을\n  개별 대상으로 한 처방 제한 조치는\n  받지 않았다고 밝힘\n\n대마도는 12/1부터 대마도 밖에서\n보내는 우체국 보관 냉장 유팩\n접수가 멈췄어요.\n\n12/8 밤 다시 확인해 보니\n도쿄 실크는 내원·온라인 모두\n1인당 최대 4펜(1개월분)이에요.\nUB는 12/7 0시 결제분부터 진찰료가\n일본 거주 3,300엔,\n해외 거주 5,500엔이에요.\n마마클리는 접수 중단 공지를\n찾지 못했고, CKK는 11/30 입고\n중단 공지 뒤 재개 공지가 없었어요.\n폰타나는 안내 페이지가 열리지\n않아 확인하지 못했어요.\n처방 여부와 개수는\n진찰한 의사가 정해요.\n\n약값+가는 값 계산기는\n프로필 인포크 099번이에요.\n저장해 두고 일정 짤 때 다시 봐요 🗓️\n\n의학적 조언이 아니에요.\n\n#마운자로 #마운자로가격 #일본마운자로 #대마도 #마운자로처방",
+   "comment": "📌 출처: 각 클리닉 공식 페이지 공지·가격표·약관(라이트 11/30 공지, 스마루나 12/4 공지, 긴자 미뇽 12/5 공지, DMM 12/4 가격표, 라피스 덴진 12/4 안내, 실크 12/6 공지, 오모리 12/6 공지 재수록본, UB 12/7 결제분 안내) · 일본우편 12/1 쓰시마시 우체국 보관 냉장 유팩 접수 중지 공지 · 재팬넷 대마도 발송 일시 중단 안내(12/8 확인, 시작일 미확인) · 마마클리·CKK는 12/8 밤 기준 중단·재개 공지 없음, 폰타나 미확인 · 접수·가격·재고는 수시로 바뀌니 방문 전 공식 안내 재확인 권장 · 구매·처방 권유 아님",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "58cabab1919c",
+   "music": {
+    "state": "적용됨",
+    "title": "Morning Echoes",
+    "artist": "Meta Sound Collection",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "mj-core09-hl-1208": {
+   "queue_id": "rl-mj-core09-20261210",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-10T18:40:00+09:00",
+   "caption": "중국 퀵펜 6개, 한국에 가져와도 될까요?\n\n퀵펜 1개는 4회분이라\n3개면 12회분, 6개면 24회분이에요.\n\n한국 기준은 「총6병(6병 초과의 경우\n의약품 용법상 3개월 복용량)」이에요.\n퀵펜을 몇 병으로 세는지는\n고시에 따로 없어요.\n\n관세청 고객지원센터 공개 상담\n두 건을 봤어요.\n12/1 상담원은 퀵펜 6개 질문에\n우선 6병까지는 자가사용으로\n인정될 것 같다고 답했어요.\n11/25 답변은 월 1회 투여 약을\n전제로 「3개월 복용량까지」라고\n했어요.\n\n두 답변 모두 법적 효력은 없다고\n적혀 있어요.\n실제 통관은 입국하는 곳의\n세관이 판단해요.\n12/1 답변에 따르면 검사 대상이 되면\n처방전이나 약국 영수증을 내면 돼요.\n\n약값+가는 값 계산기는\n프로필 인포크 099번이에요.\n저장해 두고 짐 쌀 때 다시 봐요 🧳\n\n의학적 조언이 아니에요.\n투여 여부·용량은 의료진이 정해요.\n\n#마운자로 #중국마운자로 #마운자로반입 #마운자로중국 #마운자로세관",
+   "comment": "📌 출처: 수량 기준은 관세청 「수입통관 사무처리에 관한 고시」 별표 11 · 중국 퀵펜의 회분은 릴리 중국 의학정보 · 상담사례는 관세청 고객지원센터 상담사례 목록에서 상담제목 「퀵펜」 검색 — M-20261201-0003(12/1), I-20261125-0005(11/25), 두 답변 모두 「법적 효력 없음」 명시 · 12/8 확인 · 통관 보장 아님, 현장 세관 판단 · 구매·반입 권유 아님",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "8dfc529118c0",
+   "music": {
+    "state": "적용됨",
+    "title": "Hopeful Road",
+    "artist": "Meta Sound Collection",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "cards-mj-core10-20261211": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-mj-core09-20261210": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "rl-mj-core10-20261211": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "rl-mj-core09-20261210": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "ig-yearend-practical03-reel-d": {
+   "queue_id": "rl-yearend-practical03-d-20261209",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "올림",
+   "publish_at": "2026-12-09T12:30+09:00",
+   "caption": "국민연금·건강보험료,\n연말정산에 알아서 들어갈까요? 🧾\n\n국민연금은 그해 내가 낸 보험료를\n종합소득금액에서 공제해요.\n건강·장기요양·고용보험료는\n내가 부담한 금액을 신청하면\n근로소득금액에서 공제해요.\n(일용근로자는 제외예요)\n\n대조하는 법: 급여명세서 공제 칸에서\n국민연금 합계와 건강·장기요양·고용\n합계를 12개월치 따로 적어 두세요.\n올해 이직했거나 지역가입 기간이\n있었다면 회사 담당자에게\n납부 내역을 확인해요.\n\n가정 예시로, 월 공제가 국민연금 14만 원\n+ 건강 10만 원 + 장기요양 1만 3천 원\n+ 고용 2만 7천 원 = 28만 원이면\n1년 336만 원이에요. 국민연금 168만 원은\n종합소득금액에서, 나머지 168만 원은\n근로소득금액에서 빼요.\n공제 합계가 종합소득금액을 넘으면\n넘는 부분은 없는 것으로 봐요.\n실제 세금 감소는 세율에 따라 달라요.\n\n오늘은 급여명세서 공제 칸을\n12개월 더해 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #국민연금공제 #건강보험료공제 #소득공제",
+   "comment": "2026년 귀속 기준 · 소득세법 제51조의3(연금보험료공제), 제52조 제1항·제8항(건강·고용·장기요양보험료 특별소득공제, 신청 시 적용). 2026-12-07 원문 확인. 보험료율·이직 시 합산은 회사 담당자에게 확인하세요.\nhttps://www.law.go.kr/법령/소득세법/제51조의3\nhttps://www.law.go.kr/법령/소득세법/제52조",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "5c276fdc328a",
+   "music": {
+    "state": "적용됨",
+    "title": "Reflections (Instrumental)",
+    "artist": "Ella Joy Meir",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "cards-yearend-practical08-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical04-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "ig-yearend-preview-poll-1217-reel-d": {
+   "queue_id": "rl-yearend-preview-poll-d-20261217",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-17T16:30+09:00",
+   "caption": "연말정산 미리보기, 열어 봤어요? 📅\n댓글로 골라 주세요\n열어 봤어요 = 1 · 아직이에요 = 2\n\n홈택스 미리보기는\n12월 18일(금)까지 운영 예정이에요.\n(국세청 안내 기준)\n\n아직이면 오늘 이렇게 열어요.\n홈택스 → 장려금·연말정산·기부금\n→ 편리한 연말정산\n→ 연말정산 미리보기\n\n올해 1~9월 카드 사용액과\n내년 1월 예상세액이 보여요.\n마이너스면 환급 예상이에요.\n금액은 확정액이 아니라\n12/31까지 지출에 따라 달라져요.\n\n오늘 한 번 열어 보고\n화면을 저장해 두세요.\n친구에게도 공유해 주세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #연말정산미리보기 #홈택스 #직장인연말정산 #환급",
+   "comment": "2026년 귀속 기준 · 국세청 연말정산 미리보기(홈택스) 2026.10.28~12.18 운영 예정(국세청 안내). 2026-12-07 확인. 화면은 설명용 목업이에요.\nhttps://www.hometax.go.kr\nhttps://www.etaxnews.com/news/articleView.html?idxno=10774\nhttps://www.cwtr.co.kr/news/articleView.html?idxno=18917\n🎵 Bubbly · Meta Sound Collection",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "f6257581774b",
+   "music": {
+    "state": "적용됨",
+    "title": "Bubbly",
+    "artist": "",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "mcd-chiikawa-happymeal-blue6": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "해피밀 달력에 목요일 두 번 저장 🍔\n12월 10일(목)에 치이카와 해피밀 토이 4종, 17일(목)에 4종이 더 나와요. 두 차수를 합쳐 여덟 종이에요.\n\n국내에서 별도 구매 수량 제한을 두지 않을 방침이라고 한국맥도날드가 밝혔어요. 특정 캐릭터를 찾는다면 방문할 매장에 당일 제공 종류와 재고를 먼저 확인해 보세요.\n\n영상 속 피규어는 앞서 출시된 일본판 참고 사진이에요.\n#치이카와 #먼작귀 #맥도날드해피밀 #해피밀",
+   "comment": "국내 일정·구매 방침 https://www.kukinews.com/article/view/kuk202612070097\n일본판 예시 사진 일본맥도날드 https://www.mcdonalds.co.jp/company/news/2026/0508a/",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "a5fa6fced78e",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "ig-yearend-practical15-reel-d": {
+   "queue_id": "rl-yearend-practical15-d-20261215",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-15T16:30+09:00",
+   "caption": "월세, 이체만 하면\n공제가 될까요? 🏠\n\n12월 31일 기준 무주택 세대의 세대주\n(세대주가 주택 공제를 안 받으면\n세대원도)로 총급여 8천만 원 이하,\n종합소득금액 7천만 원 이하면\n월세의 15%를 세액공제해요.\n총급여 5,500만 원 이하(종합소득금액\n4,500만 원 이하)는 17%예요.\n월세액은 연 1천만 원까지 들어가요.\n집은 국민주택규모이거나\n기준시가 4억 원 이하(오피스텔·고시원\n포함)여야 해요.\n\n서류 3종: 주민등록등본(계약서와 주소가\n같아야 해요), 본인 또는 기본공제 대상자\n명의 임대차계약서 사본, 이체 내역 등\n월세 지급 증빙이에요.\n(국세청 월세액 세액공제 안내 기준)\n\n가정 예시로, 총급여 4,800만 원이\n월세 60만 원 × 12 = 720만 원을 냈다면\n720만 원 × 17% = 122만 4천 원이에요.\n\n세대주와 배우자 주소지가 다른\n시·군·구고 배우자도 요건을 다 갖추면\n배우자도 추가로 신청할 수 있어요.\n부부 합쳐 연 1천만 원까지예요.\n\n오늘은 등본 주소와 계약서 주소가\n같은지 먼저 대조해 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #월세세액공제 #월세공제 #연말정산서류",
+   "comment": "2026년 귀속 기준 · 조세특례제한법 제95조의2(월세액 세액공제), 같은 법 시행령 제95조(주택·주소·계약 요건). 2026-12-07 원문 확인. 서류 목록은 국세청 월세액 세액공제 안내(2026-11-29 확인) 기준.\nhttps://www.law.go.kr/법령/조세특례제한법/제95조의2\nhttps://www.law.go.kr/법령/조세특례제한법시행령/제95조",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "6f626ba238cb",
+   "music": {
+    "state": "적용됨",
+    "title": "Pink Confetti (Instrumental)",
+    "artist": "Melody the Superstar",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical14-reel-d": {
+   "queue_id": "rl-yearend-practical14-d-20261215",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-15T12:30+09:00",
+   "caption": "기부금 30% 공제,\n낸 돈 전부일까요? 🤍\n\n특례·일반기부금은 1천만 원까지 15%,\n넘는 금액만 30%를 세액공제해요.\n기부금 전액에 30%가 아니에요.\n종교단체 기부가 없으면 일반기부금\n한도는 소득금액의 30%예요.\n종교단체 기부가 있으면 소득금액의\n10%에 종교 외 기부금(소득금액의\n20%까지)을 더한 만큼이에요.\n정치자금은 10만 원까지 110분의 100,\n넘는 금액은 15%(3천만 원 초과 25%),\n고향사랑기부금은 10만 원까지\n110분의 100, 10만~20만 원은 40%,\n그 위는 15%예요.\n\n가정 예시로, 일반기부금 1,200만 원이\n전액 한도 안이라면\n1,000만 원 × 15% = 150만 원에\n200만 원 × 30% = 60만 원을 더해\n210만 원이에요.\n\n혜택 때문에 기부를 늘리진 마세요.\n\n오늘은 올해 기부 내역을\n종류별로 나눠 적어 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #기부금세액공제 #고향사랑기부 #연말정산꿀팁",
+   "comment": "2026년 귀속 기준 · 소득세법 제59조의4 제4항(기부금 세액공제·한도), 조세특례제한법 제58조(고향사랑 기부금), 제76조(정치자금). 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/소득세법/제59조의4\nhttps://www.law.go.kr/법령/조세특례제한법/제58조",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "039e01ba49e1",
+   "music": {
+    "state": "적용됨",
+    "title": "Feels So Good (Instrumental)",
+    "artist": "Company Money",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical09-reel-d": {
+   "queue_id": "rl-yearend-practical09-d-20261212",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-12T16:30+09:00",
+   "caption": "연금저축·IRP, 12월에 얼마 더 넣을까요? 💰\n\n연금계좌 납입액의 12%를 세액공제해요.\n종합소득금액 4,500만 원 이하이거나\n근로소득만 있고 총급여 5,500만 원\n이하라면 15%예요.\n연금저축은 연 600만 원까지,\nIRP까지 합치면 연 900만 원까지예요.\n12월 31일까지 넣은 돈이 올해 공제예요.\n\n방법: 올해 납입액을 연금저축·IRP\n각각 조회해요(옮겨 온 돈·과세이연\n퇴직소득은 빼요). 900만 원에서\n빼면 남은 한도가 나와요.\n\n가정 예시로, 근로소득만 있고\n총급여 5,000만 원인 근로자가\n연금저축 600만 원 + IRP 300만 원\n= 900만 원을 넣었다면\n900만 원 × 15% = 135만 원이에요.\n\n연금 외로 꺼내면 기타소득세 15%,\n연금으로 받으면 70세 미만 5%예요.\n\n오늘은 올해 납입액을 조회하고\n남은 한도를 계산해 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #연금저축 #IRP #세액공제",
+   "comment": "2026년 귀속 기준 · 소득세법 제59조의3(연금계좌세액공제), 제129조(원천징수세율). 2026-12-07 원문 확인. 금융사별 연내 납입 마감은 각 회사 공지를 확인하세요.\nhttps://www.law.go.kr/법령/소득세법/제59조의3\nhttps://www.law.go.kr/법령/소득세법/제129조",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "2d6f8671b7d2",
+   "music": {
+    "state": "적용됨",
+    "title": "Slow It Down (Instrumental)",
+    "artist": "Deuxhyun",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical08-reel-d": {
+   "queue_id": "rl-yearend-practical08-d-20261212",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-12T12:30+09:00",
+   "caption": "연말정산에서 자동으로 빠지는 칸,\n내가 확인할 칸은 뭘까요? 👶\n\n근로소득세액공제는 자동이에요.\n근로소득 산출세액 130만 원까지 55%,\n넘는 금액은 30%를 빼 주고,\n한도는 총급여 3,300만 원 이하 74만 원,\n4,300만 원이 되면 66만 원까지 줄고\n7천만 원까지는 66만 원이에요.\n\n자녀세액공제는 직접 확인해요.\n내 기본공제 대상자인 13세 이상\n자녀·손자녀가 1명이면 25만 원,\n2명이면 55만 원, 3명째부터는\n1명당 40만 원을 더해요.\n올해 출산·입양 신고를 했다면\n첫째 30만, 둘째 50만,\n셋째 이상 70만 원을 더 빼 줘요.\n\n가정 예시로, 총급여 4,000만 원에\n산출세액 150만 원이면 근로소득세액공제는\n77만 5천 원이지만 한도 68만 4천 원까지예요.\n13세 이상 자녀 2명이면 55만 원,\n올해 둘째를 낳았다면 50만 원을 더해\n자녀세액공제 105만 원이에요.\n\n자녀는 부부 중 한 사람만 기본공제로\n올릴 수 있고, 자녀세액공제도\n그 사람에게 붙어요.\n\n오늘은 13세 이상 자녀 수와\n올해 출산 여부를 적어 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #자녀세액공제 #근로소득세액공제 #출산세액공제",
+   "comment": "2026년 귀속 기준 · 소득세법 제59조(근로소득세액공제율·한도), 제59조의2(기본공제 대상인 13세 이상 자녀·손자녀 1명 25만 원, 2명 55만 원, 3명부터는 2명 초과 1명당 40만 원 추가; 출산·입양 신고한 해 첫째 30만·둘째 50만·셋째 이상 70만 원), 제50조(기본공제대상자·중복 불가). 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/소득세법/제59조\nhttps://www.law.go.kr/법령/소득세법/제59조의2",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "30081fa2c054",
+   "music": {
+    "state": "적용됨",
+    "title": "Glow Up (Instrumental)",
+    "artist": "Letta J",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-preview-close-1218": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "ig-yearend-practical18-reel-d": {
+   "queue_id": "rl-yearend-practical18-d-20261217",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-17T12:30+09:00",
+   "caption": "소득공제 100만 원이면\n얼마나 돌려받을까요? 🧮\n\n연말정산은 이 순서로 계산해요.\n① 근로소득금액에서 소득공제를 빼\n과세표준을 구하고\n② 과세표준을 구간별로 나눠 각 구간에\n세율(6·15·24%…)을 곱해 합한 게\n산출세액이에요.\n③ 여기서 세액공제를 빼 결정세액을\n만들고, 한 해 동안 급여에서 뗀\n세금 합계(기납부세액)와 비교해요.\n결정세액이 더 작으면 차액을 돌려받고,\n더 크면 차액을 더 내요.\n\n가정 예시로, 소득공제로 줄어든\n과세표준 100만 원에 모두 15% 세율이\n적용되면 세금은 15만 원 줄어요.\n세액공제 15만 원은 세금이 15만 원\n그대로 줄어요. 소득공제 금액이\n환급액은 아니에요.\n\n결정세액 120만 원에 기납부세액\n150만 원이면 30만 원 환급,\n결정세액 160만 원이면 10만 원을 더 내요.\n추가 납부세액이 10만 원을 넘으면\n2~4월 급여에서 나눠 낼 수 있어요.\n\n연말정산으로 세금을 냈고 지급명세서가\n제출됐다면, 누락한 공제로 더 낸 세금은\n연말정산세액 납부기한이 지난 뒤 5년 안에\n세무서에 경정청구할 수 있어요.\n공제신고서를 안 내면 본인 기본공제와\n표준세액공제만 적용돼요.\n\n오늘은 작년 원천징수영수증에서\n결정세액·기납부세액 칸을 찾아보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #결정세액 #경정청구 #연말정산환급",
+   "comment": "2026년 귀속 기준 · 소득세법 제137조(연말정산 계산 순서·환급·추가 납부 분납), 제55조(종합소득세율), 국세기본법 제45조의2(연말정산 납부기한 뒤 5년 이내 경정청구). 2026-12-07 원문 확인. 실제 금액은 개인별로 달라요.\nhttps://www.law.go.kr/법령/소득세법/제137조\nhttps://www.law.go.kr/법령/국세기본법/제45조의2",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "530c032c7659",
+   "music": {
+    "state": "적용됨",
+    "title": "Reflections (Instrumental)",
+    "artist": "Ella Joy Meir",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical17-reel-d": {
+   "queue_id": "rl-yearend-practical17-d-20261216",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-16T16:30+09:00",
+   "caption": "맞벌이 공제, 연봉 높은 쪽에\n몰아도 될까요? 👫\n\n항목마다 기준이 달라요.\n의료비는 내가 본인·내 기본공제\n대상자를 위해 낸 것 중 내 총급여의\n3%를 넘는 금액이 대상이에요.\n보험료는 피보험자가, 교육비·기부금은\n대상 가족이 내 기본공제 대상자여야 해요.\n같은 가족을 둘이 중복해서 올릴 수 없어요.\n\n서류는 3묶음으로 정리해요.\n① 의료비 + 돌려받은 실손보험금\n② 월세 계약서 + 등본 + 이체 내역\n③ 기부금 영수증 + 종류\n\n가정 예시로, 남편 총급여 6,000만 원이면\n의료비 문턱이 180만 원,\n아내 총급여 4,000만 원이면 120만 원이에요.\n아내의 기본공제 대상자인 어머니\n병원비 200만 원을 아내가 냈고\n다른 의료비가 없다면\n(200만 − 120만) × 15% = 12만 원이에요.\n\n연봉이 낮다는 이유만으로 옮길 수는 없어요.\n오늘은 영수증마다 낸 사람과\n대상 가족을 적어 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #맞벌이연말정산 #연말정산서류 #의료비공제",
+   "comment": "2026년 귀속 기준 · 소득세법 제50조(기본공제·중복 공제 불가), 제59조의4(보험료·의료비·교육비·기부금 세액공제 — 지급한 근로자와 기본공제대상자 요건), 같은 법 시행령 제118조의5. 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/소득세법/제50조\nhttps://www.law.go.kr/법령/소득세법/제59조의4",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "f93bfc70bb4e",
+   "music": {
+    "state": "적용됨",
+    "title": "Game On",
+    "artist": "bbox",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical16-reel-d": {
+   "queue_id": "rl-yearend-practical16-d-20261216",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-16T12:30+09:00",
+   "caption": "올해 결혼했다면\n연말정산에서 50만 원을 더 받아요 💍\n\n2026년 12월 31일 이전에 혼인신고를 한\n거주자는 혼인신고한 해의 종합소득\n산출세액에서 50만 원을 공제받아요.\n평생 1회예요.\n\n그리고 표준세액공제 13만 원이 있어요.\n근로소득자가 특별소득공제·특별세액공제·\n월세액 세액공제를 모두 신청하지 않으면\n대신 연 13만 원을 공제해요.\n\n가정 예시로, 올해 혼인신고를 했다면\n50만 원 세액공제예요.\n신청했을 때의 실제 공제액 합계가\n13만 원보다 작다면 신청하지 않고\n표준 13만 원을 받는 쪽이 유리할 수 있고,\n13만 원보다 크다면 신청하는 쪽의\n공제액이 더 커요(단순 비교).\n\n혼인신고일을 공제신고서에 적고\n서류는 회사 안내를 따르세요.\n기부금·월세·자녀 공제도 올해\n해당하면 빠뜨리지 마세요.\n\n오늘은 특별공제 항목 합계가\n13만 원을 넘는지 더해 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #혼인세액공제 #결혼세액공제 #표준세액공제",
+   "comment": "2026년 귀속 기준 · 조세특례제한법 제92조(혼인 세액공제 50만 원, 2026-12-31 이전 혼인신고, 1회), 소득세법 제59조의4 제9항(표준세액공제: 특별소득공제·특별세액공제·월세 세액공제를 신청하지 않은 근로자 연 13만 원). 2026-12-07 원문 확인. 신청 서류는 회사 안내를 따르세요.\nhttps://www.law.go.kr/법령/조세특례제한법/제92조\nhttps://www.law.go.kr/법령/소득세법/제59조의4",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "23da85395e22",
+   "music": {
+    "state": "적용됨",
+    "title": "The Blessings (Instrumental)",
+    "artist": "Ruby Amanfu",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical13-reel-d": {
+   "queue_id": "rl-yearend-practical13-d-20261214",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-14T16:30+09:00",
+   "caption": "학원비·교복·등록금,\n어디까지 공제될까요? 🎒\n\n교육비는 15%를 세액공제해요.\n자녀는 대학생 1명당 연 900만 원,\n초중고·취학 전 아동은 1명당\n연 300만 원까지예요.\n본인 대학·대학원 교육비와 학자금\n대출 원리금 상환액은 한도가 없어요.\n(연체 추가금·감면액은 빼요)\n교복은 중·고생 1명당 연 50만 원,\n현장체험학습비는 1명당 연 30만 원,\n급식비·교과서·방과후 수업료도 들어가요.\n\n가정 예시로, 고등학생 자녀 수업료 등\n250만 원에 교복 60만 원을 썼다면\n교복은 50만 원까지 인정돼\n공제 대상 교육비는 300만 원,\n× 15% = 45만 원이에요.\n본인 대학원 등록금 500만 원은\n한도 없이 75만 원이에요.\n\n자녀 대학원 등록금, 장학금으로 낸 돈,\n자녀가 학자금 대출로 낸 등록금은 빠지고\n본인 학자금 대출은 갚는 해에 공제받아요.\n\n오늘은 올해 교육비 영수증을\n자녀별·본인으로 나눠 모아 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #교육비세액공제 #교복 #학자금",
+   "comment": "2026년 귀속 기준 · 소득세법 제59조의4 제3항(교육비 세액공제), 같은 법 시행령 제118조의6(교육비 범위·한도). 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/소득세법/제59조의4\nhttps://www.law.go.kr/법령/소득세법시행령/제118조의6",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "0fac64c90083",
+   "music": {
+    "state": "적용됨",
+    "title": "Yummylicious (Instrumental)",
+    "artist": "PiNKSHGRFNGR",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical12-reel-d": {
+   "queue_id": "rl-yearend-practical12-d-20261214",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-14T12:30+09:00",
+   "caption": "병원비 350만 원 썼는데\n얼마나 돌아올까요? 🏥\n\n일반 의료비는 총급여의 3%를 넘는\n금액 중 연 700만 원까지 15%를\n세액공제해요.\n본인·65세 이상·6세 이하·장애인·\n중증질환자 몫은 한도가 없어요.\n미숙아·선천성이상아 20%,\n난임시술은 30%예요.\n실손보험금으로 받은 돈과\n미용·성형 비용은 빠져요.\n\n가정 예시로, 총급여 4,000만 원이면\n문턱이 120만 원이에요.\n의료비 350만 원에서 실손 50만 원을\n빼면 300만 원, 여기서 120만 원을 빼면\n공제 대상 180만 원이에요.\n180만 원 × 15% = 27만 원이에요.\n\n시력보정용 안경·렌즈(1명당 연 50만 원\n한도), 보청기, 산후조리원(출산 1회당\n200만 원 한도) 영수증은 따로 챙겨 두세요.\n\n오늘은 올해 병원비와\n실손 수령액 합계를 적어 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #의료비세액공제 #실손보험 #연말정산꿀팁",
+   "comment": "2026년 귀속 기준 · 소득세법 제59조의4 제2항(의료비 세액공제), 같은 법 시행령 제118조의5(의료비 범위·실손보험금 제외). 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/소득세법/제59조의4\nhttps://www.law.go.kr/법령/소득세법시행령/제118조의5",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "3bb9f90253b5",
+   "music": {
+    "state": "적용됨",
+    "title": "Rose Petal Love (Instrumental)",
+    "artist": "Shuba",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical11-reel-d": {
+   "queue_id": "rl-yearend-practical11-d-20261213",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-13T16:30+09:00",
+   "caption": "보험료 세액공제,\n계약자와 피보험자가 다르면요? 🛡️\n\n일용근로자를 제외한 근로소득자가\n기본공제 대상자를 피보험자로 하는\n보장성보험료(만기 환급금이 낸 보험료를\n넘지 않는 것)를 직접 냈다면\n연 100만 원 한도로 12%를 세액공제해요.\n기본공제 대상자 중 장애인을\n피보험자·수익자로 하는 장애인전용\n보장성보험료는 따로 연 100만 원\n한도에서 15%예요.\n저축성보험은 대상이 아니에요.\n\n핵심은 피보험자예요.\n피보험자가 내 기본공제 대상자여야 하고,\n의료비·교육비와 달리 나이·소득 요건이\n그대로 붙어요. 배우자에게 소득이 있다면\n기본공제 소득 요건을 충족하는지\n확인하세요. 연중 취업으로 대상에서\n빠졌다면 취업일까지 낸 보험료는\n공제받을 수 있어요.\n\n가정 예시로, 본인 보장성보험료\n150만 원이면 한도 100만 원 × 12%\n= 12만 원이에요. 배우자 암보험 60만 원을\n더 냈어도 한도가 찼으니 추가는 0이고,\n장애인인 부모님(기본공제 대상자)의\n전용보험 80만 원은 따로 15%라\n12만 원이에요.\n\n오늘은 보험 증권에서\n피보험자 이름을 확인해 두세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #보장성보험료공제 #보험료세액공제 #세액공제",
+   "comment": "2026년 귀속 기준 · 소득세법 제59조의4 제1항(기본공제대상자를 피보험자로 하는 보장성보험료 12%·장애인전용 15%, 각 연 100만 원 한도), 제5항(연중 기본공제대상자에서 빠진 가족은 그날까지 지급분), 제6항(신청 시 적용). 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/소득세법/제59조의4",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "1c1e8e40c3fc",
+   "music": {
+    "state": "적용됨",
+    "title": "Feels Good (Instrumental)",
+    "artist": "d.higgs",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical10-reel-d": {
+   "queue_id": "rl-yearend-practical10-d-20261213",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-13T12:30+09:00",
+   "caption": "ISA에 넣은 돈은\n연말정산에 안 나오나요? 📊\n\nISA와 연금계좌는 다른 제도예요.\nISA는 계좌 안에서 생긴 이자·배당을\n200만 원까지 비과세해요. 직전 해\n총급여 5천만 원 이하이거나 종합소득금액\n3,800만 원 이하면 400만 원이고,\n한도를 넘는 금액은 9%로 분리과세해요.\n연금저축·IRP는 공제 대상 납입액의\n12%를 세액공제하고, 종합소득금액\n4,500만 원 이하(근로소득만 있으면\n총급여 5,500만 원 이하)는 15%예요.\n그래서 ISA 납입액은 공제신고서에\n적지 않아요.\n\n대신 가입 3년이 지난 ISA 잔액을\n연금계좌로 옮기면 그해 납입액에 포함돼요.\n기본 한도(연금저축 600만 원,\nIRP 합산 900만 원)에 전환액의 10%와\n300만 원 중 적은 금액을 더해요.\n두 해에 걸쳐 전환하면 300만 원에서\n먼저 쓴 금액을 뺀 만큼이에요.\n\n가정 예시로, ISA 잔액 2,000만 원을\n전환하면 추가 한도는 200만 원이에요.\n기본 900만 원을 다 채웠고 공제율이\n15%라면 200만 원 × 15% = 30만 원을\n더 받아요.\n\n가입 3년이 되기 전에 ISA를 해지하면\n감면받은 세액을 추징해요(사망·해외이주\n등 예외).\n\n오늘은 ISA 가입일과 만기일을\n확인해 두세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #ISA #연금저축 #IRP",
+   "comment": "2026년 귀속 기준 · 조세특례제한법 제91조의18(ISA 비과세 한도 200만·400만 원, 초과분 9% 분리과세, 3년 요건, 만기 뒤 연금계좌 납입), 소득세법 제59조의3 제3·4항(전환금액의 10% 또는 300만 원 중 적은 금액을 추가 한도). 2026-12-07 원문 확인. 전환 절차는 금융사 안내를 따르세요.\nhttps://www.law.go.kr/법령/조세특례제한법/제91조의18\nhttps://www.law.go.kr/법령/소득세법/제59조의3",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "428531ce6da2",
+   "music": {
+    "state": "적용됨",
+    "title": "Stardust (Instrumental)",
+    "artist": "Giulio Cercato",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical07-reel-d": {
+   "queue_id": "rl-yearend-practical07-d-20261211",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-11T16:30+09:00",
+   "caption": "중소기업 다니는데 소득세 감면,\n신청은 하셨나요? 💼\n\n청년(근로계약일 기준 15~34세,\n군 복무 최대 6년은 빼고)이\n2026년 12월 31일까지 대상 업종의\n중소기업에 취업했고 임원·일용근로자 등\n제외 대상이 아니면, 최초 취업일부터\n5년이 되는 날이 속한 달의 말일까지\n소득세의 90%를 감면받아요.\n1년에 200만 원까지예요.\n60세 이상·장애인·경력단절 근로자는\n3년이 되는 날이 속한 달의 말일까지\n70%를 감면받아요.\n\n방법은 회사에 '중소기업 취업자\n소득세 감면신청서'를 내는 거예요.\n취업한 달의 다음 달 말일까지가 기한이고,\n퇴직했다면 주소지 세무서에 신청할 수 있어요.\n기한을 넘긴 재직자는 회사 담당자에게\n확인하세요.\n\n가정 예시로, 청년 대상자의 산출세액이\n150만 원이라면 135만 원이 줄어\n15만 원이 남아요.\n(감면만 놓고 단순 계산한 숫자예요)\n\n오늘은 회사 담당자에게\n감면신청서가 접수됐는지 물어보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #중소기업취업자감면 #청년소득세감면 #세액감면",
+   "comment": "2026년 귀속 기준 · 조세특례제한법 제30조(중소기업 취업자에 대한 소득세 감면), 같은 법 시행령 제27조(대상·제외·업종·신청 기한). 2026-12-07 원문 확인. 신청 기한을 넘긴 재직자의 사후 절차는 회사 담당자에게 확인하세요.\nhttps://www.law.go.kr/법령/조세특례제한법/제30조",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "de2430452eef",
+   "music": {
+    "state": "적용됨",
+    "title": "I Got You (Instrumental)",
+    "artist": "Maile",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical06-reel-d": {
+   "queue_id": "rl-yearend-practical06-d-20261211",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-11T12:30+09:00",
+   "caption": "카드 공제 받으려면\n연말에 더 써야 할까요? 💳\n\n신용·체크카드, 현금영수증, 기명식 선불\n사용액(국외 사용·사업 비용 등 제외)이\n총급여의 25%를 넘게 쓴 부분부터\n공제가 시작돼요.\n공제율은 신용카드 15%,\n체크카드·현금영수증 30%,\n전통시장·대중교통 40%,\n도서·공연·영화관·체육시설 같은\n문화체육은 총급여 7천만 원 이하일 때\n30%예요.\n\n기본 한도는 총급여 7천만 원 이하\n300만 원, 넘으면 250만 원이에요.\n자녀 등 부양가족이 있으면\n7천만 원 이하 기준 1명 350만 원,\n2명 이상 400만 원이에요.\n기본 한도를 넘으면 초과액과\n전통시장·대중교통 공제액 중 적은 금액을\n연 200만 원까지 더해요(7천만 원 이하는\n문화체육까지 합쳐 300만 원까지).\n\n가정 예시로, 총급여 4,000만 원이면\n문턱이 1,000만 원이에요.\n전통시장·대중교통·문화체육 사용분 없이\n신용카드 1,500만 원, 체크카드 500만 원을\n썼다면 225만 원 + 150만 원\n− 문턱분 150만 원 = 225만 원 소득공제예요.\n세금 감소액은 세율에 따라 달라요.\n\n문턱을 안 넘겼으면 카드 공제는 0이에요.\n넘겼다면 일반 사용분은 체크카드 30%,\n신용카드 15%의 공제율이 적용돼요.\n필요한 소비만 하세요.\n\n오늘은 올해 카드·현금영수증 사용액을\n합산해 총급여의 25%와 비교해 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #신용카드소득공제 #체크카드공제 #소득공제",
+   "comment": "2026년 귀속 기준 · 조세특례제한법 제126조의2 제1항(총급여 25% 초과분), 제2항(공제율 15·30·40%, 문턱분 차감 순서), 제10항(기본 한도는 총급여 7천만 원 이하 300만·초과 250만 원, 자녀 등 있으면 350만·400만 원 / 275만·300만 원), 제11항(전통시장·대중교통 추가 한도 200만 원, 7천만 원 이하는 문화체육 포함 300만 원), 제7항(신청 시 적용). 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/조세특례제한법/제126조의2",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "60474be70123",
+   "music": {
+    "state": "적용됨",
+    "title": "Grateful (Instrumental)",
+    "artist": "Phury",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical05-reel-d": {
+   "queue_id": "rl-yearend-practical05-d-20261210",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-10T16:30+09:00",
+   "caption": "청약통장에 넣은 돈,\n다 공제될까요? 🏦\n\n일용근로자를 뺀 총급여 7천만 원 이하\n근로소득자가 대상이에요.\n올해 내내 무주택인 세대이고\n12월 31일 기준 세대주나 그 배우자라면\n주택청약종합저축에 넣은 돈의 40%를\n소득공제해요.\n연 300만 원까지만 공제 대상이고\n전세대출 원리금 공제와 합해\n연 400만 원 한도예요.\n\n방법: 올해 납입액을 확인하고,\n무주택 확인서를 은행(저축 취급기관)에\n내년 2월 말까지 내야 해요.\n\n가정 예시로, 월 25만 원씩\n300만 원을 넣었다면 120만 원\n소득공제예요. 360만 원을 넣었어도\n300만 원까지만이라 똑같이 120만 원이에요.\n세금 감소액은 세율에 따라 달라요.\n\n주택 당첨 등 외의 사유로 올해\n중도해지하면 올해 납입액은 공제가 안 돼요.\n가입일부터 5년 안에 해지하거나\n국민주택규모 초과 주택에 당첨되면\n공제받은 뒤 납입액(연 300만 원 한도)\n누계의 6%를 추징해요.\n(사망·해외이주 등은 예외)\n\n오늘은 올해 청약 납입액과\n무주택 확인서 제출 여부를 확인해 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #청약통장소득공제 #주택청약종합저축 #소득공제",
+   "comment": "2026년 귀속 기준 · 조세특례제한법 제87조 제2항(공제 대상 납입액 연 300만 원 한도, 공제율 40%, 총급여 7천만 원 이하 무주택 세대의 세대주·배우자), 제4항(무주택 확인서는 다음 해 2월 말까지 취급기관에 제출), 제5항(전세대출 원리금 공제와 합해 연 400만 원), 제7항(5년 내 해지·국민주택규모 초과 당첨 시 6% 추징). 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/조세특례제한법/제87조",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "c10eb60a04ab",
+   "music": {
+    "state": "적용됨",
+    "title": "Oceanside (Instrumental)",
+    "artist": "Jasmine",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical04-reel-d": {
+   "queue_id": "rl-yearend-practical04-d-20261210",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-10T12:30+09:00",
+   "caption": "전세대출·주담대 있는데\n연말정산에 빠뜨린 조건 있나요? 🏠\n\n전세대출 원리금 상환액: 12월 31일\n기준 무주택 세대의 세대주인 근로자가\n대상이에요. 세대주가 주택 관련 공제를\n안 받으면 근로소득 있는 세대원도 돼요.\n올해 갚은 원리금의 40%를 소득공제하고,\n청약저축 공제와 합해 연 400만 원까지예요.\n\n주택담보대출 이자: 12월 31일 기준\n무주택 또는 1주택 세대의 세대주가\n취득 당시 기준시가 6억 원 이하 집에\n저당권을 설정하고 금융회사·주택도시기금\n에서 빌린 장기 대출의 이자를 소득공제해요.\n한도는 전세대출 원리금·청약저축 공제와\n합해서 봐요. 15년 이상이면 기본 800만 원,\n15년 이상·고정금리·비거치식이면\n2,000만 원, 둘 중 하나면 1,800만 원,\n10년 이상·둘 중 하나면 600만 원이에요.\n\n가정 예시로, 전세대출 원리금\n600만 원을 갚았다면 240만 원,\n15년·고정·비거치 주담대 이자\n900만 원이면 900만 원 전액이\n소득공제예요. 세금 감소액은\n세율에 따라 달라요.\n\n전세대출 공제는 무주택 세대만,\n주담대 이자는 세대 구성원 집까지\n2주택 이상이면 안 되고, 세대주가\n아니면 실제 살 때만 돼요.\n공제를 신청해야 적용돼요.\n\n오늘은 올해 갚은 금액을 확인해\n전세대출은 원리금, 주담대는 이자만\n따로 적어 두세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #전세대출공제 #주택담보대출이자공제 #소득공제",
+   "comment": "2026년 귀속 기준 · 소득세법 제52조 제4항(주택임차자금 원리금 상환액의 40%, 청약저축 공제와 합해 연 400만 원), 제5·6항(취득 당시 기준시가 6억 원 이하 주택의 장기주택저당차입금 이자, 한도 600만~2,000만 원), 제8항(신청 시 적용). 2026-12-07 원문 확인. 주택 규모·차입금 요건 세부는 회사 안내를 확인하세요.\nhttps://www.law.go.kr/법령/소득세법/제52조",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "d5d316a6d408",
+   "music": {
+    "state": "적용됨",
+    "title": "Shine On Me (Instrumental)",
+    "artist": "Alan Avry",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical02-reel-d": {
+   "queue_id": "rl-yearend-practical02-d-20261208",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "올림",
+   "publish_at": "2026-12-08T12:30+09:00",
+   "caption": "부모님 공제, 형제랑 겹치면\n누가 받을까요? 👨‍👩‍👧\n\n기본공제 1명당 150만 원에\n추가공제가 얹혀요.\n70세 이상은 1명당 연 100만 원,\n장애인은 1명당 연 200만 원,\n배우자 없이 자녀를 올리는 한부모는\n연 100만 원이에요.\n(부녀자 50만 원과 겹치면 한부모만)\n\n같은 가족을 둘이 올리면\n한 사람 것만 인정돼요.\n둘 다 적었다면 배우자 공제가 먼저,\n다음은 작년에 그 가족으로\n공제받은 쪽, 그것도 없으면\n종합소득금액이 더 많은 쪽이에요.\n\n소득 없는 72세 어머니를 내가\n실제로 부양한다고 가정하면,\n기본 150만 원 + 경로우대 100만 원\n= 250만 원 소득공제예요. 환급액은 세율과\n이미 낸 세금에 따라 달라요.\n\n오늘은 부모님 공제를 누가 올릴지\n형제·배우자와 먼저 정해 보세요.\n\n📍 프로필 인포크 103번에 체크리스트\n\n#연말정산 #부양가족공제 #추가공제 #경로우대공제",
+   "comment": "2026년 귀속 기준 · 소득세법 제50조(기본공제·중복 시 한 사람), 제51조(추가공제), 같은 법 시행령 제106조(중복 판정 순서). 2026-12-07 원문 확인.\nhttps://www.law.go.kr/법령/소득세법/제51조\nhttps://www.law.go.kr/법령/소득세법시행령/제106조",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "4d55dc666c0d",
+   "music": {
+    "state": "적용됨",
+    "title": "Beautiful, You Are (Instrumental)",
+    "artist": "Ruby Amanfu",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "ig-yearend-practical01-reel-d": {
+   "queue_id": "rl-yearend-practical01-d-20261207",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "올림",
+   "publish_at": "2026-12-07T21:10+09:00",
+   "caption": "따로 사는 엄마도 연말정산에 올릴 수 있을까요? 주거 형편상 주소가 달라도 실제로 부양하고 나이·소득 요건을 충족하면 가능해요.\n\n예를 들어 내가 부양하는 65세 어머니는 소득이 없고, 19세 자녀는 아르바이트 총급여가 480만 원이에요. 배우자의 총급여는 520만 원이고요. 배우자와 자녀 모두 근로소득만 있고 다른 가족이 중복 신청하지 않았다면, 어머니와 자녀 두 명이 대상이에요.\n\n두 명 × 150만 원 = 300만 원 소득공제. 실제 환급액은 내 세율과 이미 낸 세금에 따라 달라져요. 오늘은 가족과 ‘올해 누가 누구를 신청할지’부터 맞춰 보세요.\n\n#연말정산 #부양가족 #기본공제 #직장인연말정산",
+   "comment": "2026년 귀속 기준 · 소득세법 제50조(기본공제), 제53조(생계를 같이 하는 부양가족의 범위와 판정시기). 세법상 장애인은 나이 제한이 없고 소득 요건은 적용돼요.\nhttps://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260701&lsiSeq=280405",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "2f1524f40237",
+   "music": {
+    "state": "적용됨",
+    "title": "The Blessings (Instrumental)",
+    "artist": "Ruby Amanfu",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "cards-yt19-clean-20261214": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "rl-yt22-clean-20261217": {
+   "queue_id": "rl-yt22-clean-20261217",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "보류",
+   "publish_at": "2026-12-17T20:40+09:00",
+   "caption": "연말정산 22탄, 서류는 3묶음으로 끝내요 🗂️\n\n12월에는 올해 지출 내역부터 정리해 보세요.\n① 의료비 + 돌려받은 보험금\n병원비만 더하면 공제액을 잘못 계산할 수 있어요.\n실비보험금으로 보전받은 금액은 빼야 해요.\n② 월세 계약서 + 등본 + 이체 내역\n계약서와 등본 주소가 같은지 대조하고,\n실제 월세를 낸 증빙까지 한곳에 모아 두세요.\n무주택·소득·주택 요건도 함께 확인해야 해요.\n③ 기부금 영수증 + 기부 종류\n정치자금·고향사랑기부금은 계산이 달라요.\n모든 기부금이 이월되는 건 아니에요.\n\n마지막으로 누가 낸 돈인지 적어 두면\n맞벌이 공제 서류를 맞춰 볼 때도 편해요.\n\n출처는 첫 댓글에 정리했어요.\n\n회사 제출 전에 꺼내 보게 저장해 두세요.\n저장해 두고 1월에 꺼내 보세요 🤍\n\n📍 프로필 인포크 103번에 체크리스트\n내 상황 고르면 해당하는 것만 나와요\n\n#연말정산 #연말정산22탄 #연말정산서류 #의료비공제 #월세공제",
+   "comment": "📌 출처: 국세청 특별세액공제·월세액 세액공제 안내 · 2026년 11월 29일 확인. 정치자금·고향사랑·우리사주조합 기부금은 이월공제가 적용되지 않아요.",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "38fffa8746ba",
+   "music": {
+    "state": "적용됨",
+    "title": "Best Behavior",
+    "artist": "Fellow Travelers",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "cards-yt22-clean-20261217": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "rl-yt21-clean-20261216": {
+   "queue_id": "rl-yt21-clean-20261216",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "보류",
+   "publish_at": "2026-12-16T20:40+09:00",
+   "caption": "연말정산 21탄, 맞벌이 공제는 한쪽에 몰아도 될까요? 👫\n\n회사에 서류 내기 전, 부부가 함께 대조해 보세요.\n① 의료비는 실제 낸 사람부터예요.\n연봉이 낮다는 이유만으로 옮기는 건 아니에요.\n총급여의 3%를 넘는 금액이 공제 대상이고,\n실비보험으로 돌려받은 돈은 빼야 해요.\n② 보험료는 대상자 요건도 확인해요.\n보장성보험료는 기본공제 대상자를 위해\n지급했는지 함께 살펴봐야 해요.\n③ 교육비는 가족별로 구분해요.\n2026년 소득요건 폐지는 직계비속에 해당해요.\n배우자까지 모두 없어진 건 아니에요.\n\n영수증마다 낸 사람·대상 가족을 적어 두면\n공제 항목을 섞는 실수를 줄일 수 있어요.\n\n출처는 첫 댓글에 정리했어요.\n\n부부가 서류 맞춰 볼 때 꺼내 보게 저장해 두세요.\n저장해 두고 1월에 꺼내 보세요 🤍\n\n📍 프로필 인포크 103번에 체크리스트\n내 상황 고르면 해당하는 것만 나와요\n\n#연말정산 #연말정산21탄 #맞벌이연말정산 #의료비공제 #세액공제",
+   "comment": "📌 출처: 국세청 특별세액공제·교육비 안내 · 2026년 11월 29일 확인. 가족별 기본공제와 실제 지출 내역 등 적용 요건을 함께 확인해요.",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "c51042298a77",
+   "music": {
+    "state": "적용됨",
+    "title": "Acoustic Whispers",
+    "artist": "Jesse Fury",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "cards-yt21-clean-20261216": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "rl-yt20-clean-20261215": {
+   "queue_id": "rl-yt20-clean-20261215",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "보류",
+   "publish_at": "2026-12-15T20:40+09:00",
+   "caption": "연말정산 20탄, 월세 공제는 서류 3장부터 챙겨요 🏠\n\n연말정산 준비할 때 주소부터 대조해 보세요.\n① 주민등록표등본\n계약서 주소와 등본 주소가 같아야 해요.\n② 임대차계약서 사본\n본인이나 기본공제 대상자 명의인지 확인해요.\n③ 월세 이체 내역\n올해 낸 월세를 확인할 증빙이 필요해요.\n\n총급여 5,500만 원 이하는 17%,\n초과~8,000만 원 이하는 15%예요.\n종합소득금액·무주택·주택 요건도 함께 봐야 해요.\n세대주와 배우자가 각각 공제받는 경우에도\n월세 한도는 두 사람 합쳐 연 1천만 원이에요.\n※ 소득세 기준이고, 실제 공제액은 개인별로 달라요.\n\n출처는 첫 댓글에 정리했어요.\n\n회사에 서류 낼 때 꺼내 보게 저장해 두세요.\n저장해 두고 1월에 꺼내 보세요 🤍\n\n📍 프로필 인포크 103번에 체크리스트\n내 상황 고르면 해당하는 것만 나와요\n\n#연말정산 #연말정산20탄 #월세세액공제 #월세공제 #연말정산서류",
+   "comment": "📌 출처: 국세청 월세액 세액공제 안내 · 2026년 11월 29일 확인. 총급여 5,500만 원 이하 구간은 종합소득금액 4,500만 원 이하, 그 밖의 대상 구간은 종합소득금액 7,000만 원 이하 요건도 함께 확인해요.",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "289ae676f269",
+   "music": {
+    "state": "적용됨",
+    "title": "Soft Oblivion",
+    "artist": "Sunday Scary",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "cards-yt20-clean-20261215": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "rl-yt19-clean-20261214": {
+   "queue_id": "rl-yt19-clean-20261214",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "보류",
+   "publish_at": "2026-12-14T20:40+09:00",
+   "caption": "연말정산 19탄, 기부금 30% 공제는 낸 돈 전부가 아니에요 🤍\n\n특례·일반기부금은 공제 대상금액 기준\n1천만 원까지 15%, 초과분은 30%예요.\n기부금 전액에 30%를 적용하는 건 아니에요.\n\n종류별 공제 한도도 있고,\n정치자금·고향사랑기부금은 계산이 달라요.\n\n올해 기부한 내역은 종류부터 나눠 두세요.\n같은 기부금이라도 공제 방식이 다르니까요.\n※ 소득세 기준이고, 실제 공제액은 개인별로 달라요.\n\n출처는 첫 댓글에 정리했어요.\n\n저장해 두고 1월에 꺼내 보세요 🤍\n\n📍 프로필 인포크 103번에 체크리스트\n내 상황 고르면 해당하는 것만 나와요\n\n#연말정산 #연말정산19탄 #기부금세액공제 #고향사랑기부 #세액공제",
+   "comment": "📌 출처: 국가법령정보센터 소득세법 제59조의4 제4항(특례·일반기부금의 공제율과 한도) 원문 · 2026년 11월 25일 확인",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "03d59c46c604",
+   "music": {
+    "state": "적용됨",
+    "title": "Level",
+    "artist": "cloud cover",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "rl-yt18-clean-20261213": {
+   "queue_id": "rl-yt18-clean-20261213",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "보류",
+   "publish_at": "2026-12-13T20:40+09:00",
+   "caption": "연말정산 18탄, 대학원 등록금은 누구 걸 냈느냐로 갈려요 🎓\n\n교육비 공제율은 15%예요.\n내 대학원 등록금은 한도 없이 들어가는데\n자녀 대학원 등록금은 아예 빠져요.\n① 한도는 이렇게 나뉘어요.\n대학생 1명당 연 900만 원,\n취학 전 아동·초중고 1명당 연 300만 원,\n본인은 한도 없음이에요.\n② 교복은 중·고등학생 1명당 연 50만 원,\n현장체험학습비는 1명당 연 30만 원까지예요.\n③ 급식비·교과서대금,\n방과후 수업료와 특별활동비(도서 포함),\n대학 입학전형료와 응시수수료도 들어가요.\n④ 학자금 대출로 낸 등록금은 그때 말고\n원리금을 갚는 해에 공제받아요.\n\n올해부터 하나 늘었어요.\n9세 미만이거나 초등 2학년 이하면\n예능 학원·체육시설 수강료도 교육비에 들어가요.\n월 단위로 1주 1회 이상 하는 과정만이에요.\n장학금으로 받은 돈은 빠져요.\n\n출처는 첫 댓글에 정리했어요.\n\n저장해 두고 1월에 꺼내 보세요 🤍\n\n📍 프로필 인포크 103번에 체크리스트\n내 상황 고르면 해당하는 것만 나와요\n\n#연말정산 #연말정산18탄 #교육비세액공제 #교복 #학자금대출",
+   "comment": "📌 출처: 소득세법 제59조의4(특별세액공제)·같은 법 시행령 제118조의6(교육비 범위) 원문 · 2026년 11월 19일 확인",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "d6f346241237",
+   "music": {
+    "state": "적용됨",
+    "title": "Rainy Haze",
+    "artist": "ScottyMarz",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "cards-yt18-clean-20261213": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "rl-yt17-clean-20261212": {
+   "queue_id": "rl-yt17-clean-20261212",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "보류",
+   "publish_at": "2026-12-12T20:40+09:00",
+   "caption": "연말정산 17탄, 의료비는 쓴 만큼 다 돌려받는 게 아니에요 🏥\n\n총급여의 3%를 넘긴 만큼만 공제 대상이에요.\n총급여 4천만 원이면 120만 원까지는 0원,\n121만 원째부터 세기 시작해요.\n① 이 칸은 나이도 소득도 안 따져요.\n소득 있는 부모님, 스무 살 넘은 자녀\n병원비도 들어가요.\n② 공제율은 15%예요.\n미숙아·선천성이상아는 20%,\n난임시술은 30%예요.\n③ 가족 의료비는 연 700만 원 한도인데\n본인·65세 이상·6세 이하·장애인은\n한도가 없어요.\n④ 실손보험금으로 받은 돈과\n미용·성형 비용은 빠져요.\n\n간소화 자료에 안 잡히는 영수증부터 챙겨 두세요.\n안경·콘택트렌즈 1명당 연 50만 원까지,\n산후조리원 출산 1회당 200만 원까지,\n보청기·처방받은 의료기기도요.\n\n출처는 첫 댓글에 정리했어요.\n\n저장해 두고 1월에 꺼내 보세요 🤍\n\n📍 프로필 인포크 103번에 체크리스트\n내 상황 고르면 해당하는 것만 나와요\n\n#연말정산 #연말정산17탄 #의료비세액공제 #실손보험 #세액공제",
+   "comment": "📌 출처: 소득세법 제59조의4(특별세액공제)·같은 법 시행령 제118조의5(의료비 범위) 원문 · 2026년 11월 19일 확인",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "bbe2e6d6542a",
+   "music": {
+    "state": "적용됨",
+    "title": "Still Half Awake",
+    "artist": "cloud cover",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "cards-yt17-clean-20261212": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "rl-yt15-clean-20261211": {
+   "queue_id": "rl-yt15-clean-20261211",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "보류",
+   "publish_at": "2026-12-11T20:40+09:00",
+   "caption": "연말정산 15탄, 900만 원 채우면 135만 원이에요 💰\n\n12월에 넣어도 올해 걸로 쳐 줘요.\n세액공제 중에 제일 크게\n가져갈 수 있는 칸이에요.\n① 연금계좌 납입액의 12%,\n총급여 5,500만 원 이하면 15%예요.\n② 연금저축은 한 해 600만 원까지,\nIRP까지 합치면 900만 원까지예요.\n③ 900만 원을 15%로 받으면\n135만 원이에요.\n④ 12월 31일까지 넣은 돈이면\n올해 걸로 들어가요.\n\n대신 중간에 깨면 받은 만큼 돌려줘야 해요.\n연금 말고 다른 걸로 꺼내면 15%를 떼고,\n연금으로 받으면 5%(70세 미만)예요.\n\n출처는 첫 댓글에 정리했어요.\n\n이번 달 여유가 있으면 한도까지 채워 보세요.\n저장해 두고 1월에 꺼내 보세요 🤍\n\n📍 프로필 인포크 103번에 체크리스트\n내 상황 고르면 해당하는 것만 나와요\n\n#연말정산 #연말정산15탄 #연금저축 #IRP #세액공제",
+   "comment": "📌 출처: 소득세법 제59조의3(연금계좌세액공제)·제129조 제1항(원천징수세율) 원문 · 2026년 11월 19일 확인",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "9d1eefa6ae82",
+   "music": {
+    "state": "적용됨",
+    "title": "Morning Echoes",
+    "artist": "Bloom",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "cards-yt15-clean-20261211": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "rl-yt14-clean-20261210": {
+   "queue_id": "rl-yt14-clean-20261210",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "보류",
+   "publish_at": "2026-12-10T20:40+09:00",
+   "caption": "연말정산 14탄, 중소기업 청년은 소득세 90% 감면이에요 💼\n\n2026년 12월 31일까지\n중소기업에 취업한 사람이 대상이에요.\n① 청년(15~34세)은 소득세 90%,\n5년 동안이에요.\n군 복무 기간은 최대 6년까지 빼고 계산해요.\n② 60세 이상·장애인·경력단절 근로자는\n70%, 3년이에요.\n③ 1년에 최대 200만 원까지예요.\n이직해도 기간은 처음 취업한 날부터 세요.\n④ 임원·최대주주 가족·일용근로자,\n공공기관·주점·부동산 임대업은 빠져요.\n회사에 감면신청서를 내야 적용돼요.\n\n출처는 첫 댓글에 정리했어요.\n\n저장해 두고 1월에 꺼내 보세요 🤍\n\n📍 프로필 인포크 103번에 체크리스트\n내 상황 고르면 해당하는 것만 나와요\n\n#연말정산 #중소기업취업자감면 #청년소득세감면 #세액감면 #연말정산꿀팁",
+   "comment": "📌 출처: 조세특례제한법 제30조(중소기업 취업자에 대한 소득세 감면) · 같은 법 시행령 제27조 · 2026년 11월 18일 확인",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "140e5d3782ca",
+   "music": {
+    "state": "적용됨",
+    "title": "Dream Logic",
+    "artist": "The Death Beats",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "cards-yt14-clean-20261210": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical18-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical17-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical16-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical15-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical14-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical13-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical12-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical11-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical10-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical09-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical07-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical06-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical05-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical03-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-yearend-practical02-20261207": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "rl-jaetech01-scene-20261203b": {
+   "queue_id": "rl-jaetech01-20261203",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-09T18:30+09:00",
+   "caption": "월급 받아도 돈이 안 모인다면 💰\n\n저축 가능액 = 실수령액 − 고정지출 − 최소생활비.\n250만원 예시로 채워보면\n고정지출 뺀 150만원에서\n최소생활비 100만원 빼면 50만원,\n소득의 20%예요.\n\n오늘 할 일: 고정지출 적어보고 내 저축 가능액 계산해보기.\n저장해 두고 자동이체 날짜부터 정해보세요.\n\n#재테크 #재테크10분 #저축액계산 #월저축액 #고정지출",
+   "comment": "출처: KB국민은행 「KB의 생각」(KBthink) '월급 받으면 얼마나 저축해야 할까? | 월 저축액 계산하는 법'(2026.11.06. 게시, 2026-12-01 확인) — https://kbthink.com/savings/basics/savings-ratio.html . 경제 공부 기록이며 특정 금융상품 가입을 권하지 않음",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "390276e5f96d",
+   "music": {
+    "state": "적용됨",
+    "title": "Hopeful Road",
+    "artist": "Lightbox Music",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "rl-sidejob01-scene-20261203f": {
+   "queue_id": "rl-sidejob01-20261202",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "올림",
+   "publish_at": "2026-12-08T18:30+09:00",
+   "caption": "부업, 뭐부터 할지 모르겠다면 💡\n\n시간 → 기술 → 비용, 세 칸을 적어보면 보여요.\n예시로 에듀코카 무료강의 '숏폼 시대,\n나만의 콘텐츠 기획하기'(12분)를 채워보면 —\n시간은 강의 12분으로 맛보기·기술 초급·\n비용은 캡컷(스마트폰 무료 앱)·\n브루(PC 무료 프로그램)예요.\n\n오늘 할 일: 강의 훑어보고 캡컷은 스마트폰에,\n브루는 PC에 설치해보기.\n저장해 두고 이번 주 안에 영상 하나만 만들어 보세요.\n\n#부업 #부업시작 #부업추천 #직장인부업 #숏폼",
+   "comment": "출처: 에듀코카(한국콘텐츠진흥원) '숏폼 시대, 나만의 콘텐츠 기획하기 - 간단하지만 완성도 있게, 나만의 숏폼 콘텐츠', 강사 김종래(KT ENA PD), 12분 05초·초급(2026-12-01 확인, 로그인 없이 바로 재생) — https://edu.kocca.kr/edu/onlineEdu/openLecture/view.do?menuNo=500085&pSeq=1348&pLectureCls=GC01 . 무료강의 100+ 목록(2026-10-31 업데이트) 부업·N잡 칸에도 같은 강좌 있음",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "98f585e20451",
+   "music": {
+    "state": "적용됨",
+    "title": "Bubbly",
+    "artist": "cloud cover",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "rl-aitip06-scene-20261203b": {
+   "queue_id": "rl-aitip06-20261201",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "올림",
+   "publish_at": "2026-12-07T18:30+09:00",
+   "caption": "AI한테 일 시키기 전에, 먼저 할 일 있어요 🤖\n\n할 일을 쪼개고 → 반복되는 패턴만 남기고 →\n그 순서를 그대로 AI에게 지시해요.\nGSEEK 무료강의 'AI와 일하는 법' 기준이에요.\n\n🔖 AI한테 시키기 전에 꺼내 보게\n저장해 두세요.\n\n#생성형AI #AI활용 #AI무료강의 #AI노하우 #AI팁",
+   "comment": "출처: GSEEK(경기도평생학습포털) 'AI와 일하는 법 : 컴퓨팅 사고로 업무를 재설계하다', 강사 김용담, 7차시 2시간 51분(2026-12-01 확인, 과정 소개·목차 기준) — https://www.gseek.kr/course/online/digital/it-technology/ai-computational-work-design . 무료강의 100+ 목록(2026-10-31 업데이트) 33번째 줄에도 같은 강좌가 있어요.",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "659750edcbf6",
+   "music": {
+    "state": "적용됨",
+    "title": "Elevator To Space",
+    "artist": "bbox",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "rl-lottecinema-goods-blue6-20261204": {
+   "queue_id": "rl-lottecinema-goods-lavA-20261207",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "올림",
+   "publish_at": "2026-12-07T12:30+09:00",
+   "caption": "롯데시네마에 12월 4일,\n먼작귀 피규어와 담곰이 키링이\n같이 나왔어요 🎬\n\n먼작귀 플로킹 랜덤 피규어는\n멜론을 든 미니 사이즈예요.\n가르마·치이카와·토끼·해달\n4종 중 1개가 랜덤으로 들어 있어요.\n골라 살 수는 없어요.\n\n담곰이 플로킹 키링은\n담곰이·퍼그·두더지고로케 3종이에요.\n은색 고리라 가방에 바로 달아요.\n\n판매 영화관은 피규어 98곳,\n키링은 29곳으로 차이가 커요.\n온라인은 롯데시네마 스토어에서요.\n\n기간은 12/4~2027/1/31이지만\n영화관별 한정수량이라\n일찍 끝날 수 있어요.\n할인 쿠폰은 쓸 수 없고,\n지점마다 품목이 달라요.\n가기 전에 그 영화관에 확인해요.\n\n가격은 공식 안내에 없어서\n적지 않았어요.\n\n지금 확인하세요\n공식 안내·스토어 링크는 첫 댓글에 있어요.\n\n가기 전에 꺼내 보게 저장하고,\n치이카와 좋아하는 친구한테 공유해 주세요 🎁\n\n사진·정보: 롯데시네마 공식 이벤트 안내\n\n#치이카와 #먼작귀 #담곰이 #롯데시네마 #롯데시네마굿즈",
+   "comment": "📌 롯데시네마 공식 안내\n먼작귀 플로킹 랜덤 피규어\nhttps://www.lottecinema.co.kr/NLCHS/Event/EventTemplateInfo?eventId=201010050526070\n담곰이 플로킹 키링\nhttps://www.lottecinema.co.kr/NLCHS/Event/EventTemplateInfo?eventId=201010050526071\n\n🛒 롯데시네마 스토어(공식 안내의 바로가기)\n피규어 https://brand.naver.com/lottecinema/products/13920034638\n키링 https://brand.naver.com/lottecinema/products/13920026672\n\n📸 사진 출처: 롯데시네마 공식 이벤트 이미지 (©nagano)",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "485d02a374cf",
+   "music": {
+    "state": "적용됨",
+    "title": "Sun Drops",
+    "artist": "cloud cover",
+    "license": "Meta Sound Collection",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "cards-yearend-practical01-20261207": {
+   "queue_id": "ig-yearend-practical01",
+   "kind": "카드(피드)",
+   "publish_mode": "auto",
+   "status": "올림",
+   "publish_at": "2026-12-08T17:05+09:00",
+   "caption": "따로 사는 엄마도 연말정산에 올릴 수 있을까요? 주거 형편상 주소가 달라도 실제로 부양하고 나이·소득 요건을 충족하면 가능해요.\n\n예를 들어 내가 부양하는 65세 어머니는 소득이 없고, 19세 자녀는 아르바이트 총급여가 480만 원이에요. 배우자의 총급여는 520만 원이고요. 배우자와 자녀 모두 근로소득만 있고 다른 가족이 중복 신청하지 않았다면, 어머니와 자녀 두 명이 대상이에요.\n\n두 명 × 150만 원 = 300만 원 소득공제. 실제 환급액은 내 세율과 이미 낸 세금에 따라 달라져요. 오늘은 가족과 ‘올해 누가 누구를 신청할지’부터 맞춰 보세요.\n\n#연말정산 #부양가족 #기본공제 #직장인연말정산",
+   "comment": "2026년 귀속 기준 · 소득세법 제50조(기본공제), 제53조(생계를 같이 하는 부양가족의 범위와 판정시기). 세법상 장애인은 나이 제한이 없고 소득 요건은 적용돼요.\nhttps://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260701&lsiSeq=280405",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "2f1524f40237",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "chiikawa-yongsan-xmas-board": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-jaetech01-20261203": {
+   "queue_id": "ig-jaetech01-savings",
+   "kind": "카드(피드)",
+   "publish_mode": "direct",
+   "status": "보류",
+   "publish_at": "",
+   "caption": "월급 받아도 돈이 안 모인다면 💰\n\n저축액이 매달 왜 다른지 궁금하셨죠?\n쓰고 남은 돈을 저축하면, 그달 지출에 따라\n저축액이 매달 달라져서 그래요.\n\n저축 가능액은 이렇게 계산해요.\n실수령액 - 고정지출 - 최소 생활비 = 저축 가능액\n\n가상의 예시로 계산해 볼게요. 실수령액 250만 원이면\n① 고정지출 100만 원을 빼면 150만 원\n② 최소 생활비 100만 원을 더 빼면\n③ 저축 가능액 50만 원, 소득의 20%예요.\n\n저축액을 정했으면 월급날(또는 다음 날)로\n자동이체 날짜를 정해두면 이어가기 쉬워요.\n\n오늘 할 일: 최근 3개월 고정지출 적어보고, 내 저축 가능액 계산해보기.\n저장해 두고 자동이체 날짜부터 정해보세요.\n\n#재테크 #재테크10분 #저축액계산 #월저축액 #고정지출",
+   "comment": "출처: KB국민은행 「KB의 생각」(KBthink) '월급 받으면 얼마나 저축해야 할까? | 월 저축액 계산하는 법'(2026.11.06. 게시, 2026-12-01 확인)\nhttps://kbthink.com/savings/basics/savings-ratio.html",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "c22fa5fbcfd7",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-sidejob01-20261202": {
+   "queue_id": "ig-sidejob01-shortform",
+   "kind": "카드(피드)",
+   "publish_mode": "auto",
+   "status": "예약",
+   "publish_at": "2026-12-09T20:30+09:00",
+   "caption": "부업을 알아보다 멈췄다면, 오늘은 샘플 한 편만 목표로 잡아 보세요.\n\n숏폼 편집에 관심 있는 초보라면 종이에 세 칸을 그려요.\n① 시간  예를 들어 토요일 오전 30분\n② 기술  내 폰에 있는 영상 한 컷을 자르고 자막 한 줄 넣기\n③ 비용  이미 가진 폰과 앱의 무료 기능부터 쓰기\n\n에듀코카의 숏폼 입문 강의는 약 12분이에요. 강의 길이와 내 연습 시간은 따로 잡으세요. 이번 주에 저장한 샘플이 하나 생기면 첫 목표를 달성한 거예요.\n\n#부업시작 #숏폼편집 #초보편집 #에듀코카",
+   "comment": "출처: 에듀코카(한국콘텐츠진흥원) '숏폼 시대, 나만의 콘텐츠 기획하기 - 간단하지만 완성도 있게, 나만의 숏폼 콘텐츠', 강사 김종래(KT ENA PD), 12분 05초·초급(2026-12-01 확인, 로그인 없이 바로 재생)\nhttps://edu.kocca.kr/edu/onlineEdu/openLecture/view.do?menuNo=500085&pSeq=1348&pLectureCls=GC01",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "48f4abecc4f2",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "cards-aitip06-20261201": {
+   "queue_id": "ig-ai06-gseek",
+   "kind": "카드(피드)",
+   "publish_mode": "auto",
+   "status": "올림",
+   "publish_at": "2026-12-08T20:30+09:00",
+   "caption": "AI가 회의 메모를 요약했는데 담당자가 빠졌다면? 매번 확인할 칸부터 정해요.\n\n예를 들어 ‘수진이 금요일에 시안 전달’이라는 메모를 넣고 이렇게 요청해 보세요.\n“날짜·담당자·할 일을 표로 정리해 줘. 메모에 없는 칸은 ‘미정’으로 써 줘.”\n\n기대하는 한 줄은 ‘금요일 | 수진 | 시안 전달’이에요. 원문에 없던 담당자나 날짜가 추가됐다면 그 칸을 고치세요.\n\nGSEEK 강의 목차의 문제 분해·패턴 인식을 회의 메모에 적용한 편집부 연습 예시예요. 다음 회의 때 복사해 쓰도록 저장해 두세요.\n\n#AI노하우 #업무자동화 #회의록 #프롬프트",
+   "comment": "출처: GSEEK(경기도평생학습포털) 'AI와 일하는 법 : 컴퓨팅 사고로 업무를 재설계하다', 강사 김용담, 7차시 2시간 51분(2026-12-01 확인, 과정 소개·목차 기준)\nhttps://www.gseek.kr/course/online/digital/it-technology/ai-computational-work-design",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "56673f88c381",
+   "music": {
+    "state": "확인 못 함",
+    "note": "영상 소리를 읽지 못했어요 — 음악 적용 안 함"
+   }
+  },
+  "inpock-045-v6": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "kitty-lunchbag-v4": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "pf-20261125-7-reel-v4": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "inpock-048-v3": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "inpock-025-v4": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "inpock-008-v4": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "state": "음악 확인 필요",
+    "note": "음성·효과음만 있을 수 있어요. 오디오 존재만으로 음악 완료로 처리하지 않습니다"
+   }
+  },
+  "inpock-029-v4": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "",
+   "comment": "",
+   "editable": false,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "",
+   "music": {
+    "file": "happy-alley.mp3",
+    "title": "Happy Alley",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "video_md5": "1b89e4a6cb392477bba429937f750a39",
+    "mode": "목소리+음악(ducking)",
+    "mixed_at": "2026-11-30T17:47+09:00",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "pf-20261125-8-reel-v1": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "작은 양은 이름이 달라요 🐑\n\n새해 인형을 미리 고른다면\n이번 상품은 작은 베비치치 S 단품이에요.\n젖꼭지와 ひつじ 자수 디자인을 확인했어요.\n큰 몬치치와 세트가 아니에요.\n\n11/27 확인 화면에는\n2027년 1월 5일 도착 예정으로 표시됐어요.\n연내 수령을 전제로 고르지 마세요.\n배송 일정은 달라질 수 있고\n개별 판매자의 정품 보증은 미확인이에요.\n\n두 인형을 비교할 때 보게 저장해 주세요.\n\n프로필 인포크 129번\n\n[광고] 쿠팡파트너스\n이 포스팅은 쿠팡 파트너스 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.",
+   "comment": "선택 상품 확인: https://link.coupang.com/a/iZPOQdBs6u\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "d61787ac54b9",
+   "music": {
+    "file": "carefree.mp3",
+    "title": "Carefree",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "cute",
+     "upbeat",
+     "daily"
+    ],
+    "energy": 3,
+    "video_md5": "3741bcd5e8b1957434f4f8d6a3dc28e7",
+    "mode": "음악+자막 (내레이션 없음)",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "pf-20261125-6-reel-v1": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "겨울 실내화 고를 때 ☁️\n\n시나모롤 입체 얼굴과 파란 안감,\n뒤꿈치 밴드 형태를 살펴봤어요.\n선택한 옵션은 시나모롤 250이에요.\n\n캐릭터 실내화를 찾는 분께 비교 후보예요.\n사이즈는 상세 실측과 소재 안내를 확인해 주세요.\n직접 신어 본 후기가 아니므로\n착화감·미끄럼 방지 성능은 단정하지 않아요.\n\n겨울 실내화 비교할 때 보게 저장해 주세요.\n\n프로필 인포크 127번\n\n[광고] 쿠팡파트너스\n이 포스팅은 쿠팡 파트너스 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.",
+   "comment": "선택 상품 확인: https://link.coupang.com/a/iZPNV20UeW\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "938bb3dec3c8",
+   "music": {
+    "file": "carefree.mp3",
+    "title": "Carefree",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "cute",
+     "upbeat",
+     "daily"
+    ],
+    "energy": 3,
+    "video_md5": "5c576d9a55940f56cb9e53eb81b9d440",
+    "mode": "음악+자막 (내레이션 없음)",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "pf-20261125-5-reel-v1": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "이 키티 카메라, 장난감 아니에요 📷\n야시카 정식 헬로키티 콜라보\nDZ-100 핑크 디카예요\n\n연말 모임 사진을\n폰 말고 이걸로 찍으면\n꺼내는 순간부터 분위기가 달라요\n\n셀프 촬영, 내장 플래시 되고\n충전 단자는 USB-C예요\n\n프로필 인포크 126번\n\n#헬로키티굿즈 #디지털카메라 #야시카 #레트로디카 #연말모임\n\n[광고] 쿠팡파트너스\n이 포스팅은 쿠팡 파트너스 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.",
+   "comment": "선택 상품 확인: https://link.coupang.com/a/iXZzXjg6mW\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "6248595face0",
+   "music": {
+    "file": "carefree.mp3",
+    "title": "Carefree",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "cute",
+     "upbeat",
+     "daily"
+    ],
+    "energy": 3,
+    "video_md5": "e94360bf1d4f853c47fe9e8738fd39d1",
+    "mode": "음악+자막 (내레이션 없음)",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "pf-20261125-4-reel-v1": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "가방에 작은 TV를 단다면 📺\nTV 모양 뚜껑을 열면\n안에 산리오 친구가 들어 있어요\n\n누가 나올진 랜덤,\n열 캐릭터 중 하나예요\n겹치는 게 싫으면\n캐릭터 지정 옵션도 있어요\n\n고리에 걸면 끝이에요\n\n프로필 인포크 125번\n\n#산리오키링 #헬로키티굿즈 #블라인드박스 #가방키링 #미니소\n\n[광고] 쿠팡파트너스\n이 포스팅은 쿠팡 파트너스 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.",
+   "comment": "선택 상품 확인: https://link.coupang.com/a/iXZziFBK0a\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "e04fff5bf3d4",
+   "music": {
+    "file": "carefree.mp3",
+    "title": "Carefree",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "cute",
+     "upbeat",
+     "daily"
+    ],
+    "energy": 3,
+    "video_md5": "bbb4d2c40d2dcca9e2ac717bb24a44f6",
+    "mode": "음악+자막 (내레이션 없음)",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "pf-20261125-2-reel-v1": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "이 블록, 다 맞추면 음악이 나와요 🎶\n키티가 장미 정원에서 춤추는 오르골을\n조각조각 직접 맞추는 거예요\n\n밤에 불 끄면 달 조명이 켜지고\n음악 따라 키티가 돌아요\n\n주말 하루 느긋하게 맞추면\n그대로 장식이 돼요\n\n프로필 인포크 123번\n\n#헬로키티굿즈 #오르골 #산리오 #블록조립 #미니소\n\n[광고] 쿠팡파트너스\n이 포스팅은 쿠팡 파트너스 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.",
+   "comment": "선택 상품 확인: https://link.coupang.com/a/iXZxNhdOg0\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "f5dc0230cde2",
+   "music": {
+    "file": "carefree.mp3",
+    "title": "Carefree",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "cute",
+     "upbeat",
+     "daily"
+    ],
+    "energy": 3,
+    "video_md5": "92e424f689e0974aa5ce0ff717cd9914",
+    "mode": "음악+자막 (내레이션 없음)",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "pf-20261125-3-reel-v1": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "이 키티, 사실 서랍장이에요\n핑크 원통 안에 서랍이 층층이,\n서랍마다 키티 얼굴이 있어요\n\n손잡이는 하트랑 꽃,\n짐이 많으면 4단·5단도 있어요\n\n화장대 옆에 세우고\n서랍 당기면 끝이에요\n\n프로필 인포크 124번\n\n#헬로키티굿즈 #수납장 #화장대정리 #핑크인테리어 #산리오\n\n[광고] 쿠팡파트너스\n이 포스팅은 쿠팡 파트너스 활동의 일환으로,\n이에 따른 일정액의 수수료를 제공받습니다.",
+   "comment": "선택한 상품 확인: https://link.coupang.com/a/iXZyuP3MZ2\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "47a190238741",
+   "music": {
+    "file": "carefree.mp3",
+    "title": "Carefree",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "cute",
+     "upbeat",
+     "daily"
+    ],
+    "energy": 3,
+    "video_md5": "5ca1d2ce310ef80340e61f6af3098e58",
+    "mode": "음악+자막 (내레이션 없음)",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "inpock-059-v3": {
+   "queue_id": "rl-inpock-059-v3-20261127",
+   "kind": "릴스",
+   "publish_mode": "trial_auto",
+   "status": "실패",
+   "publish_at": "2026-11-27T20:30:00+09:00",
+   "caption": "(광고) 쿠팡 파트너스 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n인형처럼 보이는 의자 방석\n\n치이카와 일체형 의자 방석을 담았어요.\n책상 앞에 캐릭터 포인트를 주고 싶다면\n등받이와 좌판 모양을 살펴보세요.\n\n사용하는 의자의 좌판 크기와 방석 치수를 비교해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 059번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
+   "comment": "상품 정보: 프로필 인포크 059번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Carefree by Kevin MacLeod",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "217494b7ca6d",
+   "music": {
+    "state": "적용됨",
+    "title": "Carefree",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "inpock-047-v2": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n산리오 친구들이 교복을 입어요\n\n산리오 스쿨룩 인형 키링을 담았어요.\n캐릭터마다 다른 교복 디테일을 살펴보세요.\n\n크기와 캐릭터별 구성품은 선택한 옵션에서 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 047번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
+   "comment": "상품 정보: 프로필 인포크 047번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "8053a9300aac",
+   "music": {
+    "file": "carefree.mp3",
+    "title": "Carefree",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "cute",
+     "upbeat",
+     "daily"
+    ],
+    "energy": 3,
+    "video_md5": "f483d87f670fccb218f8fde5ace9c3b3",
+    "mode": "목소리+음악(ducking)",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "inpock-043-v2": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n책상 위에도 키티 얼굴\n\n헬로키티 산리오 페이스 머그컵을 담았어요.\n컵의 앞모습과 손잡이, 바닥 디테일까지\n하나씩 살펴보세요.\n\n용량과 전자레인지·식기세척기 사용 여부를 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 043번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
+   "comment": "상품 정보: 프로필 인포크 043번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Daily Beetle by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "b913b22e71b7",
+   "music": {
+    "file": "daily-beetle.mp3",
+    "title": "Daily Beetle",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Daily Beetle by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "upbeat",
+     "sale",
+     "fashion"
+    ],
+    "energy": 4,
+    "video_md5": "01ed140e4441a59228aafe05612f1529",
+    "mode": "목소리+음악(ducking)",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "inpock-041-v2": {
+   "queue_id": "rl-inpock-041-v2-20261130",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "올림",
+   "publish_at": "2026-12-01T10:00:00+09:00",
+   "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n휴대폰 위에 작은 가나디\n\n가나디 스마트폰 미니 피규어를 담았어요.\n휴대폰에 작은 포인트를 주고 싶다면\n각 디자인과 붙이는 위치를 살펴보세요.\n\n케이스 모양과 부착 가능한 면을 먼저 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 041번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
+   "comment": "상품 정보: 프로필 인포크 041번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "405b77b713d3",
+   "music": {
+    "state": "적용됨",
+    "title": "Happy Alley",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "inpock-034-v3": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n아임비타 이뮨샷, 상자 안 구성부터\n\n제품 포장과 액상·정제 구성을 담았어요.\n선물로 고를 때 선택 옵션의 구성과 제품 표시사항을 확인해 주세요.\n\n다시 비교할 때 꺼내 보게 저장해 두세요.\n구매 링크는 프로필 인포크 034번에 있어요.\n\n#아임비타 #이뮨샷 #선물기록",
+   "comment": "상품 정보: 프로필 인포크 034번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Life of Riley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "2e16dbd88fac",
+   "music": {
+    "file": "life-of-riley.mp3",
+    "title": "Life of Riley",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Life of Riley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "upbeat",
+     "daily",
+     "sale"
+    ],
+    "energy": 4,
+    "video_md5": "fcfeb51550b2c1c46dfc9d32986d8450",
+    "mode": "목소리+음악(ducking)",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "inpock-021-v2": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n붕어빵처럼 생긴 손난로\n\n부이 붕어빵 손난로 보조배터리를 담았어요.\n겨울 외출 소품으로 고를 때\n모양과 손에 쥐는 모습을 살펴보세요.\n\n사용 시간과 충전 방법, 발열 주의사항은 제품 안내를 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 021번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
+   "comment": "상품 정보: 프로필 인포크 021번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Merry Go by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "119d4fb55798",
+   "music": {
+    "file": "merry-go.mp3",
+    "title": "Merry Go",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Merry Go by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "cute",
+     "whimsical"
+    ],
+    "energy": 3,
+    "video_md5": "eadbd480e7b746b8d67c8f53e14e3a83",
+    "mode": "목소리+음악(ducking)",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "core07-reel-v6": {
+   "queue_id": "rl-core07-ig-20261126",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "올림",
+   "publish_at": "2026-11-25T18:30:00+09:00",
+   "caption": "마운자로 핵심 7편 약값 순서랑 다 더한 순서는 달라요 🧳\n\n3개월분(펜 12개)으로 맞춰\n약값·왕복·현지 지출을 다 더했어요.\n출발지는 줄마다 달라요(11/24 계산기 기준).\n현지 지출은 계산기 어림값이에요\n(당일 2만·1박 12만·2박 25만 원).\n\n약값만 놓고 보면(진료비·가는 값 제외)\n한국 889,920 · 도쿄 203,011\n후쿠오카 305,280(대마도도 같은 값으로 가정,\n섬 안 수령처는 미확인) · 칭다오·대련 196,733\n징동 363,713원이에요.\n\n한국\n· 한국에서 받기 952,590원\n  (약값 889,920 + 3개월 진료비 62,670)\n일본\n· 대마도 당일치기 410,509원(부산 출발)\n  섬 안에서 직접 받을 곳은\n  찾지 못했어요(11/22 확인)\n· 후쿠오카 항공 532,980원(부산 출발)\n· 도쿄 항공 587,711원(서울 출발·2박)\n중국(2026년 1월 보도값으로 넣은 추정치)\n· 칭다오 553,933원(서울·2박)\n· 대련 596,733원(항공은 대략치)\n  두 곳 약값은 1월 난징 병원 보도값\n· 징동 앱→호텔 수령 720,913원\n  (599위안은 온라인 약국 보도값,\n  앱 처방이 반입 요건에 드는지는\n  당국 설명이 없어요)\n\n약값만 보면 한국이 약 2.4~4.5배,\n다 더하면 1.3~2.3배로 줄어요.\n2.3배는 섬 안 수령처를 확인 못 한\n대마도 당일치기까지 넣은 값이에요.\n환율 100엔 848원 · 1위안 202.4원\n(계산기 적용값)\n\n의학적 조언이 아니고 구매 권유도 아니에요.\n\n출처는 첫 댓글에 정리했어요.\n저장해 두고 필요한 친구에게\n공유해 주세요 🤍\n\n받으러 갈 때 챙기면 편한 것은\n프로필 인포크 106~122번\n(보냉 파우치·온도계·유심·\n기내용 캐리어·서류 케이스)\n약값+가는 값 계산기는\n프로필 인포크 099번이에요\n\n#마운자로 #마운자로가격 #마운자로일본 #마운자로중국 #약값비교\n\n[광고] 쿠팡파트너스\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n[광고] 네이버 쇼핑 커넥트\n이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
+   "comment": "📌 출처: 값은 여행·직구 비용 계산기 '한눈에 보기'(2026-11-24) — 한국 약국 평균 4주분 296,640원(공개 가격비교 플랫폼 11/18 집계) × 3, 진료비 평균 20,890원 × 3 · 일본 클리닉 공식 요금표(후쿠오카 1본 3,000엔 → 4본 12,000엔, 도쿄 4펜 7,980엔) · 중국 병원 324.12위안(2026년 1월 난징 병원 보도, 4회분 · 계산기는 324위안) · 온라인 약국 599위안(같은 시기 보도값, 11월 현재가 미확인) · 왕복은 계산기 경로값(인천→칭다오 비교 사이트 집계 11/22, 다롄 대략치, 부산 출발 경로는 여행사 판매가·비교 사이트 집계) · 현지 지출 당일치기 2만·2박 25만 원 · 환율 100엔 848원 · 1위안 202.4원 · 앱 처방의 반입 요건 해당 여부는 당국 설명 없음 · 2026년 11월 24일 확인 · 구매 권유 아님\n\nMusic: Local Forecast - Elevator by Kevin MacLeod, CC BY 4.0",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "cd37e551f8cf",
+   "music": {
+    "state": "적용됨",
+    "title": "Local Forecast - Elevator",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "spao-bf-v3": {
+   "queue_id": "rl-20261123-spao-blackfriday",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "올림",
+   "publish_at": "2026-11-26T14:46:23+09:00",
+   "caption": "출근길엔 춥고 회사선 더운 사람? 🧊\n겉옷 말고 이너부터 보세요.\n\n스파오 블프가 11/23(월)~29(일)이에요.\n겉옷을 얇게 하고 이너로 버티는 쪽이\n훨씬 가벼워요.\n\n그대로 따라 입는 코디 셋\n코디 1 출근룩: 웜테크 이너+씬라이트+롱코트\n코디 2 주말룩: 웜테크 이너+시어 후드 푸퍼\n코디 3 추운 날: 이너+씬라이트+시어 푸퍼\n\n· [씬라이트] 후드 재킷\n  59,900→53,910원 (10%↓)\n· 시어 후드 푸퍼 69,900원 (22%↓)\n(11/23 기준, 값은 바뀔 수 있어요)\n품번마다 달라요. 같은 이름의 다른 품번이 있어요.\n\n장바구니 담기 전에 꺼내 보게 저장해 두고,\n추위 타는 친구한테 공유해 주세요\n\n#스파오 #경량패딩 #스파오패딩 #스파오세일 #스파오블프",
+   "comment": "값은 색·품번마다 달라서 살 때 품번을 한 번 더 확인해 주세요.\n\nMusic: Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "3bfdc0d41020",
+   "music": {
+    "state": "적용됨",
+    "title": "Monkeys Spinning Monkeys",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "inpock-022-v1": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "(광고) 쿠팡 파트너스 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n작은 가방에 작은 텀블러\n\n락앤락 데일리 포켓 텀블러를 담았어요.\n작은 용량의 텀블러를 찾는 분이라면\n손에 쥔 모습과 크기를 살펴보세요.\n\n평소 마시는 양에 맞는 용량인지 먼저 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 022번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
+   "comment": "상품 정보: 프로필 인포크 022번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "45bde55a123a",
+   "music": {
+    "file": "carefree.mp3",
+    "title": "Carefree",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "cute",
+     "upbeat",
+     "daily"
+    ],
+    "energy": 3,
+    "video_md5": "6bce5df2ddc5b703e8e403e52516cb8f",
+    "mode": "목소리+음악(ducking)",
+    "remixed_at": "2026-11-30T17:11+09:00",
+    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "inpock-037-v1": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "(광고) 올리브영 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n샴푸 기획에 키티 파우치\n\n로레알 샴푸 헬로키티 기획을 담았어요.\n욕실에서 쓰는 제품과 파우치를 함께 살펴보는 구성이에요.\n\n샴푸 용량과 파우치 증정 조건은 구매할 옵션에서 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 037번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
+   "comment": "상품 정보: 프로필 인포크 037번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "cbcbef43ec3c",
+   "music": {
+    "file": "happy-alley.mp3",
+    "title": "Happy Alley",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "cute",
+     "daily",
+     "fashion"
+    ],
+    "energy": 3,
+    "video_md5": "b2380ff08f9cbf9310efb6a03fa10341",
+    "mode": "목소리+음악(ducking)",
+    "remixed_at": "2026-11-30T17:11+09:00",
+    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "inpock-027-v1": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n샤워 뒤, 바람으로 마무리\n\n부이 바디 에어 드라이어를 소개해요.\n욕실에서 사용하는 모습과 설치할 공간을 함께 살펴보세요.\n\n설치 위치와 물기 관련 사용 주의사항은 제품 설명서를 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 027번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
+   "comment": "상품 정보: 프로필 인포크 027번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "6154127ae952",
+   "music": {
+    "file": "carefree.mp3",
+    "title": "Carefree",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Carefree by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "cute",
+     "upbeat",
+     "daily"
+    ],
+    "energy": 3,
+    "video_md5": "a6dfa99483dedffc3125852d7029ca8a",
+    "mode": "목소리+음악(ducking)",
+    "remixed_at": "2026-11-30T17:11+09:00",
+    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "inpock-014-v1": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n선물할 비타민, 구성부터\n\n뉴트리포유 듀얼+ 이뮨 멀티비타민 기획을 담았어요.\n선물 상자의 구성과 포장 형태를 살펴보세요.\n\n건강기능식품은 표시된 섭취량과 주의사항을 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 014번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
+   "comment": "상품 정보: 프로필 인포크 014번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "a38a903bd4b4",
+   "music": {
+    "file": "happy-alley.mp3",
+    "title": "Happy Alley",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "cute",
+     "daily",
+     "fashion"
+    ],
+    "energy": 3,
+    "video_md5": "e1eaf5802581a4ba9a43278693675d49",
+    "mode": "목소리+음악(ducking)",
+    "remixed_at": "2026-11-30T17:11+09:00",
+    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "inpock-013-v1": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n비타민 고를 때 라벨부터\n\n오쏘몰 비타민C 디포를 담았어요.\n제품 형태와 포장 구성을 살펴보는 영상이에요.\n\n표시된 섭취량과 주의사항을 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 013번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
+   "comment": "상품 정보: 프로필 인포크 013번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "68e38169fdd5",
+   "music": {
+    "file": "happy-alley.mp3",
+    "title": "Happy Alley",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "cute",
+     "daily",
+     "fashion"
+    ],
+    "energy": 3,
+    "video_md5": "60261ee5c2d050ce4d76d5338828087f",
+    "mode": "목소리+음악(ducking)",
+    "remixed_at": "2026-11-30T17:11+09:00",
+    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  },
+  "inpock-042-v1": {
+   "queue_id": "rl-inpock-042-v1-20261201",
+   "kind": "릴스",
+   "publish_mode": "auto",
+   "status": "올림",
+   "publish_at": "2026-12-01T15:30:00+09:00",
+   "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n병아리 손난로가 둘로\n\n데이로 삐약이 듀얼 손난로를 담았어요.\n두 손에 나눠 쥐는 모습을 살펴보세요.\n\n충전 방법과 사용 시간, 발열 주의사항을 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 042번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
+   "comment": "상품 정보: 프로필 인포크 042번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Merry Go by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "큐 연결됨",
+   "ch": "6187148373e2",
+   "music": {
+    "state": "적용됨",
+    "title": "Merry Go",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "note": "큐에 등록된 곡이 영상에 섞여 있어요"
+   }
+  },
+  "inpock-046-v1": {
+   "queue_id": "",
+   "kind": "릴스",
+   "publish_mode": "direct",
+   "status": "",
+   "publish_at": "",
+   "caption": "(광고) 카카오 선물하기 제휴 활동으로 구매 시 수수료를 받을 수 있어요.\n\n키링 뒤에도 작은 디테일\n\n산리오 룰루랄라 인형 키링을 담았어요.\n앞모습뿐 아니라 뒤쪽 디테일까지\n살펴보고 취향에 맞는 캐릭터를 골라보세요.\n\n영상에 나온 캐릭터와 실제 선택 옵션이 같은지 확인해 주세요.\n다시 비교할 때 꺼내 보게 저장해 두세요.\n\n구매 링크는 프로필 인포크 046번에 있어요.\n\n#소품 #생활용품 #쇼핑기록",
+   "comment": "상품 정보: 프로필 인포크 046번의 해당 상품 상세 안내를 확인해 주세요.\n\nMusic: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+   "editable": true,
+   "copy_status": "검수 초안 · 예약 전",
+   "ch": "5045b9643a47",
+   "music": {
+    "file": "happy-alley.mp3",
+    "title": "Happy Alley",
+    "artist": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "credit": "Music: Happy Alley by Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "moods": [
+     "cute",
+     "daily",
+     "fashion"
+    ],
+    "energy": 3,
+    "video_md5": "811d8e5cb7280f000fd3e9241345ba99",
+    "mode": "목소리+음악(ducking)",
+    "remixed_at": "2026-11-30T17:11+09:00",
+    "remix_reason": "희야 '음악 안 들어가있어' → BGM_UNDER 11→3, ducking 3→1.3 으로 다시 섞음",
+    "state": "적용됨",
+    "note": "검수 영상에 음악 믹싱 완료 · 원본 영상 지문 일치"
+   }
+  }
+ },
+ "reservations": [
+  {
+   "at": "2026-12-09T12:30+09:00",
+   "title": "연말정산 실전 3편 릴스 · D판 화면 따라가기",
+   "kind": "릴스",
+   "status": "올림",
+   "auto": true,
+   "approved": true,
+   "type": "올림",
+   "post_id": "18149820016589581"
+  },
+  {
+   "at": "2026-12-09T15:30+09:00",
+   "title": "연말정산 실전 5편 · 청약통장 소득공제",
+   "kind": "카드(피드)",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-09T18:30+09:00",
+   "title": "재테크 10분 1편 릴스",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-09T20:30+09:00",
+   "title": "부업 시작 1편 · 숏폼 샘플 한 편 만들기",
+   "kind": "카드(피드)",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-10T10:00+09:00",
+   "title": "연말정산 실전 6편 · 신용카드 소득공제 계산",
+   "kind": "카드(피드)",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-10T12:30+09:00",
+   "title": "연말정산 실전 7편 · 중소기업 취업자 감면 신청",
+   "kind": "카드(피드)",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-10T12:30+09:00",
+   "title": "연말정산 실전 4편 릴스 · D판 화면 따라가기",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-10T16:30+09:00",
+   "title": "연말정산 실전 5편 릴스 · D판 화면 따라가기",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-10T18:30+09:00",
+   "title": "마운자로 핵심 9편 카드뉴스 · 중국 퀵펜 6개 (12/10 18:30)",
+   "kind": "카드(피드)",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-10T18:40+09:00",
+   "title": "마운자로 핵심 9편 릴스 · 중국 퀵펜 6개 (12/10 18:40)",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-10T20:30+09:00",
+   "title": "연말정산 14탄 · 중소기업 취업자 소득세 감면",
+   "kind": "카드(피드)",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-10T20:40+09:00",
+   "title": "연말정산 14탄 릴스 · 중소기업 취업자 소득세 감면",
+   "kind": "릴스",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-10T21:30+09:00",
+   "title": "한교동 스탠드",
+   "kind": "릴스",
+   "status": "보류",
+   "auto": false,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-11T10:00+09:00",
+   "title": "연말정산 실전 8편 · 근로소득·자녀 세액공제",
+   "kind": "카드(피드)",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-11T12:30+09:00",
+   "title": "연말정산 실전 9편 · 연금저축·IRP 세액공제",
+   "kind": "카드(피드)",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-11T12:30+09:00",
+   "title": "연말정산 실전 6편 릴스 · D판 화면 따라가기",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-11T16:30+09:00",
+   "title": "연말정산 실전 7편 릴스 · D판 화면 따라가기",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-11T18:30+09:00",
+   "title": "마운자로 핵심 10편 카드뉴스 · 일본 클리닉 12월 변경 (12/11 ",
+   "kind": "카드(피드)",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-11T18:40+09:00",
+   "title": "마운자로 핵심 10편 릴스 · 일본 클리닉 12월 변경 (12/11 18",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-11T20:30+09:00",
+   "title": "연말정산 15탄 · 연금저축·IRP 세액공제",
+   "kind": "카드(피드)",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-11T20:40+09:00",
+   "title": "연말정산 15탄 릴스 · 연금저축·IRP",
+   "kind": "릴스",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-11T21:30+09:00",
+   "title": "쿠로미 TV 무드등 v3",
+   "kind": "릴스",
+   "status": "보류",
+   "auto": false,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-12T10:00+09:00",
+   "title": "연말정산 실전 10편 · ISA와 연금계좌 전환",
+   "kind": "카드(피드)",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-12T12:30+09:00",
+   "title": "연말정산 실전 11편 · 보장성보험료 세액공제",
+   "kind": "카드(피드)",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-12T12:30+09:00",
+   "title": "연말정산 실전 8편 릴스 · D판 화면 따라가기",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-12T16:30+09:00",
+   "title": "연말정산 실전 9편 릴스 · D판 화면 따라가기",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-12T20:30+09:00",
+   "title": "연말정산 17탄 · 의료비 세액공제",
+   "kind": "카드(피드)",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-12T20:40+09:00",
+   "title": "연말정산 17탄 릴스 · 의료비 세액공제",
+   "kind": "릴스",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-13T10:00+09:00",
+   "title": "연말정산 실전 12편 · 의료비 세액공제",
+   "kind": "카드(피드)",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-13T12:30+09:00",
+   "title": "연말정산 실전 13편 · 교육비 세액공제",
+   "kind": "카드(피드)",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-13T12:30+09:00",
+   "title": "연말정산 실전 10편 릴스 · D판 화면 따라가기",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-13T16:30+09:00",
+   "title": "연말정산 실전 11편 릴스 · D판 화면 따라가기",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-13T20:30+09:00",
+   "title": "연말정산 18탄 · 교육비 세액공제",
+   "kind": "카드(피드)",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-13T20:40+09:00",
+   "title": "연말정산 18탄 릴스 · 교육비 세액공제",
+   "kind": "릴스",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-14T10:00+09:00",
+   "title": "연말정산 실전 14편 · 기부금 세액공제",
+   "kind": "카드(피드)",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-14T12:30+09:00",
+   "title": "연말정산 실전 15편 · 월세 세액공제",
+   "kind": "카드(피드)",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-14T12:30+09:00",
+   "title": "연말정산 실전 12편 릴스 · D판 화면 따라가기",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-14T16:30+09:00",
+   "title": "연말정산 실전 13편 릴스 · D판 화면 따라가기",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-14T20:30+09:00",
+   "title": "연말정산 19탄 · 기부금 세액공제",
+   "kind": "카드(피드)",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-14T20:40+09:00",
+   "title": "연말정산 19탄 릴스 · 기부금 세액공제",
+   "kind": "릴스",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-15T10:00+09:00",
+   "title": "연말정산 실전 16편 · 혼인·표준세액공제",
+   "kind": "카드(피드)",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-15T12:30+09:00",
+   "title": "연말정산 실전 17편 · 맞벌이 공제·서류 3묶음",
+   "kind": "카드(피드)",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-15T12:30+09:00",
+   "title": "연말정산 실전 14편 릴스 · D판 화면 따라가기",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-15T16:30+09:00",
+   "title": "연말정산 실전 15편 릴스 · D판 화면 따라가기",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-15T20:30+09:00",
+   "title": "연말정산 20탄 · 월세 공제 서류 3장",
+   "kind": "카드(피드)",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-15T20:40+09:00",
+   "title": "연말정산 20탄 릴스 · 월세 공제 서류",
+   "kind": "릴스",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-16T12:30+09:00",
+   "title": "연말정산 실전 18편 · 최종 점검(결정세액·경정청구)",
+   "kind": "카드(피드)",
+   "status": "보류",
+   "auto": true,
+   "approved": true,
+   "type": "보류",
+   "post_id": ""
+  },
+  {
+   "at": "2026-12-16T12:30+09:00",
+   "title": "연말정산 실전 16편 릴스 · D판 화면 따라가기",
+   "kind": "릴스",
+   "status": "예약",
+   "auto": true,
+   "approved": true,
+   "type": "예약",
+   "post_id": ""
+  }
+ ]
 }
