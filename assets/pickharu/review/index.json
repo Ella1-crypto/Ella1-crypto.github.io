@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "codex30-solo-trip-reel-1209",
+   "title": "#30 ② 혼자 연말여행 릴스 34초 (시안·게시 X·음악 Oceanside)",
+   "kind": "video",
+   "video": "codex30-solo-trip-reel-1209/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "",
+   "created": "2026-12-09T15:35:47+09:00",
+   "v": 1796798147
+  },
+  {
    "id": "codex30-solo-trip-cards-1209",
    "title": "#30 ② 차 없이 혼자 연말여행 4곳 카드 5장 (시안·게시 X)",
    "kind": "cards",
@@ -6270,5 +6281,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T15:35:43+09:00"
+ "updated": "2026-12-09T15:35:47+09:00"
 }
