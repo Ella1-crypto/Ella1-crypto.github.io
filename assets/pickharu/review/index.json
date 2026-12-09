@@ -1,6 +1,23 @@
 {
  "items": [
   {
+   "id": "aland-esther-cards-1209",
+   "title": "ALAND 에스더버니×마이멜로디·쿠로미 캐러셀 6장 (시안·게시 X)",
+   "kind": "cards",
+   "images": [
+    "aland-esther-cards-1209/01.png",
+    "aland-esther-cards-1209/02.png",
+    "aland-esther-cards-1209/03.png",
+    "aland-esther-cards-1209/04.png",
+    "aland-esther-cards-1209/05.png",
+    "aland-esther-cards-1209/06.png"
+   ],
+   "state": "검수 중",
+   "changes": "",
+   "created": "2026-12-09T15:24:25+09:00",
+   "v": 1796797465
+  },
+  {
    "id": "mj-core10-hl-cards-1208",
    "title": "마운자로 핵심 10편 카드 · 형광펜 판",
    "kind": "cards",
@@ -6226,5 +6243,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-08T22:40:53+09:00"
+ "updated": "2026-12-09T15:24:25+09:00"
 }
