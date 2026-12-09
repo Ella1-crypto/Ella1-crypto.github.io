@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "id": "codex30-miles-cards-1209",
+   "title": "#30 ① 대한항공 마일 카드 5장 (재테크 10분 특별편·시안·게시 X)",
+   "kind": "cards",
+   "images": [
+    "codex30-miles-cards-1209/01.png",
+    "codex30-miles-cards-1209/02.png",
+    "codex30-miles-cards-1209/03.png",
+    "codex30-miles-cards-1209/04.png",
+    "codex30-miles-cards-1209/05.png"
+   ],
+   "state": "검수 중",
+   "changes": "",
+   "created": "2026-12-09T15:36:19+09:00",
+   "v": 1796798179
+  },
+  {
    "id": "codex30-the8-coat-reel-1209",
    "title": "#30 ③ 코트+트레이닝 릴스 34초 (시안·게시 X·음악 Slow It Down)",
    "kind": "video",
@@ -6308,5 +6324,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T15:36:00+09:00"
+ "updated": "2026-12-09T15:36:19+09:00"
 }
