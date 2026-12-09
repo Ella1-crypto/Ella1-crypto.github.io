@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "fashion-muffler-pin18-cards-1209",
+   "title": "[패션 #59] 머플러 판 11장 모아보기 (Codex 제작판, 08·10 글씨 지움)",
+   "kind": "cards",
+   "images": [
+    "fashion-muffler-pin18-cards-1209/01.png",
+    "fashion-muffler-pin18-cards-1209/02.png",
+    "fashion-muffler-pin18-cards-1209/03.png",
+    "fashion-muffler-pin18-cards-1209/04.png",
+    "fashion-muffler-pin18-cards-1209/05.png",
+    "fashion-muffler-pin18-cards-1209/06.png",
+    "fashion-muffler-pin18-cards-1209/07.png",
+    "fashion-muffler-pin18-cards-1209/08.png",
+    "fashion-muffler-pin18-cards-1209/09.png",
+    "fashion-muffler-pin18-cards-1209/10.png",
+    "fashion-muffler-pin18-cards-1209/11.png"
+   ],
+   "state": "검수 중",
+   "changes": "",
+   "created": "2026-12-09T17:00:28+09:00",
+   "v": 1796803228
+  },
+  {
    "id": "fashion-muffler-pin18-1209",
    "title": "[패션 #59] 캐시미어 머플러 — Codex 판 11장 릴스 19.7초 (검수본·예약 X · 메타 곡 Dream Logic)",
    "kind": "video",
@@ -6460,5 +6482,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T17:00:16+09:00"
+ "updated": "2026-12-09T17:00:28+09:00"
 }
