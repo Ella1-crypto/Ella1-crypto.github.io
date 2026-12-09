@@ -3578,22 +3578,23 @@
  {
   "id": "rl-kakao-hangyodon-stand",
   "label": "한교동 스탠드",
-  "publish_at": "2026-11-26T12:30+09:00",
+  "publish_at": "2026-12-10T21:30+09:00",
   "caption": "폰 세우는 곳에 한교동이 있다면 🐟\n\n산리오 휴대폰 거치대예요.\n키티·한교동·포차코 중에 고를 수 있고\n책상에도 침대 옆에도 두기 좋아요.\n숨은 디테일은\n포차코 받침에 별이 콕콕 박혀 있어요.\n\n직장 동료 선물로도 부담 없고\n카톡으로 보내면 끝이에요.\n📍 프로필 인포크 091번에 있어요\n\n책상 꾸밀 때 꺼내 보게 저장해 두고 🐟\n책상 꾸미기 좋아하는 친구한테 공유해 주세요\n\n#휴대폰거치대 #산리오 #한교동 #카카오선물하기 #책상꾸미기\n\n[광고] 카카오 선물하기\n이 포스팅은 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공 받습니다.",
   "video": "assets/pickharu/ig/rl-kakao-hangyodon-stand/reel.mp4",
   "share_to_feed": false,
-  "status": "보류",
+  "status": "예약",
+  "approved_by": "희야 2026-12-09(통합센터 채팅): 「어 내가 에스더버니 진행안하는 대신 이걸로 해달라고 했어」 (보류 릴스 한교동 스탠드·쿠로미 TV를 에스더버니 대신 올리기 · 통합센터 지시: 한교동 12/10 21:30 · 쿠로미 TV 12/11 21:30, 메타 곡 섞어 auto)",
   "page": "assets/pickharu/ig/rl-kakao-hangyodon-stand/index.html",
   "note": "릴스는 사용자가 음악을 골라 직접 올림 — 발행기는 올리지 않음 · 11/20 텔레그램 검수 확정(hangyodon-v2) · 음악 11/23 고름(music-guide 11/9: 캐릭터 굿즈 1순위 = @odang.pick 우사기 192.1만 사용곡, 대안 = @long_2_salim 11월 크리스마스 전환곡). 훅B·캡션 v3는 검수 화면 hangyodon-v3-hookB에서 결정 대기",
   "bgm": {
-   "file": "jingle-bells.mp3",
-   "title": "Jingle Bells",
-   "artist": "Kevin MacLeod",
-   "license": "CC BY 4.0"
+   "file": "golden-flowers-bloom.mp3",
+   "title": "Golden Flowers",
+   "artist": "Bloom",
+   "license": "Meta Sound Collection"
   },
-  "comment": "책상에 하나만 둔다면? 🐟 한교동 vs 🐰 키티\n댓글로 골라 주세요.\n\nMusic: Jingle Bells by Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "comment": "책상에 하나만 둔다면? 🐟 한교동 vs 🐰 키티\n댓글로 골라 주세요.",
   "auto": true,
-  "memo": "⏸ 보류(희야 11/25 23:4x \"보류\"): auto true인데 approved_by 없음 → 희야 확정 전 게시 금지 · 12/9 Codex #39 첫 댓글 질문 반영(보류 유지, 승인 아님)"
+  "memo": "12/9 희야 확정으로 보류 해제(에스더버니 대신). 첫 댓글 = Codex #39 질문 + 음악 크레딧. 음악은 메타 사운드 컬렉션 곡으로 reel_music.py apply. (이전 보류 기록: auto true·approved_by 없음으로 11/25 보류) · 🎵 음악 넣어 자동 게시: Golden Flowers"
  },
  {
   "id": "rl-20261123-nb-blackfriday",
@@ -3677,11 +3678,12 @@
  },
  {
   "id": "rl-kakao-096-kuromi-tv",
-  "publish_at": "2026-11-27T12:30+09:00",
+  "publish_at": "2026-12-11T21:30+09:00",
   "caption": "자기 전 불 끄면 TV 속에 쿠로미가 켜져요 📺\n\n큰 불 끄고 누우면 침대맡이 깜깜하죠.\n그 자리에 두는 산리오 TV 무드등이에요.\n버튼을 꾹 누르면 화면 속에 불이 들어와요.\n\n생각보다 작을까 봐 고민되시죠?\n8×11cm, 손바닥만 한 크기라\n침대맡이나 책상 구석에 딱 들어가요.\n\n마이멜로디·쿠로미·시나모롤 중에 고르고\nTV마다 화면 속 배경이 달라요.\n\n무료배송에 카톡으로 보내면 끝이라\n주소 몰라도 연말 선물로 보내기 편해요.\n\n캐릭터별 TV 배경 사진은 상세에 다 있어요\n📍 프로필 인포크 096번에 있어요\n\n선물 고를 때 꺼내 보게 저장해 두세요\n방 꾸미기 좋아하는 친구한테 공유해 주세요\n\n#무드등 #산리오 #쿠로미 #카카오선물하기 #연말선물\n\n[광고] 카카오 선물하기\n이 포스팅은 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공 받습니다.",
   "video": "assets/pickharu/ig/rl-kakao-096-kuromi-tv/reel.mp4",
   "share_to_feed": false,
-  "status": "보류",
+  "status": "예약",
+  "approved_by": "희야 2026-12-09(통합센터 채팅): 「어 내가 에스더버니 진행안하는 대신 이걸로 해달라고 했어」 (보류 릴스 한교동 스탠드·쿠로미 TV를 에스더버니 대신 올리기 · 통합센터 지시: 한교동 12/10 21:30 · 쿠로미 TV 12/11 21:30, 메타 곡 섞어 auto)",
   "page": "assets/pickharu/ig/rl-kakao-096-kuromi-tv/index.html",
   "label": "쿠로미 TV 무드등 v3",
   "note": "릴스는 사용자가 음악을 골라 직접 올림 — 발행기는 올리지 않음 · 11/23 12:27 텔레그램 검수 확정(kuromi-tv-v3). 캡션의 배경 3종 줄은 상세 사진과 안 맞을 수 있어 뺌. 음악 = 시나모롤 무드등과 같은 결(music-guide 11/9)",
@@ -3693,7 +3695,7 @@
   },
   "comment": "침대맡에 켜 둔다면? 💜 쿠로미 vs ☁️ 시나모롤\n댓글로 골라 주세요.\n\nMusic: Merry Go by Kevin MacLeod (incompetech.com), CC BY 4.0",
   "auto": true,
-  "memo": "⏸ 보류(총괄 11/25 23:4x): auto true인데 approved_by 없음 · 검수 확정 kuromi-tv-v3는 \"11/27 12:30 직접 게시\" 기준 → 희야 확정 전 게시 금지 · 12/9 Codex #39 첫 댓글 질문 반영(보류 유지, 승인 아님)"
+  "memo": "12/9 희야 확정으로 보류 해제(에스더버니 대신). 첫 댓글 = Codex #39 질문 + 음악 크레딧. 음악은 메타 사운드 컬렉션 곡으로 reel_music.py apply. (이전 보류 기록: auto true·approved_by 없음으로 11/25 보류)"
  },
  {
   "id": "rl-inpock-031-red-potion",
