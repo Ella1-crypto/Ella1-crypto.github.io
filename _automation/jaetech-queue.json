@@ -3076,7 +3076,7 @@
   "publish_at": "2026-12-09T16:30+09:00",
   "text": "오후 반차 낸 날,\n9시 출근이면 1시 퇴근 될까? ⏰\n\n12월 10일부터 생기는 선택지가 있어\n어떤 날 되는지 아래에 정리했어 👇\n\n그날 일할 시간이 딱 4시간이면\n본인이 휴게시간을 쓰지 않겠다고\n요청할 수 있어\n\n회사가 요청에 따라\n휴게를 따로 주지 않으면 1시에 마쳐\n요청이 없으면\n근무 중 30분 이상 쉬는 게 원칙이야\n\n이런 선택지가 생긴다는 것만 알아 둬\n반차 신청 방법이나\n안전을 위한 휴게 운영은 회사마다 달라\n다음 반차 땐 우리 회사 근태 공지도\n한 번 확인해 봐 🤍\n\n스치니들은 반차 날 쉬는 시간 챙겨?",
   "reply": "출처: 고용노동부 안내와 적용 사례\nhttps://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20261200141\n\n적용 방식은 회사 근태 공지에서 한 번 더 확인해 줘",
-  "status": "예약",
+  "status": "올림",
   "kind": "정보",
   "image_url": "",
   "channel": "threads-heeya",
@@ -3101,7 +3101,10 @@
    "approval_quote": "어떻게 쓰라는 지침이 있었잖아 그거 확인해서 업데이트하고 그렇게 올리라고 해 세션에",
    "reviewed_content_hash": "749219bb6e0b8b316fdd2d8b53e7b347a63399b871d2bbfef4da9b33365d4e7a"
   },
-  "approved_content_hash": "749219bb6e0b8b316fdd2d8b53e7b347a63399b871d2bbfef4da9b33365d4e7a"
+  "approved_content_hash": "749219bb6e0b8b316fdd2d8b53e7b347a63399b871d2bbfef4da9b33365d4e7a",
+  "post_id": "18023721962739007",
+  "published_at": "2026-12-09T16:30+09:00",
+  "reply_id": "18144110755712126"
  },
  {
   "id": "ai-20261210-arena-model-compare",
