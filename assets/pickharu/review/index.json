@@ -1,6 +1,23 @@
 {
  "items": [
   {
+   "id": "fashion-earmuff-pin18-cards-1209",
+   "title": "패션 귀마개 판 6장 v3",
+   "kind": "cards",
+   "images": [
+    "fashion-earmuff-pin18-cards-1209/01.png",
+    "fashion-earmuff-pin18-cards-1209/02.png",
+    "fashion-earmuff-pin18-cards-1209/03.png",
+    "fashion-earmuff-pin18-cards-1209/04.png",
+    "fashion-earmuff-pin18-cards-1209/05.png",
+    "fashion-earmuff-pin18-cards-1209/06.png"
+   ],
+   "state": "검수 중",
+   "changes": "",
+   "created": "2026-12-09T18:30:54+09:00",
+   "v": 1796808654
+  },
+  {
    "id": "fashion-earmuff-pin18-1209",
    "title": "패션 귀마개 릴스 v3 (블로그 p1~p6 한 장씩)",
    "kind": "video",
@@ -54,23 +71,6 @@
    "changes": "v2: 블로그 글 사진 + 지마켓산스 Bold 외곽선(희야 12/9 ③), 글씨 1.6~2배, 없는 글자 0",
    "created": "2026-12-09T18:26:32+09:00",
    "v": 1796808392
-  },
-  {
-   "id": "fashion-earmuff-pin18-cards-1209",
-   "title": "패션 귀마개 판 6장 v2",
-   "kind": "cards",
-   "images": [
-    "fashion-earmuff-pin18-cards-1209/01.png",
-    "fashion-earmuff-pin18-cards-1209/02.png",
-    "fashion-earmuff-pin18-cards-1209/03.png",
-    "fashion-earmuff-pin18-cards-1209/04.png",
-    "fashion-earmuff-pin18-cards-1209/05.png",
-    "fashion-earmuff-pin18-cards-1209/06.png"
-   ],
-   "state": "검수 중",
-   "changes": "",
-   "created": "2026-12-09T18:26:26+09:00",
-   "v": 1796808386
   },
   {
    "id": "seveneleven-hellokitty-xmas-1209",
@@ -6482,5 +6482,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T18:30:41+09:00"
+ "updated": "2026-12-09T18:30:54+09:00"
 }
