@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "fashion-maryjane-pin18-1209",
+   "title": "패션 메리제인 릴스 v2 (블로그 사진)",
+   "kind": "video",
+   "video": "fashion-maryjane-pin18-1209/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "v2: 블로그 글 사진 + 지마켓산스 Bold 외곽선(희야 12/9 ③), 글씨 1.6~2배, 없는 글자 0",
+   "created": "2026-12-09T18:26:52+09:00",
+   "v": 1796808412
+  },
+  {
    "id": "fashion-muffler-pin18-cards-1209",
    "title": "패션 머플러 판 11장 v2",
    "kind": "cards",
@@ -60,17 +71,6 @@
    "changes": "v2: 블로그 글 사진 + 지마켓산스 Bold 외곽선(희야 12/9 ③), 글씨 1.6~2배, 없는 글자 0",
    "created": "2026-12-09T18:26:12+09:00",
    "v": 1796808372
-  },
-  {
-   "id": "fashion-maryjane-pin18-1209",
-   "title": "[패션 #59] 메리제인 — 단일 판 7초 (검수본·예약 X · 메타 곡 Morning Echoes)",
-   "kind": "video",
-   "video": "fashion-maryjane-pin18-1209/reel.mp4",
-   "fps": 30,
-   "state": "검수 중",
-   "changes": "단일 판, 판 전체 느린 줌 4%(레이어 분리 없음). 기존 fashion-maryjane-1208 보존",
-   "created": "2026-12-09T16:59:45+09:00",
-   "v": 1796803185
   },
   {
    "id": "seveneleven-hellokitty-xmas-1209",
@@ -6482,5 +6482,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T18:26:45+09:00"
+ "updated": "2026-12-09T18:26:52+09:00"
 }
