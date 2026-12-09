@@ -4958,7 +4958,7 @@
    "assets/pickharu/ig/ig-sidejob01-shortform/04.jpg",
    "assets/pickharu/ig/ig-sidejob01-shortform/05.jpg"
   ],
-  "status": "올리는 중",
+  "status": "올림",
   "story_image": "assets/pickharu/ig/ig-sidejob01-shortform/story.jpg",
   "comment": "출처: 에듀코카(한국콘텐츠진흥원) '숏폼 시대, 나만의 콘텐츠 기획하기 - 간단하지만 완성도 있게, 나만의 숏폼 콘텐츠', 강사 김종래(KT ENA PD), 12분 05초·초급(2026-12-01 확인, 로그인 없이 바로 재생)\nhttps://edu.kocca.kr/edu/onlineEdu/openLecture/view.do?menuNo=500085&pSeq=1348&pLectureCls=GC01",
   "label": "부업 시작 1편 · 숏폼 샘플 한 편 만들기",
@@ -4970,7 +4970,11 @@
   "approval_source": "대화에서 카드뉴스를 교정 후 운영기획에 따라 순차 등록하도록 승인",
   "editorial_slot": "2026-12-09-base",
   "topic_key": "common-2026w2-3",
-  "purpose": "acquisition"
+  "purpose": "acquisition",
+  "post_id": "17916921480474223",
+  "published_at": "2026-12-09T20:30+09:00",
+  "comment_id": "18024445148732558",
+  "story_id": "18115381613143712"
  },
  {
   "id": "ig-jaetech01-savings",
