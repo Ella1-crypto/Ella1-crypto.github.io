@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "fashion-maryjane-1208",
+   "title": "패션 01 뽀글이 메리제인 22초 (핀터레스트 코디 사진 훅, 12/9 교체)",
+   "kind": "video",
+   "video": "fashion-maryjane-1208/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "훅·팁 장면을 핀터레스트 일반인 코디 사진으로, 상품컷 3장 유지, 캡션에 레퍼런스 줄",
+   "created": "2026-12-09T16:08:59+09:00",
+   "v": 1796800139
+  },
+  {
    "id": "kakao-kuromi-tv-final-1211",
    "title": "쿠로미 TV 무드등 릴스 — 12/11 21:30 자동 게시 예약 (메타 곡 Sugarplum Dancefloor, 희야 12/9 확정)",
    "kind": "video",
@@ -186,17 +197,6 @@
    "changes": "11탄 판→형광펜 핵심편 판으로 교체, Hopeful Road 섞음",
    "created": "2026-12-08T22:40:30+09:00",
    "v": 1796737230
-  },
-  {
-   "id": "fashion-maryjane-1208",
-   "title": "W컨셉 뽀글이 메리제인 릴스(폴라로이드)",
-   "kind": "video",
-   "video": "fashion-maryjane-1208/reel.mp4",
-   "fps": 30,
-   "state": "검수 중",
-   "changes": "12/8 첫 판 · 예약 X · 인포크 번호 대기",
-   "created": "2026-12-08T22:34:04+09:00",
-   "v": 1796736844
   },
   {
    "id": "fashion-muffler-1208",
@@ -6359,5 +6359,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T16:08:10+09:00"
+ "updated": "2026-12-09T16:08:59+09:00"
 }
