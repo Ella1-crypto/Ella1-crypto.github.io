@@ -3546,5 +3546,38 @@
    "reviewed_content_hash": "9973db9fd03d68fddee34805e1798a2fa302148643e0c6ce67b11817cdec1cb5"
   },
   "approved_content_hash": "9973db9fd03d68fddee34805e1798a2fa302148643e0c6ce67b11817cdec1cb5"
+ },
+ {
+  "id": "jt-20261210-real-wage",
+  "publish_at": "2026-12-10T18:30+09:00",
+  "text": "월급은 올랐는데\n왜 살 수 있는 건 줄었을까? 🛒\n\n월급이 오른 것보다\n물건값이 더 오르면 그래\n숫자로 보면 바로 보여 👇\n\n예) 숫자는 편집 가정이야\n· 월급 300만 → 315만 (+5%)\n· 장바구니 10만 → 10.6만 (+6%)\n월급으로 담는 장바구니\n30개 → 약 29.7개\n살 수 있는 양이 약 0.9% 줄어\n\n사실\n한국은행 9월 보고서에 실린\n고용노동부 통계를 보면\n올해 2분기, 작년 같은 분기보다\n명목임금 +2.1%, 실질임금 −0.8%\n(상용근로자 1인 이상 사업체 기준)\n\n나와의 관계\n실질임금은 월급을 물가로 나눈 값\n내 월급 인상률과 내가 자주 사는 것\n값 오른 걸 나란히 놔 보면 돼\n\n다음 행동\n① 작년 이맘때 카드 내역에서\n자주 산 것 3개 고르기\n② 지금 값과 비교해 몇 % 올랐는지\n③ 월급 인상률보다 높은 것부터\n바꿀 방법 찾기\n\n스치니들 장바구니는 얼마나 올랐어?",
+  "reply": "한국은행 통화신용정책보고서\n(2026년 9월, 12/9 확인)\nhttps://www.bok.or.kr/portal/bbs/B0000156/view.do?menuNo=200754&nttId=11064613\n· 표 Ⅰ-7 명목·실질임금 상승률\n(2026년 2분기, 전년동기대비 · 자료: 고용노동부)\n\n알아 둘 것\n· 예시 숫자는 계산용 가정이야\n· 통계는 상용근로자 1인 이상\n사업체 평균이라 내 상황과 달라\n· 실질임금 = 명목임금 ÷ 소비자물가지수",
+  "status": "예약",
+  "kind": "정보",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20261210-real-wage.png",
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "source": "10분 재테크 번외 · Codex #43 실질임금(EBS 영상 질문만 빌림)",
+  "series_category": "10분 재테크",
+  "topic_key": "jaetech-real-wage-purchasing-power",
+  "purpose": "유입",
+  "sources": [
+   "https://www.bok.or.kr/portal/bbs/B0000156/view.do?menuNo=200754&nttId=11064613"
+  ],
+  "source_checked_at": "2026-12-09",
+  "note": "10 세션 초안 v2(/Users/jebbi/sns/jaetech-routine/content/threads/codex30-20261209/real-wage_v2.*, FACTS.md ④). 표 Ⅰ-7 PDF 25쪽 통합센터·03 직접 확인. 12/10 기존 4자리(09:30·13:00·16:30·20:30) 사이 빈 시각 18:30.",
+  "approved_by": "희야 2026-12-09 16:59 (질문: dailyfit 실질임금 스레드 12/17 정기 자리 vs 내일 빈 자리) 「내일 빈 자리」 (통합센터 (4) 채팅, v2 카드 확인 뒤)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid 6da3b788-e059-4b6f-b12d-37191ceaf282",
+  "approved_at": "2026-12-09T16:59:15+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261210-real-wage",
+   "at": "2026-12-09T16:59:15+09:00",
+   "via": "chat",
+   "source_message_id": "6da3b788-e059-4b6f-b12d-37191ceaf282",
+   "approval_quote": "(질문: dailyfit 실질임금 스레드 12/17 정기 자리 vs 내일 빈 자리) 「내일 빈 자리」",
+   "reviewed_content_hash": "40b0714e06e98bb503df5949daebf4c1943734e52f0e59403de46d8b244c7f3a"
+  },
+  "approved_content_hash": "40b0714e06e98bb503df5949daebf4c1943734e52f0e59403de46d8b244c7f3a"
  }
 ]
