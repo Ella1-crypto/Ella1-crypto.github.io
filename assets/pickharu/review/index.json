@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "codex30-miles-reel-1209",
+   "title": "#30 ① 대한항공 마일 릴스 27초 (시안·게시 X·음악 Level)",
+   "kind": "video",
+   "video": "codex30-miles-reel-1209/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "",
+   "created": "2026-12-09T15:36:21+09:00",
+   "v": 1796798181
+  },
+  {
    "id": "codex30-miles-cards-1209",
    "title": "#30 ① 대한항공 마일 카드 5장 (재테크 10분 특별편·시안·게시 X)",
    "kind": "cards",
@@ -6324,5 +6335,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T15:36:19+09:00"
+ "updated": "2026-12-09T15:36:21+09:00"
 }
