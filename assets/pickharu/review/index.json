@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "kakao-kuromi-tv-final-1211",
+   "title": "쿠로미 TV 무드등 릴스 — 12/11 21:30 자동 게시 예약 (메타 곡 Sugarplum Dancefloor, 희야 12/9 확정)",
+   "kind": "video",
+   "video": "kakao-kuromi-tv-final-1211/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "에스더버니 대신. 첫 댓글 질문 「침대맡에 켜 둔다면? 💜 쿠로미 vs ☁️ 시나모롤」, 음악 메타 사운드 컬렉션",
+   "created": "2026-12-09T16:08:10+09:00",
+   "v": 1796800090
+  },
+  {
    "id": "kakao-hangyodon-final-1210",
    "title": "한교동 스탠드 릴스 — 12/10 21:30 자동 게시 예약 (메타 곡 Golden Flowers, 희야 12/9 확정)",
    "kind": "video",
@@ -6348,5 +6359,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T16:07:58+09:00"
+ "updated": "2026-12-09T16:08:10+09:00"
 }
