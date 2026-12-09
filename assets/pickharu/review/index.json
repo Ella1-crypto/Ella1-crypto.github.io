@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "id": "codex30-the8-coat-cards-1209",
+   "title": "③ 디에잇 코트+트레이닝 카드 5장 (핀터레스트 사진판, 12/9 교체)",
+   "kind": "cards",
+   "images": [
+    "codex30-the8-coat-cards-1209/01.png",
+    "codex30-the8-coat-cards-1209/02.png",
+    "codex30-the8-coat-cards-1209/03.png",
+    "codex30-the8-coat-cards-1209/04.png",
+    "codex30-the8-coat-cards-1209/05.png"
+   ],
+   "state": "검수 중",
+   "changes": "",
+   "created": "2026-12-09T15:53:37+09:00",
+   "v": 1796799217
+  },
+  {
    "id": "codex30-miles-reel-1209",
    "title": "#30 ① 대한항공 마일 릴스 27초 (시안·게시 X·음악 Level)",
    "kind": "video",
@@ -37,22 +53,6 @@
    "changes": "",
    "created": "2026-12-09T15:36:00+09:00",
    "v": 1796798160
-  },
-  {
-   "id": "codex30-the8-coat-cards-1209",
-   "title": "#30 ③ 디에잇 영감 코트+트레이닝 카드 5장 (시안·게시 X)",
-   "kind": "cards",
-   "images": [
-    "codex30-the8-coat-cards-1209/01.png",
-    "codex30-the8-coat-cards-1209/02.png",
-    "codex30-the8-coat-cards-1209/03.png",
-    "codex30-the8-coat-cards-1209/04.png",
-    "codex30-the8-coat-cards-1209/05.png"
-   ],
-   "state": "검수 중",
-   "changes": "",
-   "created": "2026-12-09T15:35:56+09:00",
-   "v": 1796798156
   },
   {
    "id": "codex30-solo-trip-reel-1209",
@@ -6335,5 +6335,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T15:36:21+09:00"
+ "updated": "2026-12-09T15:53:37+09:00"
 }
