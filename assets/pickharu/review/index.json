@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "codex30-the8-coat-reel-1209",
+   "title": "#30 ③ 코트+트레이닝 릴스 34초 (시안·게시 X·음악 Slow It Down)",
+   "kind": "video",
+   "video": "codex30-the8-coat-reel-1209/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "",
+   "created": "2026-12-09T15:36:00+09:00",
+   "v": 1796798160
+  },
+  {
    "id": "codex30-the8-coat-cards-1209",
    "title": "#30 ③ 디에잇 영감 코트+트레이닝 카드 5장 (시안·게시 X)",
    "kind": "cards",
@@ -6297,5 +6308,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T15:35:56+09:00"
+ "updated": "2026-12-09T15:36:00+09:00"
 }
