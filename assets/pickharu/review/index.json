@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "fashion-muffler-pin18-1209",
+   "title": "[패션 #59] 캐시미어 머플러 — Codex 판 11장 릴스 19.7초 (검수본·예약 X · 메타 곡 Dream Logic)",
+   "kind": "video",
+   "video": "fashion-muffler-pin18-1209/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "01 1.2초, 02~11 판당 1.85초 짧은 fade 컷. 08 우크라이나어·10 워터마크 지움. 기존 fashion-muffler-1208 보존",
+   "created": "2026-12-09T17:00:16+09:00",
+   "v": 1796803216
+  },
+  {
    "id": "fashion-maryjane-pin18-1209",
    "title": "[패션 #59] 메리제인 — 단일 판 7초 (검수본·예약 X · 메타 곡 Morning Echoes)",
    "kind": "video",
@@ -6449,5 +6460,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T16:59:45+09:00"
+ "updated": "2026-12-09T17:00:16+09:00"
 }
