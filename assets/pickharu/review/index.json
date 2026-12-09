@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "dailyfit-real-wage-1209",
+   "title": "[#43 dailyfit] 월급은 올랐는데 왜 살 수 있는 건 줄었을까 — 인스타 한 장 전후 비교 (검수본·예약 X)",
+   "kind": "cards",
+   "images": [
+    "dailyfit-real-wage-1209/01.png"
+   ],
+   "state": "검수 중",
+   "changes": "",
+   "created": "2026-12-09T16:43:27+09:00",
+   "v": 1796802207
+  },
+  {
    "id": "seveneleven-hellokitty-xmas-cards-1209",
    "title": "세븐일레븐×헬로키티 굿즈 카드 6장 (릴스 장면 그대로, Codex #44)",
    "kind": "cards",
@@ -6387,5 +6399,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T16:32:20+09:00"
+ "updated": "2026-12-09T16:43:27+09:00"
 }
