@@ -87,10 +87,11 @@
    "kind": "video",
    "video": "aland-esther-reel-1209/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "archived",
    "changes": "",
    "created": "2026-12-09T15:24:32+09:00",
-   "v": 1796797472
+   "v": 1796797472,
+   "replaced_by": "희야 12/9 「한국에서 파는 제품이 없어서 진행 안 함」"
   },
   {
    "id": "aland-esther-cards-1209",
@@ -6335,5 +6336,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T15:53:42+09:00"
+ "updated": "2026-12-09T15:56:24+09:00"
 }
