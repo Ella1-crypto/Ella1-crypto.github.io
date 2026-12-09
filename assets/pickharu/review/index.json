@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "fashion-earmuff-pin18-1209",
+   "title": "[패션 #59] 귀마개 — Codex 판 6장 릴스 15.2초 (검수본·예약 X · 메타 곡 Elevator To Space)",
+   "kind": "video",
+   "video": "fashion-earmuff-pin18-1209/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "표지 1.7초+판당 2.7초, 판 전체 slideleft 전환. 기존 fashion-earmuff-1208 보존",
+   "created": "2026-12-09T16:59:25+09:00",
+   "v": 1796803165
+  },
+  {
    "id": "seveneleven-hellokitty-xmas-1209",
    "title": "[#44 세븐일레븐×헬로키티] 굿즈 릴스 v2 25.4초 — 흰 배경 상품컷 누끼·보도 기준 표기·메타 곡 Jingle Bells Disco (검수본·예약 X)",
    "kind": "video",
@@ -6410,5 +6421,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T16:54:26+09:00"
+ "updated": "2026-12-09T16:59:25+09:00"
 }
