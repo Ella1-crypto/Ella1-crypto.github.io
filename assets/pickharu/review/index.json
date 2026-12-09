@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "id": "codex30-solo-trip-cards-1209",
+   "title": "#30 ② 차 없이 혼자 연말여행 4곳 카드 5장 (시안·게시 X)",
+   "kind": "cards",
+   "images": [
+    "codex30-solo-trip-cards-1209/01.png",
+    "codex30-solo-trip-cards-1209/02.png",
+    "codex30-solo-trip-cards-1209/03.png",
+    "codex30-solo-trip-cards-1209/04.png",
+    "codex30-solo-trip-cards-1209/05.png"
+   ],
+   "state": "검수 중",
+   "changes": "",
+   "created": "2026-12-09T15:35:43+09:00",
+   "v": 1796798143
+  },
+  {
    "id": "aland-esther-reel-1209",
    "title": "ALAND 에스더버니×마이멜로디·쿠로미 릴스 36초 (시안·게시 X·음악 Rose Petal Love)",
    "kind": "video",
@@ -6254,5 +6270,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T15:24:32+09:00"
+ "updated": "2026-12-09T15:35:43+09:00"
 }
