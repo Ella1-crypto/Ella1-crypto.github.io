@@ -1,6 +1,23 @@
 {
  "items": [
   {
+   "id": "seveneleven-hellokitty-xmas-cards-1209",
+   "title": "[#44 세븐일레븐×헬로키티] 굿즈 릴스 카드 6장 v2 — 흰 배경 상품컷 누끼·보도 기준 표기 (검수본·예약 X)",
+   "kind": "cards",
+   "images": [
+    "seveneleven-hellokitty-xmas-cards-1209/01.png",
+    "seveneleven-hellokitty-xmas-cards-1209/02.png",
+    "seveneleven-hellokitty-xmas-cards-1209/03.png",
+    "seveneleven-hellokitty-xmas-cards-1209/04.png",
+    "seveneleven-hellokitty-xmas-cards-1209/05.png",
+    "seveneleven-hellokitty-xmas-cards-1209/06.png"
+   ],
+   "state": "검수 중",
+   "changes": "",
+   "created": "2026-12-09T16:53:50+09:00",
+   "v": 1796802830
+  },
+  {
    "id": "8seconds-supersale-office-1209",
    "title": "[#45 에잇세컨즈 슈퍼세일] 출근룩 3벌 릴스 27.8초 — 검수본·예약 X · 메타 곡 Bubbly · 제휴 없음(SSF 일반 링크)",
    "kind": "video",
@@ -22,23 +39,6 @@
    "changes": "",
    "created": "2026-12-09T16:43:27+09:00",
    "v": 1796802207
-  },
-  {
-   "id": "seveneleven-hellokitty-xmas-cards-1209",
-   "title": "세븐일레븐×헬로키티 굿즈 카드 6장 (릴스 장면 그대로, Codex #44)",
-   "kind": "cards",
-   "images": [
-    "seveneleven-hellokitty-xmas-cards-1209/01.png",
-    "seveneleven-hellokitty-xmas-cards-1209/02.png",
-    "seveneleven-hellokitty-xmas-cards-1209/03.png",
-    "seveneleven-hellokitty-xmas-cards-1209/04.png",
-    "seveneleven-hellokitty-xmas-cards-1209/05.png",
-    "seveneleven-hellokitty-xmas-cards-1209/06.png"
-   ],
-   "state": "검수 중",
-   "changes": "릴스와 같은 6장면. 가격 빨간 알약으로 크게",
-   "created": "2026-12-09T16:32:20+09:00",
-   "v": 1796801540
   },
   {
    "id": "seveneleven-hellokitty-xmas-1209",
@@ -6410,5 +6410,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T16:47:25+09:00"
+ "updated": "2026-12-09T16:53:50+09:00"
 }
