@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "fashion-maryjane-pin18-1209",
+   "title": "[패션 #59] 메리제인 — 단일 판 7초 (검수본·예약 X · 메타 곡 Morning Echoes)",
+   "kind": "video",
+   "video": "fashion-maryjane-pin18-1209/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "단일 판, 판 전체 느린 줌 4%(레이어 분리 없음). 기존 fashion-maryjane-1208 보존",
+   "created": "2026-12-09T16:59:45+09:00",
+   "v": 1796803185
+  },
+  {
    "id": "fashion-earmuff-pin18-cards-1209",
    "title": "[패션 #59] 귀마개 판 6장 모아보기 (Codex 제작판 그대로)",
    "kind": "cards",
@@ -6438,5 +6449,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T16:59:39+09:00"
+ "updated": "2026-12-09T16:59:45+09:00"
 }
