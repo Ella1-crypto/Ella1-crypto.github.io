@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "8seconds-supersale-office-1209",
+   "title": "[#45 에잇세컨즈 슈퍼세일] 출근룩 3벌 릴스 27.8초 — 검수본·예약 X · 메타 곡 Bubbly · 제휴 없음(SSF 일반 링크)",
+   "kind": "video",
+   "video": "8seconds-supersale-office-1209/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "사진은 SSF샵 공식 상품 컷(얼굴은 잘라 냄), 화면에 가격 X, 첫 댓글 경량 패딩 vs 숏 재킷 + SSF 링크 5개",
+   "created": "2026-12-09T16:47:25+09:00",
+   "v": 1796802445
+  },
+  {
    "id": "dailyfit-real-wage-1209",
    "title": "[#43 dailyfit] 월급은 올랐는데 왜 살 수 있는 건 줄었을까 — 인스타 한 장 전후 비교 (검수본·예약 X)",
    "kind": "cards",
@@ -6399,5 +6410,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T16:43:27+09:00"
+ "updated": "2026-12-09T16:47:25+09:00"
 }
