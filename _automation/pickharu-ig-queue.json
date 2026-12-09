@@ -4780,7 +4780,7 @@
   "id": "rl-jaetech01-20261203",
   "label": "재테크 10분 1편 릴스",
   "publish_at": "2026-12-09T18:30+09:00",
-  "status": "올리는 중",
+  "status": "올림",
   "caption": "월급 받아도 돈이 안 모인다면 💰\n\n저축 가능액 = 실수령액 − 고정지출 − 최소생활비.\n250만원 예시로 채워보면\n고정지출 뺀 150만원에서\n최소생활비 100만원 빼면 50만원,\n소득의 20%예요.\n\n오늘 할 일: 고정지출 적어보고 내 저축 가능액 계산해보기.\n저장해 두고 자동이체 날짜부터 정해보세요.\n\n#재테크 #재테크10분 #저축액계산 #월저축액 #고정지출",
   "comment": "출처: KB국민은행 「KB의 생각」(KBthink) '월급 받으면 얼마나 저축해야 할까? | 월 저축액 계산하는 법'(2026.11.06. 게시, 2026-12-01 확인) — https://kbthink.com/savings/basics/savings-ratio.html . 경제 공부 기록이며 특정 금융상품 가입을 권하지 않음",
   "video": "assets/pickharu/ig/rl-jaetech01-20261203/reel.mp4",
@@ -4796,7 +4796,10 @@
    "title": "Hopeful Road",
    "artist": "Lightbox Music",
    "license": "Meta Sound Collection"
-  }
+  },
+  "post_id": "18102359423691818",
+  "published_at": "2026-12-09T18:31+09:00",
+  "comment_id": "18127741414933995"
  },
  {
   "id": "rl-huxley-monchhichi-r2-20261202",
