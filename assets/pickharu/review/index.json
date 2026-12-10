@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "mytheresa-sale-1210",
+   "title": "마이테레사 세일가 정리 릴스 (8판·18초·Soft Oblivion)",
+   "kind": "video",
+   "video": "mytheresa-sale-1210/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "FACTS 기준 세일가만, 코드·종료일 없음. 희야 12/10 「이대로예약」 확정본",
+   "created": "2026-12-10T20:03:02+09:00",
+   "v": 1796900582
+  },
+  {
    "id": "fashion-maryjane-pin18-cards-1209",
    "title": "패션 메리제인 판 11장 v3",
    "kind": "cards",
@@ -6504,5 +6515,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-09T18:34:15+09:00"
+ "updated": "2026-12-10T20:03:02+09:00"
 }
