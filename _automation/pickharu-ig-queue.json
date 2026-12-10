@@ -6441,14 +6441,14 @@
   "approval_source": "통합센터 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 (source_message_id 61b8ab10-d573-8bea-86e1-2b05c76b92bb), 통합센터가 예약",
   "approved_at": "2026-12-09T18:28:38+09:00",
   "bgm": {
-   "file": "elevator-to-space.mp3",
-   "title": "Elevator To Space",
-   "artist": "bbox",
+   "file": "dream-logic.mp3",
+   "title": "Dream Logic",
+   "artist": "The Death Beats",
    "license": "Meta Sound Collection",
    "video_md5": "6d187f23ae99ebd6ee455af59a258d13"
   },
   "music": {
-   "top": "Elevator To Space · bbox — Meta 사운드 컬렉션, 영상에 이미 섞음(자동 게시라 앱에서 음악 추가 X)"
+   "top": "Dream Logic · The Death Beats — Meta Sound Collection, 영상에 이미 섞음"
   },
   "review_id": "fashion-muffler-pin18-1209",
   "note": "v2 = 블로그 「겨울 머플러 코디 13가지」 사진 11판, 지마켓산스 Bold 외곽선, 19.7초. 인포크 139 프레조(309125325)·140 라주(309041347)·141 화이트프로젝트(300768334) 링크프라이스 W컨셉 링크 12/9 확인. 쿠폰 ~12/13은 라주·화이트프로젝트 상세에서 확인(프레조는 14% 쿠폰, 마감일 표기 없음)이라 캡션 쿠폰 줄을 두 상품으로 좁힘. [광고] 끝줄은 기존 링크프라이스 인스타 문구로.",
@@ -6482,5 +6482,32 @@
   },
   "review_id": "fashion-earmuff-pin18-1209",
   "note": "v3 = 블로그 「니트 장갑·귀마개 코디」 p4·p6·p5·p1·p2·p3 한 장씩 6판 15.2초, 글씨-상품 겹침 검사 0. 인포크 136 오블라(307580656)·137 미민(301848194)·138 라주 폼폼(306687940) 링크프라이스 W컨셉, 세 상품 모두 30% 쿠폰 ~12/13 12/9 확인. [광고] 끝줄은 기존 링크프라이스 인스타 문구로."
+ },
+ {
+  "id": "rl-fashion-maryjane-pin18-20261211",
+  "label": "패션 뽀글이 메리제인 릴스 v3 (블로그 사진 11판·지마켓산스, 인포크 133~135)",
+  "publish_at": "2026-12-11T21:00+09:00",
+  "status": "예약",
+  "caption": "양말 보이는 신발, 겨울엔 뽀글이 🧦\n\n코트는 두꺼워졌는데 발은 그대로죠.\n양말 위에 뽀글이 메리제인 하나면\n겨울 발이 포근해 보여요.\n\n사진은 블로그 글에 쓴 코디 레퍼런스예요.\n상품은 사진 속 제품이 아니라\n비슷한 것으로 추천해요.\n\n1) 착한구두 아나 뽀글이 메리제인\n양말 코디 위에 얹는 기본 뽀글이\n2) 세스띠 테디 부클 카멜\n코트 색과 맞추면 코디가 끝나요\n3) 벨브 뮤어 부클 퍼\n스트랩이 발을 잡아 줘요\n\n숨은 팁은 밑단 롤업 + 흰 레그워머.\n세스띠·벨브 특가는\n12월 13일까지예요.\n지금 주문하세요 👉 프로필 인포크 133·134·135번\n\n#겨울신발 #메리제인슈즈 #플랫슈즈 #메리제인 #겨울코디\n\n[광고] 링크프라이스\n이 포스팅은 제휴 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "comment": "📍 뽀글이 메리제인 3개는 프로필 인포크 133·134·135번에 있어요 (W컨셉 · 세스띠·벨브 특가 12/13까지)\n링크프라이스 제휴 링크라 구매하면 수수료를 받아요.\n📸 사진은 블로그 「뽀글이 메리제인 코디 15장」 글에 쓴 코디 레퍼런스예요. 각 사진 원작자가 따로 있어요.\n상품은 사진 속 제품이 아니라 비슷한 것으로 추천해요.",
+  "video": "assets/pickharu/ig/rl-fashion-maryjane-pin18-20261211/reel.mp4",
+  "auto": true,
+  "share_to_feed": false,
+  "ad": true,
+  "approved_by": "희야 2026-12-10 12:04 KST 「예약해」 (패션 메리제인 릴스 v3 확정)",
+  "approval_source": "통합센터 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 (source_message_id d24f67bd-7a56-4bef-aea2-468d3074b606), 통합센터가 예약",
+  "approved_at": "2026-12-10T12:04:22+09:00",
+  "bgm": {
+   "file": "morning-echoes.mp3",
+   "title": "Morning Echoes",
+   "artist": "Bloom",
+   "license": "Meta Sound Collection",
+   "video_md5": "07b9daf601cd05f0ba1b71cad2e54be9"
+  },
+  "music": {
+   "top": "Morning Echoes · Bloom — Meta Sound Collection, 영상에 이미 섞음(자동 게시라 앱에서 음악 추가 X)"
+  },
+  "review_id": "fashion-maryjane-pin18-1209",
+  "note": "v3 = 블로그 「뽀글이 메리제인 코디 15장」 p01·p15·p02·p10·p04·p09·p11·p06·p05·p14·p08 11판 19.7초, 겹침 검사 0. 인포크 133 착한구두(306184897)·134 세스띠(309033484)·135 벨브(309085230) 링크프라이스 W컨셉. 12/10 확인: 세스띠·벨브는 「한정특가 ~12/13」, 착한구두는 마감 표기 없음, 세 상품 모두 쿠폰 아님 → 캡션 「쿠폰은 12월 13일까지」를 「세스띠·벨브 특가는 12월 13일까지」로 고침. [광고] 끝줄은 기존 링크프라이스 인스타 문구."
  }
 ]
