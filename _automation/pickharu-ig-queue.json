@@ -5040,7 +5040,7 @@
    "assets/pickharu/ig/ig-yt14-clean-20261210/07.jpg",
    "assets/pickharu/ig/ig-yt14-clean-20261210/08.jpg"
   ],
-  "status": "올리는 중",
+  "status": "올림",
   "story_image": "assets/pickharu/ig/ig-yt14-clean-20261210/story.jpg",
   "comment": "📌 출처: 조세특례제한법 제30조(중소기업 취업자에 대한 소득세 감면) · 같은 법 시행령 제27조 · 2026년 11월 18일 확인",
   "label": "연말정산 14탄 · 중소기업 취업자 소득세 감면",
@@ -5049,7 +5049,11 @@
   "approved_at": "2026-12-07T11:30+09:00",
   "approval_source": "통합센터 전달(희야 채팅 원문)",
   "note": "11/19 yt14-review 판(스레드 14탄 원문·첫 댓글 범위)을 또과장으로 재렌더. 12/7~9 20:30이 차 있어 가장 가까운 빈 날 12/10. 10분 뒤 릴스(음악 섞어 auto).",
-  "auto": true
+  "auto": true,
+  "post_id": "18027126689949870",
+  "published_at": "2026-12-10T20:31+09:00",
+  "comment_id": "18108739196016494",
+  "story_id": "18134997814833294"
  },
  {
   "id": "rl-yt14-clean-20261210",
