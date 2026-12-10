@@ -2778,5 +2778,38 @@
   "post_id": "17941301694146114",
   "published_at": "2026-12-09T21:00+09:00",
   "reply_error": "링크 댓글 실패: HTTP 400: Fatal — 본문은 올라감, 댓글만 직접 달기"
+ },
+ {
+  "id": "info-20261210-mytheresa-sale-6",
+  "kind": "정보",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "label": "마이테레사 Super Flash Sale 세일가 6 (관세 포함가·무료배송 조합)",
+  "publish_at": "2026-12-10T21:55+09:00",
+  "status": "예약",
+  "text": "마이테레사 세일가\n관세까지 들어간 숫자로 정리했어 🛍️\n\nSuper Flash Sale 최대 60%\n여긴 관세·세금 포함가라\n결제창 숫자가 그대로 끝이야\n\n120만 원 넘기면 배송비 3만5천도 0원\n60% 할인템 두 개면 바로 넘어\n에스버 드레스 69만2천\n+ 질 샌더 샌들 60만\n더해 보면 129만2천 ✔️\n\n아깝게 걸리는 건 아미나 무아디 뮬\n116만2천이라 3만8천 모자라\n비비안 웨스트우드 이어링 26만7천 더하면\n142만9천으로 무료배송\n\n종료일은 페이지에 안 나와 있고\n사이즈 몇 개 안 남은 것도 있어\n\n스치니들은 어떤 조합으로 담을래?",
+  "reply": "제휴 링크가 아니며, 가격은 12월 10일 확인 기준이에요\n\n· 크리스토퍼 에스버 Gyre 케이프 미니드레스\nhttps://www.mytheresa.com/kr/ko/women/christopher-esber-printed-draped-asymmetrical-caped-minidress-beige-p01170944\n· 질 샌더 Cage 새틴 샌들 (부르고뉴)\nhttps://www.mytheresa.com/kr/ko/women/jil-sander-cage-satin-and-leather-sandals-burgundy-p01200185\n· 아미나 무아디 Gigi 캔버스 뮬\nhttps://www.mytheresa.com/kr/ko/women/amina-muaddi-gigi-embellished-canvas-mules-beige-p01170960\n\n다른 상품은 마이테레사에서 상품명 검색\n합계는 세일가를 더한 값이고\n배송비는 120만 원 미만이면 3만5천이야",
+  "images": [
+   "assets/pickharu/tcard-20261210-mytheresa-sale-6.jpg"
+  ],
+  "sources": [
+   "https://www.mytheresa.com/kr/ko/women/sale",
+   "https://www.mytheresa.com/kr/ko/customer-care/shipping"
+  ],
+  "source_checked_at": "2026-12-10",
+  "note": "10 세션 초안(/Users/jebbi/sns/pickharu/drafts/threads-20261210-mytheresa/), 숫자는 03 FACTS(/Users/jebbi/sns/blog_design/posts/20261210_mytheresa-sale20/FACTS.md). SALE20·코드가·종료일 X(공개 페이지 미확인). 비제휴 일반 링크 3개+고지, [광고] 없음. 나머지 3개는 「상품명 검색」.",
+  "approved_by": "희야 12/10 통합센터: 이대로예약",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid 83a993f7-6367-89f8-9694-9e289b82c6f8",
+  "approved_at": "2026-12-10T20:00:09+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261210-mytheresa-sale-6",
+   "at": "2026-12-10T20:00:09+09:00",
+   "via": "chat",
+   "source_message_id": "83a993f7-6367-89f8-9694-9e289b82c6f8",
+   "approval_quote": "이대로예약 (통합센터 전달: 마이테레사 세일가 스레드 지금 초안 그대로 예약)",
+   "reviewed_content_hash": "5bc35551b0eb190b7a1cfba1655f3ec26c2ad62ab2879481efafe03cd579fdbe"
+  },
+  "approved_content_hash": "5bc35551b0eb190b7a1cfba1655f3ec26c2ad62ab2879481efafe03cd579fdbe"
  }
 ]
