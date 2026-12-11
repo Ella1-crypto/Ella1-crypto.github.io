@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "inpock128-monchhichi-v1",
+   "title": "인포크 128 몬치치 양띠 S v1",
+   "kind": "video",
+   "video": "inpock128-monchhichi-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "Muse 영상+선히 TTS+위 띠 자막+끝 장 인포크 128번",
+   "created": "2026-12-12T08:47:42+09:00",
+   "v": 1797032862
+  },
+  {
    "id": "inpock126-camera-v1",
    "title": "인포크 126 야시카 헬로키티 카메라 v1",
    "kind": "video",
@@ -6537,5 +6548,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-12T08:47:33+09:00"
+ "updated": "2026-12-12T08:47:42+09:00"
 }
