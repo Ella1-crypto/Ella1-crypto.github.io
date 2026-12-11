@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "inpock126-camera-v1",
+   "title": "인포크 126 야시카 헬로키티 카메라 v1",
+   "kind": "video",
+   "video": "inpock126-camera-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "Muse 영상+선히 TTS+위 띠 자막+끝 장 인포크 126번",
+   "created": "2026-12-12T08:47:33+09:00",
+   "v": 1797032853
+  },
+  {
    "id": "inpock123-orgol-v1",
    "title": "인포크 123 헬로키티 오르골 블록 v1",
    "kind": "video",
@@ -6526,5 +6537,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-12T08:47:21+09:00"
+ "updated": "2026-12-12T08:47:33+09:00"
 }
