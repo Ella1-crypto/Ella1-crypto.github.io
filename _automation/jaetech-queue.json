@@ -3609,7 +3609,7 @@
   "publish_at": "2026-12-13T20:30+09:00",
   "text": "아시아나 마일이 0.82로 깎인다는 말,\n다 그런 건 아니야 ✈️\n\n사실\n아시아나 → 스카이패스로 바꾸면\n· 비행기 타서 쌓은 마일 100 → 100\n· 카드·제휴로 쌓은 마일 100 → 82\n\n나와의 관계\n아시아나 앱에서 내 마일을\n탑승·제휴 두 줄로 나눠 봐\n줄어드는 건 제휴 쪽뿐이야\n\n다음 행동\n제휴 줄에만 0.82를 곱하면 끝\n탑승 1만 + 제휴 1만이면\n1만 + 8,200 = 18,200마일\n\n스치니들은 탑승·제휴 중\n어느 쪽이 더 많아?",
   "reply": "🧮 내 마일로 항공권까지 얼마나 모자란지 계산\nhttps://heeya-calc.pages.dev/skypass/\n\n대한항공 공식 안내 (12/9 확인)\n· 전환 비율\nhttps://oneskypass.koreanair.com/contents/merger/conversion/miles\n· 12/17 홈페이지 일시 제한\nhttps://www.koreanair.com/contents/footer/customer-support/notice/2026/2612-website-service\n\n알아 둘 것\n· 12/17 0시~10시엔 홈페이지 보너스 항공권 예매가 멈춰\n· 아시아나 전자우대할인권은 12/18 14시까지 못 써\n· 전환은 통합 뒤 대한항공 홈페이지 아시아나 전용 페이지에서\n· 12/31에 끝나는 스카이패스 마일은 마이페이지 > 보유 마일리지에서\n· 옛 글 속 전환 비율은 지금과 달라, 전환 직전 앱 숫자로 봐\n· 계산기 결과는 예상치야",
-  "status": "보류",
+  "status": "예약",
   "kind": "정보",
   "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20261213-skypass-miles.png",
   "channel": "threads-heeya",
@@ -3623,9 +3623,9 @@
    "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2612-website-service"
   ],
   "source_checked_at": "2026-12-09",
-  "note": "10 세션 초안(/Users/jebbi/sns/jaetech-routine/content/threads/codex30-20261209/miles_v3.*, 12/11 문체 다듬기, FACTS.md). 빈 자리 20:30, 운영기획 base 자리 아님.",
-  "approved_by": "희야 2026-12-11 17:30 「대한항공 마일, 디에잇 코트만」 (통합센터 (4) 채팅, dailyfit 예약 전 초안 3편 중 2편)",
-  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid 9e88dc78-1133-44b9-b741-e8aad297ee4f",
+  "note": "10 세션 초안(/Users/jebbi/sns/jaetech-routine/content/threads/codex30-20261209/miles_v3.*, 12/11 문체 다듬기, FACTS.md). 빈 자리 20:30, 운영기획 base 자리 아님. 12/11 잠시 보류(계정 결정 대기) 뒤 희야 「아 오키오키」로 dailyfit 유지·예약 복귀.",
+  "approved_by": "희야 2026-12-11 17:30 「대한항공 마일, 디에잇 코트만」 + 17:32 「아 오키오키」(dailyfit 12/13 20:30 vs pick.haru__1 질문에 dailyfit 유지) (통합센터 (4) 채팅)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid 9e88dc78-1133-44b9-b741-e8aad297ee4f · 「아 오키오키」 message uuid 04b29b46-eba9-4760-8849-a87326df75b0",
   "approved_at": "2026-12-11T17:30:35+09:00",
   "review_approval": {
    "decision": "final_approve",
@@ -3636,8 +3636,7 @@
    "approval_quote": "「대한항공 마일, 디에잇 코트만」",
    "reviewed_content_hash": "ee6535221268f6d311bf1efe93121003dbf1fc0a9acb6a4445ac33d830417864"
   },
-  "approved_content_hash": "ee6535221268f6d311bf1efe93121003dbf1fc0a9acb6a4445ac33d830417864",
-  "hold_reason": "계정 결정 대기(희야 12/11)"
+  "approved_content_hash": "ee6535221268f6d311bf1efe93121003dbf1fc0a9acb6a4445ac33d830417864"
  },
  {
   "id": "jt-20261216-the8-coat",
