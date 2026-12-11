@@ -39,10 +39,11 @@
    "kind": "video",
    "video": "inpock123-orgol-v1/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "반려",
    "changes": "Muse 영상+선히 TTS+위 띠 자막+끝 장 인포크 123번",
    "created": "2026-12-12T08:47:21+09:00",
-   "v": 1797032841
+   "v": 1797032841,
+   "replaced_by": "inpock123-orgol-v2"
   },
   {
    "id": "mytheresa-sale-1210",
@@ -6559,5 +6560,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-12T08:52:17+09:00"
+ "updated": "2026-12-12T08:52:27+09:00"
 }
