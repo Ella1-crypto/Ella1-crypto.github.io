@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "inpock128-monchhichi-v2",
+   "title": "인포크 128 몬치치 양띠 S v2 (벤치마킹 꾸밈)",
+   "kind": "video",
+   "video": "inpock128-monchhichi-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "레퍼 DfnzuJCPgCx: 금지형 훅 위 고정·첫 장면 결과·장면 1~2초·반짝이+효과음",
+   "created": "2026-12-12T08:52:42+09:00",
+   "v": 1797033162
+  },
+  {
    "id": "inpock126-camera-v2",
    "title": "인포크 126 야시카 헬로키티 카메라 v2 (벤치마킹 꾸밈)",
    "kind": "video",
@@ -6572,5 +6583,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-12T08:52:39+09:00"
+ "updated": "2026-12-12T08:52:42+09:00"
 }
