@@ -3739,5 +3739,45 @@
   "chosen": 1,
   "stop_reason": "숫자형이 첫 줄 20자 안에 들어가고, 오늘(12/13) 같은 자리 마일 글이 장면형이라 겹치지 않음",
   "note": "jaetech-one-liner 12/13 11:1x 자동 실행 — 12/14 dailyfit 20:30 빈자리(12/7 희야 「ㅇㅋ」 규칙). 사실·규정·줄바꿈(check_lines 통과) 검토 끝. 발행기 threads_review_gate가 초안별 최종승인 증거(review_approval·approved_content_hash)를 요구해 자동 실행은 승인을 만들 수 없음 → 보류. 희야가 이 초안을 승인하면 status 예약 + stamp_approval로 올리면 됨. 체험판 링크(7-4077) 뺌(11/24 규칙). 초안 파일 /Users/jebbi/sns/jaetech-routine/content/threads/jt-20261214-card-points.txt"
+ },
+ {
+  "id": "jt-20261215-customs-150",
+  "publish_at": "2026-12-15T20:30+09:00",
+  "text": "직구 결제 누르기 전에 🛍️\n연말 세일 장바구니, 150달러부터 봐\n\n사실\n· 물건값 150달러 이하면 면세\n미국발 목록통관은 200달러까지\n· 넘으면 넘은 만큼이 아니라\n배송비까지 합친 전체에 세금이 붙어\n· 영양제 같은 건강기능식품은\n미국에서 와도 150달러가 기준\n\n나와의 관계\n코트 하나에 화장품 몇 개 담다 보면\n한도를 살짝 넘기기 쉬워\n\n다음 행동\n① 결제 전에 장바구니 합계를 달러로 보기\n② 같은 날 같은 판매자에게\n나눠 결제해도 한 건으로 묶인다고 보기\n③ 영양제는 따로 150달러로 계산\n\n스치니들은 이번 연말 직구 뭐 담았어?",
+  "reply": "출처 (12/14 확인)\n· 관세청 「실패 없는 해외직구 필수 체크리스트」 (정책브리핑)\nhttps://m.korea.kr/news/policyNewsView.do?newsId=148957712\n· 매일신문 해외직구 150달러 면세, 결제일 기준\nhttps://www.imaeil.com/page/view/2026092209575827709\n\n🧮 내 장바구니로 관세 바로 계산해 보기\nhttps://heeya-calc.pages.dev/customs/\n\n📅 30일 동전판·매일 한 줄·주간 점검이 든 템플릿은 크몽에서 '출근길 10분 재테크 루틴' 검색",
+  "status": "보류",
+  "kind": "정보",
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "source": "관세청(정책브리핑 체크리스트) + 매일신문·한국세정신문 · 해외직구 면세 한도",
+  "series_category": "10분 재테크",
+  "topic_key": "jaetech-overseas-customs-150",
+  "purpose": "유입",
+  "sources": [
+   "https://m.korea.kr/news/policyNewsView.do?newsId=148957712",
+   "https://www.imaeil.com/page/view/2026092209575827709",
+   "https://www.taxtimes.co.kr/news/article.html?no=264638"
+  ],
+  "source_checked_at": "2026-12-14",
+  "hooks": [
+   {
+    "type": "①장면",
+    "text": "직구 결제 누르기 전에 🛍️",
+    "stop_reason": "연말 세일 장바구니 앞의 30대 직장인 / '결제'에서 / 지금 하려던 행동이라"
+   },
+   {
+    "type": "②숫자",
+    "text": "직구 150달러, 넘으면 전부 세금",
+    "stop_reason": "직구하는 사람 / '전부'에서 / 초과분만 내는 줄 알아서"
+   },
+   {
+    "type": "④구체 질문",
+    "text": "영양제 직구도 200달러까지일까?",
+    "stop_reason": "미국 직구 영양제 사는 사람 / '200달러'에서 / 미국은 200이라 들어서"
+   }
+  ],
+  "chosen": 1,
+  "stop_reason": "어제(12/14) 카드 포인트 글이 숫자형이라 이틀 연속 같은 훅 피해 장면형, 둘째 줄에 150달러 숫자",
+  "note": "jaetech-one-liner 12/14 11:1x 자동 실행 — 12/15 dailyfit 20:30 빈자리(12/7 희야 「ㅇㅋ」 규칙). 월요일 정리형을 3단계(사실→나와의 관계→다음 행동)로. 사실·규정·줄바꿈(check_lines 통과) 검토 끝. 합산과세는 2022년 고시 개정 뒤 '같은 날 입항'이 아니라 결제일·같은 판매자 기준이라 그렇게만 씀. 계산기 링크 heeya-calc /customs/ 첫 댓글에 넣음(12/10 규칙). 체험판 링크(7-4077) 뺌(11/24 규칙). 발행기 threads_review_gate가 초안별 최종승인 증거를 요구해 자동 실행은 승인을 만들 수 없음 → 보류. 희야가 승인하면 status 예약 + stamp_approval로 올리면 됨. 초안 파일 /Users/jebbi/sns/jaetech-routine/content/threads/jt-20261215-customs-150.txt"
  }
 ]
