@@ -2825,7 +2825,7 @@
   "channel": "threads-pickharu",
   "label": "크리스마스 추천템 4가지 (인포크 146~149: 진저맨 쿠션·담요·미니트리·곰돌이 슬리퍼)",
   "publish_at": "2026-12-14T18:55+09:00",
-  "status": "올리는 중",
+  "status": "올림",
   "text": "트리 세울 자리 없는 집 🎄\n크리스마스까지 2주도 안 남았는데\n큰 트리 말고 이 4개면 돼\n\n1. 진저맨 쿠션\n소파에 하나만 둬도 크리스마스\n\n2. 크리스마스 극세사 담요\n체크무늬라 걸쳐 두면 그게 장식\n\n3. 미니트리 풀세트\n50cm에 전구까지 들어 있어서 책상에 올리면 끝\n\n4. 곰돌이 부클 슬리퍼\n7천 원대라 선물로 하나 더 담기 좋아\n\n스치니들은 몇 번부터 들일 거야?",
   "reply": "[광고] 쿠팡파트너스 · 링크프라이스 제휴마케팅\n값은 12/14 확인 기준이라 바뀔 수 있어\n\n1. 진저맨 쿠션 (W컨셉)\nhttps://click.linkprice.com/click.php?m=wconcept&a=A100707445&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.wconcept.co.kr%2FProduct%2F309138883\n\n2. 크리스마스 극세사 담요\nhttps://link.coupang.com/a/jpj1Tt1Ws8\n\n3·4번 링크는 아래 답글에\n\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n이 포스팅은 링크프라이스 제휴마케팅 활동의 일환으로, 구매 발생 시 일정액의 수수료를 제공받습니다.",
   "thread": [
@@ -2854,6 +2854,9 @@
    "approval_quote": "응 (질문: 이 글·사진 그대로 오늘(12/14) 18:55에 예약할까요? — 본글·첫 댓글·답글·사진 전문 보여 준 뒤)",
    "reviewed_content_hash": "d1b69c893236cdf7a79945c63d86861fef93d358ab12fc14d8314c94e528bb1e"
   },
-  "approved_content_hash": "d1b69c893236cdf7a79945c63d86861fef93d358ab12fc14d8314c94e528bb1e"
+  "approved_content_hash": "d1b69c893236cdf7a79945c63d86861fef93d358ab12fc14d8314c94e528bb1e",
+  "post_id": "18163301467510067",
+  "published_at": "2026-12-14T18:55+09:00",
+  "reply_error": "링크 댓글 실패: HTTP 400: Fatal — 본문은 올라감, 댓글만 직접 달기"
  }
 ]
