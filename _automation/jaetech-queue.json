@@ -3312,7 +3312,7 @@
   "publish_at": "2026-12-14T09:30+09:00",
   "text": "AI 영상 두 개 붙였더니\n장면이 툭 끊겨 보였어? 🎬\n\n연결은 세 군데만 고치면 돼\n맨 아래 예시 그대로 따라 해 봐 👇\n\n① 사이에 잇는 클립 하나\n구글 Flow 동영상 > 프레임에서\n앞 장면 마지막 화면을 시작 프레임,\n뒤 장면 첫 화면을 종료 프레임으로\n넣고 사이 움직임만 적어\n\n② 사람·물건이 바뀌면 소재\n동영상 > 소재에 같은 사진을 넣으면\n클립마다 같은 인물·물건을\n일관되게 쓸 수 있어\n\n③ 남은 어색함은 자르기\n장면 빌더에 클립을 순서대로 놓고\n핸들로 앞뒤를 잘라 미리 봐\n\n예) 카페 문 앞 → 자리에 앉음\n시작: 문 앞에 선 화면\n종료: 자리에 앉은 화면\n글: 문을 열고 걸어 들어가 앉는다 ☕\n\nAI 영상 만들기 · 연결 장면 편\n스치니들은 어디서 제일 끊겨 보였어?",
   "reply": "구글 Flow 도움말 (12/8 확인)\n· 프레임·소재\nhttps://support.google.com/flow/answer/16353334?hl=ko\n· 장면 빌더·연장\nhttps://support.google.com/flow/answer/16935718?hl=ko\n\n알아 둘 것\n· 시작·종료 프레임 둘 다 되는 모델은\nVeo 3.1 Lite·Fast·Quality\nOmni Flash 1.1\n· 연장은 Omni Flash 1.2에서\n구독자만 돼\nVeo 연장은 11/5에 끝났어\n· 한 번에 만드는 길이는 모델마다 달라\nVeo 3.1은 4·6·8초\n· 나라·지역마다 기능이 다를 수 있어\n\nFlow 처음이면 1편부터 봐\nhttps://blog.naver.com/goghibli/224476270126",
-  "status": "예약",
+  "status": "올리는 중",
   "kind": "정보",
   "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20261214-ai-video-transition.png",
   "channel": "threads-heeya",
