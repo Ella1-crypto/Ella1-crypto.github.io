@@ -6820,11 +6820,17 @@
   "status": "예약",
   "video": "assets/pickharu/ig/rl-inpock147-xmas-20261215/reel.mp4",
   "share_to_feed": false,
-  "auto": false,
+  "auto": true,
   "approved_by": "희야 2026-12-14 16:38 통합센터 (4): 「3개 다 음악 자동으로 넣어서 예약큐 넣어」 (146-R3·147-R5·148-R4; 바로 앞에 147-R5·148-R4 「둘 다 OK」)",
   "approval_source": "통합센터 (4) 세션 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl, 메시지 uuid d42e480e-ce06-4576-a2be-0ffd2b6edceb; 시각은 큐 빈자리로 통합센터가 선택",
   "approved_at": "2026-12-14T16:38:04+09:00",
-  "memo": "업로드 뒤 앱에서 「AI 정보」 켜기(Muse 영상)"
+  "memo": "업로드 뒤 앱에서 「AI 정보」 켜기(Muse 영상) · 🎵 음악 넣어 자동 게시: Sugarplum Dancefloor",
+  "bgm": {
+   "file": "sugarplum-dancefloor.mp3",
+   "title": "Sugarplum Dancefloor",
+   "artist": "Oshi",
+   "license": "Meta Sound Collection"
+  }
  },
  {
   "id": "rl-inpock148-xmas-20261216",
