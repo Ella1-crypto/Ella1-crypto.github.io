@@ -3867,5 +3867,40 @@
   "chosen": 1,
   "stop_reason": "12/15 직구 글이 장면형이라 이틀 안에 같은 유형 피해 숫자형, 20자 안",
   "note": "jaetech-one-liner 12/16 11:1x 자동 실행 — 12/17 dailyfit 20:30 빈자리(12/7 희야 「ㅇㅋ」 규칙; 19:00 실전 글과 소재 겹침 없음). 3단계(사실→나와의 관계→다음 행동). 사실(공정위 2025-09-16 표준약관: 5만 원 이하 90%·초과 95%·포인트 100%·구매/충전일부터 5년)·규정·줄바꿈(check_lines 통과) 검토 끝. 표준약관이라 앱별 반영은 첫 댓글에 안내. 체험판 링크(7-4077) 뺌(11/24 규칙). 발행기 threads_review_gate가 초안별 최종승인 증거를 요구해 자동 실행은 승인을 만들 수 없음 → 보류. 희야가 승인하면 status 예약 + stamp_approval로 올리면 됨. 초안 파일 /Users/jebbi/sns/jaetech-routine/content/threads/jt-20261217-gifticon-refund.txt"
+ },
+ {
+  "id": "jt-20261216-zara-3looks",
+  "publish_at": "2026-12-16T21:30+09:00",
+  "text": "자라 세일, 한 벌 통째로 살 필요 없어 🧥\n집에 있는 바지·신발에 두 개만 더하면 돼\n\n출근 · 10만4,800원\n울 쇼트 코트 + 더블 티셔츠\n차콜 슬랙스·로퍼에 맞추고\n티셔츠 레이어드 선은 살짝만\n\n주말 · 10만2,800원\n벨티드 트렌치 + 크랙 롱 백\n진청 데님·얇은 터틀넥에\n벨트는 뒤로 묶거나 느슨하게\n\n연말 약속 · 15만5,800원\n페플럼 블레이저 + 스웨이드 발레리나\n일자 팬츠나 새틴 미디스커트에\n안은 얇게 입어 허리선 보이게\n\n사실\n오늘 저녁 8시에 공식몰 세일이 열렸고\n할인율은 상품마다 30~61%야\n\n나와의 관계\n옷장에서 제일 자주 입는 바지\n하나만 먼저 골라 봐\n\n다음 행동\n그 바지에 맞는 룩 하나만 담아\n트렌치는 니트 입고 어깨·소매 여유부터\n\n스치니들 옷장엔 어떤 바지가 제일 많아?",
+  "reply": "제휴 링크가 아니며, 가격은 12월 16일 오전 공식몰 표시 기준이에요\n\n· 울 쇼트 코트 (출근)\nhttps://www.zara.com/kr/ko/-p08491242.html\n· 벨티드 트렌치 코트 (주말)\nhttps://www.zara.com/kr/ko/-p06318282.html\n· 울 페플럼 블레이저 (연말)\nhttps://www.zara.com/kr/ko/-p03736241.html\n\n티셔츠·크랙 롱 백·발레리나는\n공식몰에서 상품명으로 검색\n룩 금액은 표시가 두 개를 더한 값이고\n담기 전에 가격 한 번 더 봐",
+  "status": "예약",
+  "kind": "정보",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20261216-zara-3looks.png",
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "source": "Codex #178 자라 겨울 세일 코디 3가지(집에 있는 바지·신발에 두 개만 더하기), 공식몰 일반 링크(희야 「응, 공식몰로」 이번만)",
+  "series_category": "패션",
+  "topic_key": "fashion-zara-winter-sale-3looks",
+  "purpose": "유입",
+  "sources": [
+   "https://www.zara.com/kr/ko/-p08491242.html",
+   "https://www.zara.com/kr/ko/-p06318282.html",
+   "https://www.zara.com/kr/ko/-p03736241.html"
+  ],
+  "source_checked_at": "2026-12-16",
+  "note": "10 세션 초안(/Users/jebbi/sns/jaetech-routine/content/threads/zara-20261216/zara-3looks.*, REVIEW.md), 근거 ~/sns/studio/jobs/20261216-zara-winter-sale/FACTS.md. 카드는 통합센터 누끼 사진판. 첫 댓글 3링크판(정보 글 규칙). 가방 이름 「크랙 롱 백」. 「오늘 밤 8시」는 12/16 21:30 기준 — 밀리면 고칠 것.",
+  "approved_by": "희야 2026-12-16 13:39 「추천대로」 (통합센터 (4) 채팅, 질문: 자라 스레드 pick.haru__1 19:00 · dailyfit 21:30 등 「추천대로」 예약할까요)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid 858a91fd-bb89-42bb-bf7a-42e12356ce32",
+  "approved_at": "2026-12-16T13:39:22+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261216-zara-3looks",
+   "at": "2026-12-16T13:39:22+09:00",
+   "via": "chat",
+   "source_message_id": "858a91fd-bb89-42bb-bf7a-42e12356ce32",
+   "approval_quote": "「추천대로」",
+   "reviewed_content_hash": "5217c3b725f1228a11d247aa7268d6d271fae6b0ce4491547b0462c7eb21551c"
+  },
+  "approved_content_hash": "5217c3b725f1228a11d247aa7268d6d271fae6b0ce4491547b0462c7eb21551c"
  }
 ]
