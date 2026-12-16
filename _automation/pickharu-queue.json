@@ -2858,5 +2858,59 @@
   "post_id": "18163301467510067",
   "published_at": "2026-12-14T18:55+09:00",
   "reply_error": "링크 댓글 실패: HTTP 400: Fatal — 본문은 올라감, 댓글만 직접 달기"
+ },
+ {
+  "id": "info-20261216-zara-winter-sale",
+  "kind": "정보",
+  "text": "자라 겨울 세일\n오늘 밤 8시에 열려 🖤\n\n공식몰 상품마다 시작 시각이\n12/16 20:00으로 떠 있어\n할인율은 30~61%로 제각각이라\n전부 40% 넘는 건 아니야\n\n먼저 볼 3개\n더블(레이어드) 티셔츠 13,900원 (61%)\n크랙 롱 백 24,900원 (50%)\n벨티드 트렌치 코트 77,900원 (40%)\n\n트렌치에 이 가방 들면\n둘이 합쳐 10만2,800원 ✔️\n\n코트 찾는 사람은\n울 쇼트 코트 90,900원 (30%)\n페플럼 블레이저 101,900원 (40%)도 있어\n\n종료일은 페이지에 안 나와 있고\n재고는 8시에 열어 봐야 알아\n\n스치니들은 8시에 뭐부터 담을래?",
+  "reply": "제휴 링크가 아니며, 가격은 12월 16일 오전 공식몰 표시 기준이에요\n\n· 더블(레이어드) 티셔츠\nhttps://www.zara.com/kr/ko/-p00858734.html\n· 크랙 롱 백\nhttps://www.zara.com/kr/ko/-p16011910.html\n· 방수 및 방풍 벨티드 트렌치 코트\nhttps://www.zara.com/kr/ko/-p06318282.html\n\n코트 두 개는 공식몰에서 상품명으로 찾아봐\n할인은 상품마다 달라서 담기 전에 가격 한 번 더 봐",
+  "publish_at": "2026-12-16T19:00+09:00",
+  "expires_at": "2026-12-17T00:00+09:00",
+  "status": "대기",
+  "account": "pick.haru__1",
+  "images": [
+   "assets/pickharu/tcard-20261216-zara-winter-sale-photo.png"
+  ],
+  "note": "Codex #178 자라 겨울 세일 속보. 공식몰 일반 링크(제휴 아님, 희야 「응, 공식몰로」). FACTS: studio/jobs/20261216-zara-winter-sale/FACTS.md",
+  "approved_by": "희야 2026-12-16 13:39 「추천대로」 (통합센터 (4) 채팅)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid 858a91fd-bb89-42bb-bf7a-42e12356ce32",
+  "approved_at": "2026-12-16T13:39:22+09:00",
+  "approved_content_hash": "a2811543c01d2bfb2ab51bf1747dba4de3439efed5e710db4185894c13290ee6",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261216-zara-winter-sale",
+   "at": "2026-12-16T13:39:22+09:00",
+   "via": "chat",
+   "source_message_id": "858a91fd-bb89-42bb-bf7a-42e12356ce32",
+   "approval_quote": "추천대로",
+   "reviewed_content_hash": "a2811543c01d2bfb2ab51bf1747dba4de3439efed5e710db4185894c13290ee6"
+  }
+ },
+ {
+  "id": "info-20261216-mcd-chiikawa-happymeal-r2-change",
+  "kind": "정보",
+  "text": "치이카와 해피밀 2차, 내일 가기 전에\n바뀐 거 3개만 보고 가 🐰\n\n① 아침 7시부터\n1차 땐 맥모닝 시간인 새벽 4시부터였어\n\n② 매장 카운터에서만\nM오더·키오스크로는 못 사\n\n③ 한 사람당 최대 4개\n지난주엔 수량 제한을 안 둔다고 했는데\n16일 공지로 바뀌었대\n\n2차에 우사기·모몽가가 들어 있어\n하나만 고르면? 🐰 우사기 vs ☁️ 모몽가",
+  "reply": "바뀐 조건은 이데일리 12/16 보도 기준이야(한국맥도날드 홈페이지 공지 인용)\nhttps://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02427206645679176\n\n공식 원문은 아직 직접 못 봤어\n제외 매장·배달 주문·매장별 재고는 확인되면 여기 덧붙일게\n\n사진은 일본맥도날드가 5월에 공개한 같은 시리즈 토이야\n\n가까운 매장 찾기\nhttps://www.mcdonalds.co.kr/kor/store/main",
+  "publish_at": "2026-12-16T21:00+09:00",
+  "expires_at": "2026-12-17T07:00+09:00",
+  "status": "대기",
+  "account": "pick.haru__1",
+  "images": [
+   "assets/pickharu/tcard-20261216-mcd-chiikawa-happymeal-r2.png"
+  ],
+  "note": "Codex #182 맥도날드 치이카와 해피밀 2차 변경 공지(12/8 「수량 제한 없을 방침」 글과 구분). 이데일리 12/16 출처, 제외 매장·배달·재고 보류. FACTS: studio/jobs/20261217-mcd-chiikawa-happymeal-r2/FACTS.md",
+  "approved_by": "희야 2026-12-16 13:39 「추천대로」 (통합센터 (4) 채팅)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid 858a91fd-bb89-42bb-bf7a-42e12356ce32",
+  "approved_at": "2026-12-16T13:39:22+09:00",
+  "approved_content_hash": "7573d817f839dd794821fa17862604fc5fb88a468e8a59fb3645fd2c6060bf6f",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261216-mcd-chiikawa-happymeal-r2-change",
+   "at": "2026-12-16T13:39:22+09:00",
+   "via": "chat",
+   "source_message_id": "858a91fd-bb89-42bb-bf7a-42e12356ce32",
+   "approval_quote": "추천대로",
+   "reviewed_content_hash": "7573d817f839dd794821fa17862604fc5fb88a468e8a59fb3645fd2c6060bf6f"
+  }
  }
 ]
