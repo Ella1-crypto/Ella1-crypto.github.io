@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-character-gift-compare-v1",
+   "title": "캐릭터 선물 비교 릴스 v1 (A안·예약 전)",
+   "kind": "video",
+   "video": "rl-character-gift-compare-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "훅 1번(추천)으로 만듦 · 5장 15.6초 · 음악 Sun Drops 섞음 · 다른 훅 고르면 다시 만듦",
+   "created": "2026-12-17T13:56:21+09:00",
+   "v": 1797483381
+  },
+  {
    "id": "ig-mcd-chiikawa-r2-20261216",
    "title": "맥도날드 치이카와 해피밀 2차 캐러셀 v3 (12/16 22:00 예약)",
    "kind": "cards",
@@ -6785,5 +6796,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-16T13:47:45+09:00"
+ "updated": "2026-12-17T13:56:21+09:00"
 }
