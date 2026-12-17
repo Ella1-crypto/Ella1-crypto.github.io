@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-musinsa-used-festival-v1",
+   "title": "무신사 유즈드 페스티벌 릴스 v1 (18초·예약 전)",
+   "kind": "video",
+   "video": "rl-musinsa-used-festival-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "훅 1번(추천) · 11시 vs 5시 첫 화면 · 기사 3건 대조 · 제휴 링크 X · 음악 Feels So Good",
+   "created": "2026-12-17T14:03:11+09:00",
+   "v": 1797483791
+  },
+  {
    "id": "rl-8seconds-supersale-v1",
    "title": "에잇세컨즈 FW 슈퍼세일 정보 릴스 v1 (제휴 링크 없음·예약 전)",
    "kind": "video",
@@ -6822,5 +6833,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-17T14:01:28+09:00"
+ "updated": "2026-12-17T14:03:11+09:00"
 }
