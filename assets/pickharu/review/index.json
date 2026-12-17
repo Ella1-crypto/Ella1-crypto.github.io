@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-musinsa-used-v2",
+   "title": "무신사 유즈드 페스티벌 릴스 v2 실사 무드 (예약 전)",
+   "kind": "video",
+   "video": "rl-musinsa-used-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "희야 「무신사 ok」 · 무신사 제공 포스터 + W컨셉 비슷한 코트·숏패딩 사진 · 컬러 톤다운·필름 그레인·하드컷+살짝 줌인 · 17.1초 · 음악 Golden Flowers · 캡션 ig_caption_draft_v2.txt(비슷한 새 상품·유즈드 상품 아님) · 첫 댓글 ig_first_comment_draft_v2.txt(W컨셉 일반 링크 3개, 제휴 X, 무신사 링크는 12/21 뒤)",
+   "created": "2026-12-17T15:55:50+09:00",
+   "v": 1797490550
+  },
+  {
    "id": "rl-8seconds-supersale-v6",
    "title": "에잇세컨즈 겨울 세일 릴스 v6 (글씨 정리·예약 전)",
    "kind": "video",
@@ -6976,5 +6987,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-17T15:46:28+09:00"
+ "updated": "2026-12-17T15:55:50+09:00"
 }
