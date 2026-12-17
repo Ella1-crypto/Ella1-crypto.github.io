@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-8seconds-supersale-v1",
+   "title": "에잇세컨즈 FW 슈퍼세일 정보 릴스 v1 (제휴 링크 없음·예약 전)",
+   "kind": "video",
+   "video": "rl-8seconds-supersale-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "훅 1번(추천) · 타이포 5장 16.2초 · 보도자료 범위만 · 가격 X · 음악 Feels Good",
+   "created": "2026-12-17T14:01:28+09:00",
+   "v": 1797483688
+  },
+  {
    "id": "rl-ganadi-gifts-v1",
    "title": "가나디 우체국 구매 사은품 릴스 v1 (예약 전)",
    "kind": "video",
@@ -6811,5 +6822,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-17T13:59:45+09:00"
+ "updated": "2026-12-17T14:01:28+09:00"
 }
