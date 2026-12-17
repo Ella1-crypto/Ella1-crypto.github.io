@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-8seconds-supersale-v4",
+   "title": "에잇세컨즈 겨울 세일 릴스 v4 (코디 2벌 추가)",
+   "kind": "video",
+   "video": "rl-8seconds-supersale-v4/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "끝에서 둘째 장에 SSF 세일 상품 코디 2벌(출근·주말) 추가, 가격 X, 첫 댓글에 SSF 일반 링크 7개",
+   "created": "2026-12-17T14:46:35+09:00",
+   "v": 1797486395
+  },
+  {
    "id": "rl-jaetech02-irregular-v1",
    "title": "재테크 10분 2편 릴스 (카드 넘김·예약 전)",
    "kind": "video",
@@ -6910,5 +6921,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-17T14:28:09+09:00"
+ "updated": "2026-12-17T14:46:35+09:00"
 }
