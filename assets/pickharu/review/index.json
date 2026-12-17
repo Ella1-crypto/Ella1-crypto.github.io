@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-jaetech02-irregular-v1",
+   "title": "재테크 10분 2편 릴스 (카드 넘김·예약 전)",
+   "kind": "video",
+   "video": "rl-jaetech02-irregular-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "희야 「에메랄드」 D6 판 6장 그대로 넘김 · 20.6초 · 음악 Elevator To Space · CTA 저장",
+   "created": "2026-12-17T14:28:09+09:00",
+   "v": 1797485289
+  },
+  {
    "id": "rl-sidejob02-charsheet-v1",
    "title": "부업 시작 10분 2편 릴스 (카드 넘김·예약 전)",
    "kind": "video",
@@ -6899,5 +6910,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-17T14:27:12+09:00"
+ "updated": "2026-12-17T14:28:09+09:00"
 }
