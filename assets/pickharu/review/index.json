@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-sidejob02-charsheet-v1",
+   "title": "부업 시작 10분 2편 릴스 (카드 넘김·예약 전)",
+   "kind": "video",
+   "video": "rl-sidejob02-charsheet-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "희야 「초록」 D2 판 6장 그대로 넘김 · 20.6초 · 음악 Hopeful Road · CTA 저장",
+   "created": "2026-12-17T14:27:12+09:00",
+   "v": 1797485232
+  },
+  {
    "id": "rl-aitip07-nocode-v1",
    "title": "AI 노하우 10분 7편 릴스 (카드 넘김·예약 전)",
    "kind": "video",
@@ -6888,5 +6899,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-17T14:26:18+09:00"
+ "updated": "2026-12-17T14:27:12+09:00"
 }
