@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-ganadi-gifts-v1",
+   "title": "가나디 우체국 구매 사은품 릴스 v1 (예약 전)",
+   "kind": "video",
+   "video": "rl-ganadi-gifts-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "훅 1번(추천) · 5장 16.2초 · 공식 안내만 · 음악 Yummylicious 섞음",
+   "created": "2026-12-17T13:59:45+09:00",
+   "v": 1797483585
+  },
+  {
    "id": "rl-character-gift-compare-v1",
    "title": "캐릭터 선물 비교 릴스 v1 (A안·예약 전)",
    "kind": "video",
@@ -6800,5 +6811,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-17T13:56:21+09:00"
+ "updated": "2026-12-17T13:59:45+09:00"
 }
