@@ -3908,5 +3908,45 @@
   "post_id": "18051967754824486",
   "published_at": "2026-12-16T21:30+09:00",
   "reply_id": "18114123320218367"
+ },
+ {
+  "id": "jt-20261218-dormant-deposit",
+  "publish_at": "2026-12-18T20:30+09:00",
+  "text": "안 쓰는 옛 통장, 돈 남았을 수도 🏦\n올해 상반기에만 2,058억 원이 주인 찾아갔어\n\n사실\n· 서민금융진흥원이 상반기에\n휴면예금 2,058억 원, 41만 4천 건을\n원래 주인에게 돌려줬어\n· 은행·증권·보험 계좌는\n어카운트인포에서 한 번에 조회\n· 시효 지난 예금·보험금은\n휴면예금 찾아줌에서 조회하고 신청\n\n나와의 관계\n대학 때 만든 통장, 첫 월급 통장,\n쇼핑몰 적립 때문에 튼 계좌 기억나?\n\n다음 행동\n① 어카운트인포로 안 쓰는 계좌 보기\n② 휴면예금 찾아줌에서 한 번 더 조회\n③ 찾은 돈은 연말 카드값에 보태기\n\n스치니들은 잠든 통장 몇 개 나왔어?",
+  "reply": "출처 (12/17 확인)\n· 서민금융진흥원 상반기 휴면예금 지급 (SBS Biz)\nhttps://biz.sbs.co.kr/amp/article/20000322935\n· 같은 발표 (파이낸셜뉴스)\nhttps://www.fnnews.com/news/202607160950512973\n· 잠든 금융자산 조회 3곳 (SBS Biz)\nhttps://biz.sbs.co.kr/amp/article/20000338701\n\n알아 둘 것\n· 금감원 파인에서도 휴면예금·보험금을 볼 수 있어\n· 조회는 공식 앱·사이트에서만, 문자로 온 링크는 누르지 마\n\n📅 30일 동전판·매일 한 줄·주간 점검이 든 템플릿은 크몽에서 '출근길 10분 재테크 루틴' 검색",
+  "status": "보류",
+  "kind": "정보",
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "source": "서민금융진흥원 발표(SBS Biz·파이낸셜뉴스) + SBS Biz 조회 3곳 · 휴면예금 찾기",
+  "series_category": "10분 재테크",
+  "topic_key": "jaetech-dormant-deposit-lookup",
+  "purpose": "유입",
+  "sources": [
+   "https://biz.sbs.co.kr/amp/article/20000322935",
+   "https://www.fnnews.com/news/202607160950512973",
+   "https://biz.sbs.co.kr/amp/article/20000338701"
+  ],
+  "source_checked_at": "2026-12-17",
+  "hooks": [
+   {
+    "type": "①장면",
+    "text": "안 쓰는 옛 통장, 돈 남았을 수도 🏦",
+    "stop_reason": "통장 여러 개 튼 30대 / '옛 통장'에서 / 자기 서랍 얘기라"
+   },
+   {
+    "type": "②숫자",
+    "text": "주인 못 찾은 예금, 상반기만 2,058억",
+    "stop_reason": "돈 얘기 좋아하는 직장인 / '2,058억'에서 / 규모가 커서"
+   },
+   {
+    "type": "⑥정리",
+    "text": "잠든 내 돈 찾는 곳 2개만 정리함",
+    "stop_reason": "저장형 독자 / '2개만'에서 / 짧아 보여서"
+   }
+  ],
+  "chosen": 1,
+  "stop_reason": "12/17 기프티콘 글이 숫자형이라 이틀 연속 같은 유형 피해 장면형, 숫자는 둘째 줄(H1), 20자 안",
+  "note": "jaetech-one-liner 12/17 11:1x 자동 실행 — 12/18(금) dailyfit 20:30 빈자리(12/7 희야 「ㅇㅋ」 규칙). 3단계(사실→나와의 관계→다음 행동). 사실(서금원 2026 상반기 휴면예금 2,058억 원·41만 4천 건 — SBS Biz·파이낸셜뉴스 두 곳; 어카운트인포=은행·증권·보험 계좌 조회, 휴면예금 찾아줌=시효 지난 예금·보험금 조회·신청 — SBS Biz)·규정·줄바꿈(check_lines 통과) 검토 끝. 15.7조 총액은 보도 1곳뿐이라 뺌. 체험판 링크(7-4077) 뺌(11/24 규칙). 발행기 threads_review_gate가 초안별 최종승인 증거를 요구해 자동 실행은 승인을 만들 수 없음 → 보류. 희야가 승인하면 status 예약 + stamp_approval로 올리면 됨. 초안 파일 /Users/jebbi/sns/jaetech-routine/content/threads/jt-20261218-dormant-deposit.txt"
  }
 ]
