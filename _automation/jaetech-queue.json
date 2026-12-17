@@ -3837,7 +3837,7 @@
   "publish_at": "2026-12-17T20:30+09:00",
   "text": "기한 지난 기프티콘, 95% 환불돼 🎁\n연말 선물 쌓이기 전에 지난 것부터 봐\n\n사실\n· 공정위 표준약관 기준으로\n유효기간이 지나도 환불을 청구할 수 있어\n· 5만 원 이하는 90%,\n5만 원 넘으면 95%\n· 현금 말고 포인트로 받으면 100%\n· 청구는 구매일·충전일부터 5년 안에\n\n나와의 관계\n생일에 받은 커피·케이크 쿠폰,\n기한 넘겨서 그냥 지운 적 있지?\n\n다음 행동\n① 선물함에서 기한 지난 쿠폰 모으기\n② 그 앱 고객센터에서 환불 메뉴 찾기\n③ 현금(90·95%)이랑\n포인트(100%) 중에 고르기\n\n스치니들 선물함엔 몇 개 남아 있어?",
   "reply": "출처 (12/16 확인)\n· 공정위 신유형 상품권 표준약관 개정 (정책브리핑)\nhttps://www.korea.kr/news/policyNewsView.do?newsId=148949397\n· 세계일보 기한 지난 기프티콘 환불 비율\nhttps://www.segye.com/newsView/20250916516716\n\n알아 둘 것\n· 표준약관이라 앱마다 약관 반영 시기·방법이 달라\n· 환불 전에 그 앱 약관을 꼭 확인해 줘\n\n📅 30일 동전판·매일 한 줄·주간 점검이 든 템플릿은 크몽에서 '출근길 10분 재테크 루틴' 검색",
-  "status": "보류",
+  "status": "예약",
   "kind": "정보",
   "channel": "threads-heeya",
   "account": "heeya.dailyfit",
@@ -3869,7 +3869,20 @@
   ],
   "chosen": 1,
   "stop_reason": "12/15 직구 글이 장면형이라 이틀 안에 같은 유형 피해 숫자형, 20자 안",
-  "note": "jaetech-one-liner 12/16 11:1x 자동 실행 — 12/17 dailyfit 20:30 빈자리(12/7 희야 「ㅇㅋ」 규칙; 19:00 실전 글과 소재 겹침 없음). 3단계(사실→나와의 관계→다음 행동). 사실(공정위 2025-09-16 표준약관: 5만 원 이하 90%·초과 95%·포인트 100%·구매/충전일부터 5년)·규정·줄바꿈(check_lines 통과) 검토 끝. 표준약관이라 앱별 반영은 첫 댓글에 안내. 체험판 링크(7-4077) 뺌(11/24 규칙). 발행기 threads_review_gate가 초안별 최종승인 증거를 요구해 자동 실행은 승인을 만들 수 없음 → 보류. 희야가 승인하면 status 예약 + stamp_approval로 올리면 됨. 초안 파일 /Users/jebbi/sns/jaetech-routine/content/threads/jt-20261217-gifticon-refund.txt"
+  "note": "jaetech-one-liner 12/16 11:1x 자동 실행 — 12/17 dailyfit 20:30 빈자리(12/7 희야 「ㅇㅋ」 규칙; 19:00 실전 글과 소재 겹침 없음). 3단계(사실→나와의 관계→다음 행동). 사실(공정위 2025-09-16 표준약관: 5만 원 이하 90%·초과 95%·포인트 100%·구매/충전일부터 5년)·규정·줄바꿈(check_lines 통과) 검토 끝. 표준약관이라 앱별 반영은 첫 댓글에 안내. 체험판 링크(7-4077) 뺌(11/24 규칙). 발행기 threads_review_gate가 초안별 최종승인 증거를 요구해 자동 실행은 승인을 만들 수 없음 → 보류. 희야가 승인하면 status 예약 + stamp_approval로 올리면 됨. 초안 파일 /Users/jebbi/sns/jaetech-routine/content/threads/jt-20261217-gifticon-refund.txt",
+  "approved_by": "희야 2026-12-17 13:45 「둘 다 예약」 (통합센터 (4) 채팅, dailyfit 보류 2건 기프티콘 12/17 20:30·휴면예금 12/18 20:30)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid ef1095f7-01ee-4be2-be2c-c48b984b9089",
+  "approved_at": "2026-12-17T13:45:05+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261217-gifticon-refund",
+   "at": "2026-12-17T13:45:05+09:00",
+   "via": "chat",
+   "source_message_id": "ef1095f7-01ee-4be2-be2c-c48b984b9089",
+   "approval_quote": "둘 다 예약",
+   "reviewed_content_hash": "e538235ae08c73394b0e4193ff4e30ee4f20a750493e24a9bad1b579ec42e9fd"
+  },
+  "approved_content_hash": "e538235ae08c73394b0e4193ff4e30ee4f20a750493e24a9bad1b579ec42e9fd"
  },
  {
   "id": "jt-20261216-zara-3looks",
@@ -3914,7 +3927,7 @@
   "publish_at": "2026-12-18T20:30+09:00",
   "text": "안 쓰는 옛 통장, 돈 남았을 수도 🏦\n올해 상반기에만 2,058억 원이 주인 찾아갔어\n\n사실\n· 서민금융진흥원이 상반기에\n휴면예금 2,058억 원, 41만 4천 건을\n원래 주인에게 돌려줬어\n· 은행·증권·보험 계좌는\n어카운트인포에서 한 번에 조회\n· 시효 지난 예금·보험금은\n휴면예금 찾아줌에서 조회하고 신청\n\n나와의 관계\n대학 때 만든 통장, 첫 월급 통장,\n쇼핑몰 적립 때문에 튼 계좌 기억나?\n\n다음 행동\n① 어카운트인포로 안 쓰는 계좌 보기\n② 휴면예금 찾아줌에서 한 번 더 조회\n③ 찾은 돈은 연말 카드값에 보태기\n\n스치니들은 잠든 통장 몇 개 나왔어?",
   "reply": "출처 (12/17 확인)\n· 서민금융진흥원 상반기 휴면예금 지급 (SBS Biz)\nhttps://biz.sbs.co.kr/amp/article/20000322935\n· 같은 발표 (파이낸셜뉴스)\nhttps://www.fnnews.com/news/202607160950512973\n· 잠든 금융자산 조회 3곳 (SBS Biz)\nhttps://biz.sbs.co.kr/amp/article/20000338701\n\n알아 둘 것\n· 금감원 파인에서도 휴면예금·보험금을 볼 수 있어\n· 조회는 공식 앱·사이트에서만, 문자로 온 링크는 누르지 마\n\n📅 30일 동전판·매일 한 줄·주간 점검이 든 템플릿은 크몽에서 '출근길 10분 재테크 루틴' 검색",
-  "status": "보류",
+  "status": "예약",
   "kind": "정보",
   "channel": "threads-heeya",
   "account": "heeya.dailyfit",
@@ -3947,6 +3960,19 @@
   ],
   "chosen": 1,
   "stop_reason": "12/17 기프티콘 글이 숫자형이라 이틀 연속 같은 유형 피해 장면형, 숫자는 둘째 줄(H1), 20자 안",
-  "note": "jaetech-one-liner 12/17 11:1x 자동 실행 — 12/18(금) dailyfit 20:30 빈자리(12/7 희야 「ㅇㅋ」 규칙). 3단계(사실→나와의 관계→다음 행동). 사실(서금원 2026 상반기 휴면예금 2,058억 원·41만 4천 건 — SBS Biz·파이낸셜뉴스 두 곳; 어카운트인포=은행·증권·보험 계좌 조회, 휴면예금 찾아줌=시효 지난 예금·보험금 조회·신청 — SBS Biz)·규정·줄바꿈(check_lines 통과) 검토 끝. 15.7조 총액은 보도 1곳뿐이라 뺌. 체험판 링크(7-4077) 뺌(11/24 규칙). 발행기 threads_review_gate가 초안별 최종승인 증거를 요구해 자동 실행은 승인을 만들 수 없음 → 보류. 희야가 승인하면 status 예약 + stamp_approval로 올리면 됨. 초안 파일 /Users/jebbi/sns/jaetech-routine/content/threads/jt-20261218-dormant-deposit.txt"
+  "note": "jaetech-one-liner 12/17 11:1x 자동 실행 — 12/18(금) dailyfit 20:30 빈자리(12/7 희야 「ㅇㅋ」 규칙). 3단계(사실→나와의 관계→다음 행동). 사실(서금원 2026 상반기 휴면예금 2,058억 원·41만 4천 건 — SBS Biz·파이낸셜뉴스 두 곳; 어카운트인포=은행·증권·보험 계좌 조회, 휴면예금 찾아줌=시효 지난 예금·보험금 조회·신청 — SBS Biz)·규정·줄바꿈(check_lines 통과) 검토 끝. 15.7조 총액은 보도 1곳뿐이라 뺌. 체험판 링크(7-4077) 뺌(11/24 규칙). 발행기 threads_review_gate가 초안별 최종승인 증거를 요구해 자동 실행은 승인을 만들 수 없음 → 보류. 희야가 승인하면 status 예약 + stamp_approval로 올리면 됨. 초안 파일 /Users/jebbi/sns/jaetech-routine/content/threads/jt-20261218-dormant-deposit.txt",
+  "approved_by": "희야 2026-12-17 13:45 「둘 다 예약」 (통합센터 (4) 채팅, dailyfit 보류 2건 기프티콘 12/17 20:30·휴면예금 12/18 20:30)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid ef1095f7-01ee-4be2-be2c-c48b984b9089",
+  "approved_at": "2026-12-17T13:45:05+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261218-dormant-deposit",
+   "at": "2026-12-17T13:45:05+09:00",
+   "via": "chat",
+   "source_message_id": "ef1095f7-01ee-4be2-be2c-c48b984b9089",
+   "approval_quote": "둘 다 예약",
+   "reviewed_content_hash": "8e8a249ced12766682e23f2bb7b9e3648355c46f230dd660c6bbdca6142d41ca"
+  },
+  "approved_content_hash": "8e8a249ced12766682e23f2bb7b9e3648355c46f230dd660c6bbdca6142d41ca"
  }
 ]
