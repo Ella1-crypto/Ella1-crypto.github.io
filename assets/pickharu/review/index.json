@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-aitip07-nocode-v1",
+   "title": "AI 노하우 10분 7편 릴스 (카드 넘김·예약 전)",
+   "kind": "video",
+   "video": "rl-aitip07-nocode-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "희야 OK 판(cards_D1 6장) 그대로 넘김 · 20.6초 · 음악 Bubbly · 캡션·첫 댓글 script.json · CTA DM 강의",
+   "created": "2026-12-17T14:26:18+09:00",
+   "v": 1797485178
+  },
+  {
    "id": "rl-8seconds-supersale-v3",
    "title": "에잇세컨즈 슈퍼세일 릴스 v3 (제품 사진 주인공·예약 전)",
    "kind": "video",
@@ -6877,5 +6888,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-17T14:22:03+09:00"
+ "updated": "2026-12-17T14:26:18+09:00"
 }
