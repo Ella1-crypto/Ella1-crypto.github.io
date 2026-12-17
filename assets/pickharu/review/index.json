@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-winter-black-b-v1",
+   "title": "겨울 올블랙 소재 코디 릴스 B안 실사 무드 (예약 전)",
+   "kind": "video",
+   "video": "rl-winter-black-b-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "희야 「실사무드」 B안 · 사진 화면 가득·흑백+필름 그레인·흰 글씨 최소 · 하드컷+살짝 줌인 · 17초 · 음악 Rainy Haze · 캡션 ig_caption_draft.txt · 첫 댓글 W컨셉 일반 링크 6개(제휴·인포크 X)+사진 출처",
+   "created": "2026-12-17T15:31:37+09:00",
+   "v": 1797489097
+  },
+  {
    "id": "rl-jaetech02-irregular-v2",
    "title": "재테크 10분 2편 릴스 v2 (12/22 20:30 예약)",
    "kind": "video",
@@ -6954,5 +6965,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-17T15:20:30+09:00"
+ "updated": "2026-12-17T15:31:37+09:00"
 }
