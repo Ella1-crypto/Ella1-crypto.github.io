@@ -6,10 +6,14 @@
    "kind": "video",
    "video": "rl-character-gift-compare-v1/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "취소",
    "changes": "훅 1번(추천)으로 만듦 · 5장 15.6초 · 음악 Sun Drops 섞음 · 다른 훅 고르면 다시 만듦",
    "created": "2026-12-17T13:56:21+09:00",
-   "v": 1797483381
+   "v": 1797483381,
+   "archived": {
+    "why": "취소",
+    "ref": "희야 12/17 「캐릭터선물 비교릴스 판은 필요없을듯 빼」"
+   }
   },
   {
    "id": "ig-mcd-chiikawa-r2-20261216",
