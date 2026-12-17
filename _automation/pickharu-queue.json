@@ -2925,8 +2925,21 @@
   ],
   "publish_at": "2026-12-18T12:30+09:00",
   "expires_at": "2026-12-31T12:00+09:00",
-  "status": "보류",
-  "note": "초안(10 작성 12/17). 희야 확정 전 예약 X. 사실=현대백화점 공식 안내(12/17 확인): 4구간·누적·종류별 1인 1개·일일 한정 선착순, 재고 미확인. 12/4 사전예약 글(info-20261204-ganadi-postoffice)과 내용 안 겹침. 카드 캐릭터=공식 배너 원형 부분. 제휴 링크 없음."
+  "status": "예약",
+  "note": "초안(10 작성 12/17). 희야 확정 전 예약 X. 사실=현대백화점 공식 안내(12/17 확인): 4구간·누적·종류별 1인 1개·일일 한정 선착순, 재고 미확인. 12/4 사전예약 글(info-20261204-ganadi-postoffice)과 내용 안 겹침. 카드 캐릭터=공식 배너 원형 부분. 제휴 링크 없음.",
+  "approved_by": "희야 2026-12-17 14:22 「가나디 스레드는 한장으로 정리한 그림 1장과 같이 올려줘」 (통합센터 (4) 채팅, 12/18 12:30 pick.haru__1)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid 1bde300c-dc0c-4220-a8e9-b2d54d063f9b",
+  "approved_at": "2026-12-17T14:22:56+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261218-ganadi-gifts",
+   "at": "2026-12-17T14:22:56+09:00",
+   "via": "chat",
+   "source_message_id": "1bde300c-dc0c-4220-a8e9-b2d54d063f9b",
+   "approval_quote": "가나디 스레드는 한장으로 정리한 그림 1장과 같이 올려줘",
+   "reviewed_content_hash": "a74fd46918a4b9accf68ca1f8328696d3f6349d6cee00ad900fa1e7d45c38c0f"
+  },
+  "approved_content_hash": "a74fd46918a4b9accf68ca1f8328696d3f6349d6cee00ad900fa1e7d45c38c0f"
  },
  {
   "id": "info-20261220-musinsa-used-festival",
