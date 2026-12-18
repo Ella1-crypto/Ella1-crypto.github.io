@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-daegu-daejeon-popups-v1",
+   "title": "대구·대전 연말 팝업 릴스 (대전 포함 18초·예약 전)",
+   "kind": "video",
+   "video": "rl-daegu-daejeon-popups-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "Codex #201 · 희야 승인(#209 경유) 대전 포함판 그대로 · 겨울 남색+엘리베이터 층 버튼 · 공식 행사 페이지 사진만 · 18초 5장 · 음악 Deck the Halls B · 캡션 ig_caption_draft.txt · 첫 댓글 ig_first_comment_draft.txt(대전 개별 페이지 주소) · 제휴 X",
+   "created": "2026-12-18T14:08:29+09:00",
+   "v": 1797570509
+  },
+  {
    "id": "rl-musinsa-used-v2",
    "title": "무신사 유즈드 페스티벌 릴스 v2 실사 무드 (예약 전)",
    "kind": "video",
@@ -6987,5 +6998,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-17T15:55:50+09:00"
+ "updated": "2026-12-18T14:08:29+09:00"
 }
