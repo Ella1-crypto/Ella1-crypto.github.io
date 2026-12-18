@@ -6,10 +6,15 @@
    "kind": "video",
    "video": "rl-daegu-daejeon-popups-v1/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "취소",
    "changes": "Codex #201 · 희야 승인(#209 경유) 대전 포함판 그대로 · 겨울 남색+엘리베이터 층 버튼 · 공식 행사 페이지 사진만 · 18초 5장 · 음악 Deck the Halls B · 캡션 ig_caption_draft.txt · 첫 댓글 ig_first_comment_draft.txt(대전 개별 페이지 주소) · 제휴 X",
    "created": "2026-12-18T14:08:29+09:00",
-   "v": 1797570509
+   "v": 1797570509,
+   "archived": {
+    "why": "취소",
+    "ref": "희야 12/18 「안할래 서울 아니라서」",
+    "at": "2026-12-18T18:40+09:00"
+   }
   },
   {
    "id": "rl-musinsa-used-v2",
@@ -17,10 +22,11 @@
    "kind": "video",
    "video": "rl-musinsa-used-v2/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "확정",
    "changes": "희야 「무신사 ok」 · 무신사 제공 포스터 + W컨셉 비슷한 코트·숏패딩 사진 · 컬러 톤다운·필름 그레인·하드컷+살짝 줌인 · 17.1초 · 음악 Golden Flowers · 캡션 ig_caption_draft_v2.txt(비슷한 새 상품·유즈드 상품 아님) · 첫 댓글 ig_first_comment_draft_v2.txt(W컨셉 일반 링크 3개, 제휴 X, 무신사 링크는 12/21 뒤)",
    "created": "2026-12-17T15:55:50+09:00",
-   "v": 1797490550
+   "v": 1797490550,
+   "by": "인스타 큐 rl-musinsa-used-20261219 12/19 20:30"
   },
   {
    "id": "rl-8seconds-supersale-v6",
@@ -50,10 +56,11 @@
    "kind": "video",
    "video": "rl-jaetech02-irregular-v2/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "확정",
    "changes": "희야 「확정 / 읽는 속도 조금 빠르게, 전환 지루하지 않게」 · 20.6→17.2초 · 전환 섞음 · 카드·문구 그대로",
    "created": "2026-12-17T15:20:30+09:00",
-   "v": 1797488430
+   "v": 1797488430,
+   "by": "인스타 큐 rl-jaetech02-20261222 12/22 20:30"
   },
   {
    "id": "rl-sidejob02-charsheet-v2",
@@ -61,10 +68,11 @@
    "kind": "video",
    "video": "rl-sidejob02-charsheet-v2/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "확정",
    "changes": "희야 「확정 / 읽는 속도 조금 빠르게, 전환 지루하지 않게」 · 20.6→17.2초 · 전환 섞음 · 카드·문구 그대로",
    "created": "2026-12-17T15:20:26+09:00",
-   "v": 1797488426
+   "v": 1797488426,
+   "by": "인스타 큐 rl-sidejob02-20261220 12/20 12:30"
   },
   {
    "id": "rl-aitip07-nocode-v2",
