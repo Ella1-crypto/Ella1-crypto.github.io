@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-oliveyoung-awards-v2",
+   "title": "올리브영 어워즈 릴스 v2 (가운데 정렬·제목 도현체)",
+   "kind": "video",
+   "video": "rl-oliveyoung-awards-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "희야 수정 2가지만: ① 모든 장을 화면 가운데(축 540)에 맞춤, 글씨는 안전 구역 안 ② 각 장 제목만 도현체. 문구·사진·순서·음악·바탕 그대로. safezone·두부 통과",
+   "created": "2026-12-19T09:56:04+09:00",
+   "v": 1797641763
+  },
+  {
    "id": "rl-oliveyoung-awards-v1",
    "title": "올리브영 어워즈 릴스 v1 (18초 · 표지 A)",
    "kind": "video",
@@ -7018,5 +7029,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-19T09:53:06+09:00"
+ "updated": "2026-12-19T09:56:04+09:00"
 }
