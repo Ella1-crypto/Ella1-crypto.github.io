@@ -7103,5 +7103,26 @@
   },
   "memo": "장 넘김 릴스 v6 17초, 글씨만 정리한 판. 보도자료·SSF샵 사진, 가격 X. 첫 댓글 SSF 일반 링크(제휴 아님).",
   "note": "studio/jobs/20261219-8seconds-supersale/reel_8seconds_supersale_v6.mp4"
+ },
+ {
+  "id": "rl-oliveyoung-awards-20261219",
+  "label": "올리브영 어워즈 릴스 v5 B판 (12/19 20:30)",
+  "review_id": "rl-oliveyoung-awards-v5",
+  "publish_at": "2026-12-19T20:30+09:00",
+  "status": "예약",
+  "caption": "이 포스팅은 올리브영 쇼핑 큐레이터 활동의 일환으로,\n구매 시 일정 금액의 수수료를 제공받습니다.\n\n겨울엔 뭘 더 바를지보다,\n어디에 얼마나 바를지가 먼저예요 🤍\n\n크림은 얇게, 세럼은 크림 전에,\n팩트는 T존만.\n\n기획전 기간은\n공식몰 화면에서 확인해 주세요.\n구성과 할인은 장바구니에서\n한 번 더 확인해 보세요.\n\n상품 링크는 프로필 인포크 150~167번에 있어요.\n저장해 두면 장바구니 볼 때 편해요.\n\n#아토베리어365크림 #아누아세럼 #에스트라크림 #올리브영어워즈 #올영어워즈\n\n[광고] 올리브영 쇼핑 큐레이터",
+  "comment": "하나만 고른다면? 💧 겨울 보습 vs 💄 수정 화장\n\n상품 링크: 프로필 인포크 150~167번\n영상 속 에스트라 150~152 · 아누아 153~155,\n어바웃톤 159\n이 포스팅은 올리브영 쇼핑 큐레이터 활동의 일환으로,\n구매 시 일정 금액의 수수료를 제공받습니다.\n\n영상 속 사용 장면 출처\n크림 바르는 장면: 화장품 성분로드\nyoutu.be/3ggeDG6mik4\n세럼 손등 장면: Thomas in\nyoutube.com/shorts/Gt1LE8krFB4",
+  "video": "assets/pickharu/ig/rl-oliveyoung-awards-20261219/reel.mp4",
+  "video_md5": "d3e03003628363fe857b17f957590927",
+  "auto": true,
+  "share_to_feed": false,
+  "approved_by": "희야 2026-12-19 10:57 「배경음악만 바꿔서 예약해」 (올영 어워즈 릴스 v4, 메시지 3d6e03c1-ed1b-818a-939f-1e10ac36b2d7) → 음악만 바꾼 v5",
+  "approval_source": "통합센터 (4) → 01 세션 cross-session 메시지 2026-12-19",
+  "approved_at": "2026-12-19T10:57+09:00",
+  "bgm": {
+   "note": "영상에 01이 섞은 음악 들어 있음(Pink Confetti, reel_music.py 무료곡) — 앱에서 음악 추가 X"
+  },
+  "memo": "Codex #217. 올리브영 쇼핑 큐레이터 제휴 — 표지·캡션 첫 줄·첫 댓글에 고지, 인포크 150~167. 유튜버 사용 장면 2컷(손·제형만), 출처는 첫 댓글. 기획전 날짜 X.",
+  "note": "studio/jobs/20261219-oliveyoung-awards/reel_oliveyoung_awards_v5.mp4"
  }
 ]
