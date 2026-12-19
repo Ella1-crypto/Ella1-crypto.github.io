@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-oliveyoung-awards-v5",
+   "title": "올리브영 어워즈 릴스 v5 (음악만 Pink Confetti · 12/19 20:30 예약)",
+   "kind": "video",
+   "video": "rl-oliveyoung-awards-v5/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "희야 확정 12/19 10:57 「배경음악만 바꿔서 예약해」: 음악 Glow Up → Pink Confetti. 화면은 v4와 똑같음(영상 트랙 해시 같음). 캡션 B 끝에 [광고] 올리브영 쇼핑 큐레이터 한 줄(발행 점검 규칙)",
+   "created": "2026-12-19T10:59:06+09:00",
+   "v": 1797645546
+  },
+  {
    "id": "rl-oliveyoung-awards-v4",
    "title": "올리브영 어워즈 릴스 v4 (상품 크게·유튜버 사용 장면)",
    "kind": "video",
@@ -7051,5 +7062,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-19T10:05:10+09:00"
+ "updated": "2026-12-19T10:59:06+09:00"
 }
