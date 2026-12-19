@@ -3021,18 +3021,17 @@
   ],
   "publish_at": "2026-12-19T20:40+09:00",
   "expires_at": "2026-12-20T12:00+09:00",
-  "status": "보류",
-  "note": "희야 「베스트 5개만 달아줘」 반영본 — 5개 구성 희야 OK 받은 뒤 stamp·예약",
+  "status": "예약",
   "approved_by": "희야",
   "review_approval": {
    "decision": "final_approve",
    "draft_id": "oy-20261219-awards-order",
-   "at": "2026-12-19T10:58:53+09:00",
+   "at": "2026-12-19T11:02:39+09:00",
    "via": "chat",
-   "source_message_id": "8a936327-05fe-4266-ac7a-f22f7333d3ba",
-   "approval_quote": "「스레드도 올려」 → 「스레드에는 링크주소 다 올려」 → 「댓글로」",
-   "reviewed_content_hash": "3e490afa6276065bea9dc7bf8c86fbe79a41b4a702257431fd88c149c6741084"
+   "source_message_id": "df461990-e51b-89bb-9df3-e4119d23eb5e",
+   "approval_quote": "올영 스레드를 이 5개로 20:40에 올릴까요? → 「5개 확정」",
+   "reviewed_content_hash": "77f5c2def0fbe5a37a2e67a7e1d4a58d2efafc7c3566b86913c29a9299ca0506"
   },
-  "approved_content_hash": "3e490afa6276065bea9dc7bf8c86fbe79a41b4a702257431fd88c149c6741084"
+  "approved_content_hash": "77f5c2def0fbe5a37a2e67a7e1d4a58d2efafc7c3566b86913c29a9299ca0506"
  }
 ]
