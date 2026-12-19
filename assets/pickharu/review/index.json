@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-oliveyoung-awards-v1",
+   "title": "올리브영 어워즈 릴스 v1 (18초 · 표지 A)",
+   "kind": "video",
+   "video": "rl-oliveyoung-awards-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "Codex #217 원고대로 5장: 크림 2종 비교 → 크림은 얇게 → 세럼→크림 → 팩트 T존 → 댓글 질문. 공식 상품 이미지만, 음악 Glow Up. 제휴 링크 넣으면 표지 B(고지 2줄)로 바꿈. 자리 제안 12/19(토) 20:30",
+   "created": "2026-12-19T09:53:06+09:00",
+   "v": 1797641586
+  },
+  {
    "id": "rl-daegu-daejeon-popups-v1",
    "title": "대구·대전 연말 팝업 릴스 (대전 포함 18초·예약 전)",
    "kind": "video",
@@ -7007,5 +7018,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-18T14:08:29+09:00"
+ "updated": "2026-12-19T09:53:06+09:00"
 }
