@@ -3027,7 +3027,7 @@
   ],
   "publish_at": "2026-12-19T20:40+09:00",
   "expires_at": "2026-12-20T12:00+09:00",
-  "status": "올리는 중",
+  "status": "올림",
   "approved_by": "희야",
   "review_approval": {
    "decision": "final_approve",
@@ -3038,6 +3038,12 @@
    "approval_quote": "첫 줄에 추가하고 20:40 유지",
    "reviewed_content_hash": "4a4f36bee5b63f14bdb79c556a2864026d88409cc9e736252a8619f8512398b7"
   },
-  "approved_content_hash": "4a4f36bee5b63f14bdb79c556a2864026d88409cc9e736252a8619f8512398b7"
+  "approved_content_hash": "4a4f36bee5b63f14bdb79c556a2864026d88409cc9e736252a8619f8512398b7",
+  "post_id": "18111233366209500",
+  "published_at": "2026-12-19T20:40+09:00",
+  "reply_id": "18084910949399518",
+  "thread_ids": [
+   "18122183042079840"
+  ]
  }
 ]
