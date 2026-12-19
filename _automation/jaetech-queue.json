@@ -4003,7 +4003,17 @@
   ],
   "source_checked_at": "2026-12-17",
   "note": "초안(10 작성 12/17). 희야 확정 전 예약 X. 체험판 링크 X. 네 칸 이름은 글쓴이 제안으로 명시. 운영기획 12/20 base(판매) 13:00 자리 피해 20:30.",
-  "approved_by": "희야 2026-12-18 「부업·재테크 스레드: 「확정」」 (통합센터 (4) 채팅, dailyfit 부업 2편 12/20 20:30·재테크 2편 12/22 21:00)"
+  "approved_by": "희야 2026-12-18 「부업·재테크 스레드: 「확정」」 (통합센터 (4) 채팅, dailyfit 부업 2편 12/20 20:30·재테크 2편 12/22 21:00)",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261220-sidejob-02",
+   "at": "2026-12-18T18:26:58+09:00",
+   "via": "chat",
+   "source_message_id": "a16fa44d-0841-4e7c-b83d-9ffcba3ec70f",
+   "approval_quote": "부업·재테크 스레드: 「확정」",
+   "reviewed_content_hash": "fd6865e49ea9f7252794a20f9ea554d991de7deb0b04d332aff35d0ba8d2f261"
+  },
+  "approved_content_hash": "fd6865e49ea9f7252794a20f9ea554d991de7deb0b04d332aff35d0ba8d2f261"
  },
  {
   "channel": "threads-heeya",
@@ -4026,7 +4036,17 @@
   ],
   "source_checked_at": "2026-12-09",
   "note": "초안(10 작성 12/17). 희야 확정 전 예약 X. 체험판(노션 7-4077) 링크 X. 카드 금액은 블로그와 같은 가정 예시. 운영기획 12/22 base(AI 팁) 13:00 자리 피해 릴스 20:30 뒤 21:00.",
-  "approved_by": "희야 2026-12-18 「부업·재테크 스레드: 「확정」」 (통합센터 (4) 채팅, dailyfit 부업 2편 12/20 20:30·재테크 2편 12/22 21:00)"
+  "approved_by": "희야 2026-12-18 「부업·재테크 스레드: 「확정」」 (통합센터 (4) 채팅, dailyfit 부업 2편 12/20 20:30·재테크 2편 12/22 21:00)",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261222-jaetech-02",
+   "at": "2026-12-18T18:26:58+09:00",
+   "via": "chat",
+   "source_message_id": "a16fa44d-0841-4e7c-b83d-9ffcba3ec70f",
+   "approval_quote": "부업·재테크 스레드: 「확정」",
+   "reviewed_content_hash": "426d220f6dae868029257731920b4a956fbb7bf477274eea9134d5de3d1df195"
+  },
+  "approved_content_hash": "426d220f6dae868029257731920b4a956fbb7bf477274eea9134d5de3d1df195"
  },
  {
   "channel": "threads-heeya",

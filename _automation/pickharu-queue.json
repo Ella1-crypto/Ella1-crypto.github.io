@@ -2954,11 +2954,21 @@
   "images": [
    "assets/pickharu/tcard-20261217-musinsa-used-festival.png"
   ],
-  "publish_at": "2026-12-18T20:30+09:00",
+  "publish_at": "2026-12-19T12:30+09:00",
   "expires_at": "2026-12-30T11:00+09:00",
-  "status": "실패",
-  "note": "구체적인 초안 최종승인 증거 없음 — 검수 전 게시 차단",
-  "approved_by": "희야 2026-12-18 「무신사 ok」+「무신사 가능한 빨리」 (통합센터 (4) 채팅, pick.haru__1 스레드 가장 빠른 자리 12/18 20:30)"
+  "status": "예약",
+  "note": "초안(10 작성 12/17). 12/18 20:30 예약은 review_approval 증거 누락으로 게이트 차단(실패) → 증거 넣고 12/19 12:30 재예약(통합센터). 사실=뉴시스·전자신문 12/17 보도. 무신사 큐레이터 제외 → 제휴 링크 없음.",
+  "approved_by": "희야 2026-12-18 「무신사 ok」+「무신사 가능한 빨리」 (통합센터 (4) 채팅, pick.haru__1 스레드 가장 빠른 자리 12/18 20:30)",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261220-musinsa-used-festival",
+   "at": "2026-12-18T18:26:50+09:00",
+   "via": "chat",
+   "source_message_id": "c768fd0f-0497-4a0e-bdc5-0f82df06bb7b",
+   "approval_quote": "무신사 가능한 빨리",
+   "reviewed_content_hash": "e6a9ba83988d02faa5680233d6c0c9f2a23f1e820fd0bd6ffb091d74d906924b"
+  },
+  "approved_content_hash": "e6a9ba83988d02faa5680233d6c0c9f2a23f1e820fd0bd6ffb091d74d906924b"
  },
  {
   "id": "info-20261219-black-outfits",
