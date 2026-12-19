@@ -2997,7 +2997,17 @@
   "expires_at": "2026-12-24T23:00+09:00",
   "status": "예약",
   "note": "초안(10 작성 12/18). 희야 확정 전 예약 X. 대안 12/19 18:55. 사실=게임뷰·ZDNet 12/17 보도(blog_design/posts/20261219_naver-highend-holiday-sale/FACTS.md)(쿠폰 3종·패밀리 세일 A.P.C.·골든구스·투미 최대 80%·어드벤트 코치·몽블랑·메종 마르지엘라·프라다 뷰티·버버리 뷰티·멤버십 2% 일부 제외). 15만→12만은 20% 쿠폰 적용 상품 가정 예시. 원고 존댓말→pick.haru 반말로. 이미지 없음(필요하면 카드 1장 추가). 12/18 03 근거로 수정: 배송비·쿠폰 중복 문구 삭제, 금액은 기사 숫자 계산값으로 표기. 12/19 희야 「바로가는 링크 달아줘」: 첫 댓글 맨 위에 하이엔드 HOLIDAY 탭 주소(waffle-promotion/event/6ae80d12…), 하이엔드 홈 주소는 뺌(링크 3개 유지). 12/19 희야 「하이엔드 홈 주소만 넣어」: 바로가기 링크를 HOLIDAY 탭 대신 하이엔드 홈으로. 12/19 희야 「홈 링크만 남겨」: 보도 링크 2개 뺌, 링크는 하이엔드 홈 1개.",
-  "approved_by": "희야 2026-12-19 「하이엔드 스레드(수정본 e7cf0a2)는 오늘 12/19 18:55에 올려요」 (10 세션 채팅)"
+  "approved_by": "희야 2026-12-19 「하이엔드 스레드(수정본 e7cf0a2)는 오늘 12/19 18:55에 올려요」 (10 세션 채팅)",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261220-naver-highend-holiday",
+   "at": "2026-12-19T09:41:53+09:00",
+   "via": "chat",
+   "source_message_id": "c2067935-c1dd-40ec-afb9-37906121d986",
+   "approval_quote": "희야 답: 하이엔드 스레드(수정본 e7cf0a2)는 오늘 12/19 18:55에 올려요. (뒤이어 희야 요청으로 첫 댓글 링크만 바꿈: 「바로가는 링크 달아줘」→「하이엔드 홈 주소만 넣어」→「홈 링크만 남겨」 cmsg_016Z64ztBBQzdbiJwxpWvDbfA9mSuAVmFXZxqnm6VdYqia)",
+   "reviewed_content_hash": "46610b744d188e32a5aba93aa212f647cccaa474656616136e0d0767de7d54e9"
+  },
+  "approved_content_hash": "46610b744d188e32a5aba93aa212f647cccaa474656616136e0d0767de7d54e9"
  },
  {
   "id": "oy-20261219-awards-order",
