@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-kakao-171-huxley-monchhichi-v2",
+   "title": "카카오 연말 선물 171 헉슬리 몬치치 핸드크림 릴스 v2 15.9초",
+   "kind": "video",
+   "video": "rl-kakao-171-huxley-monchhichi-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "v2: 희야가 고른 훅으로 표지 두 줄·첫 TTS만 교체 · 상품별 1편 · 168 판(가운데 정렬·상세 상품 컷+설명·TTS +52%) · 음악 jingle-bells-disco-instrumental(메타) · 15.9초",
+   "created": "2026-12-20T13:19:04+09:00",
+   "v": 1797740344
+  },
+  {
    "id": "rl-kakao-169-booie-hotpack-v2",
    "title": "카카오 연말 선물 169 부이 붕어빵 핫팩 릴스 v2 17.6초",
    "kind": "video",
@@ -7208,5 +7219,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-20T13:10:46+09:00"
+ "updated": "2026-12-20T13:19:04+09:00"
 }
