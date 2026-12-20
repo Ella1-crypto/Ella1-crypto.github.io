@@ -6,10 +6,11 @@
    "kind": "video",
    "video": "rl-kakao-yearend-gift/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "archived",
    "changes": "A안 상품별 11장 · 표지만 움직임 · 임시 훅 · 비비앙 가격 ○○ · 음악 Deck the Halls B(CC BY, 첫 댓글 출처)",
    "created": "2026-12-20T10:17:53+09:00",
-   "v": 1797729473
+   "v": 1797729473,
+   "replaced_by": "희야 12/20 「내려」 — 상품별 릴스 9편으로 바뀜"
   },
   {
    "id": "rl-oliveyoung-awards-v5",
@@ -7073,5 +7074,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-20T10:17:53+09:00"
+ "updated": "2026-12-20T10:29:12+09:00"
 }
