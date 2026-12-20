@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-kakao-174-whipped",
+   "title": "카카오 연말 선물 174 휩드 바디 세트 릴스 v1 15.7초 (예약 X)",
+   "kind": "video",
+   "video": "rl-kakao-174-whipped/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "상품별 1편 · 168 판(가운데 정렬·상세 상품 컷+설명·TTS +52%) · 음악 sugarplum-dancefloor(메타) · 15.7초",
+   "created": "2026-12-20T11:50:10+09:00",
+   "v": 1797735010
+  },
+  {
    "id": "rl-kakao-173-aromatica",
    "title": "카카오 연말 선물 173 아로마티카 바디 3종&괄사 릴스 v1 17.7초 (예약 X)",
    "kind": "video",
@@ -7164,5 +7175,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-20T11:42:58+09:00"
+ "updated": "2026-12-20T11:50:10+09:00"
 }
