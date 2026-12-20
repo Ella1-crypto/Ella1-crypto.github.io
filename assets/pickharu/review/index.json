@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-kakao-173-aromatica-v2",
+   "title": "카카오 연말 선물 173 아로마티카 바디 3종&괄사 릴스 v2 17.5초",
+   "kind": "video",
+   "video": "rl-kakao-173-aromatica-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "v2: 희야가 고른 훅으로 표지 두 줄·첫 TTS만 교체 · 상품별 1편 · 168 판(가운데 정렬·상세 상품 컷+설명·TTS +52%) · 음악 jingle-bells-disco-instrumental(메타) · 17.5초",
+   "created": "2026-12-20T13:30:40+09:00",
+   "v": 1797741040
+  },
+  {
    "id": "rl-kakao-172-bibiang-v2",
    "title": "카카오 연말 선물 172 비비앙 핸드크림 릴스 v2 16.0초",
    "kind": "video",
@@ -7230,5 +7241,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-20T13:24:52+09:00"
+ "updated": "2026-12-20T13:30:40+09:00"
 }
