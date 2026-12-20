@@ -17,10 +17,11 @@
    "kind": "video",
    "video": "rl-kakao-168-dearA/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "수정",
    "changes": "상품별 1편 · 가운데 정렬 · 상세 상품 컷 5장 추가(얼굴 X) · 장마다 설명 · TTS +52% · 음악 Deck the Halls B 낮게 · 26.9초",
    "created": "2026-12-20T10:32:43+09:00",
-   "v": 1797730363
+   "v": 1797730363,
+   "replaced_by": "rl-kakao-168-dearA-v2"
   },
   {
    "id": "rl-kakao-yearend-gift",
@@ -7096,5 +7097,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-20T10:56:13+09:00"
+ "updated": "2026-12-20T10:56:23+09:00"
 }
