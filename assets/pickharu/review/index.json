@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-kakao-yearend-gift",
+   "title": "카카오 연말 선물 9가지 릴스 A안 (예약 X)",
+   "kind": "video",
+   "video": "rl-kakao-yearend-gift/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "A안 상품별 11장 · 표지만 움직임 · 임시 훅 · 비비앙 가격 ○○ · 음악 Deck the Halls B(CC BY, 첫 댓글 출처)",
+   "created": "2026-12-20T10:17:53+09:00",
+   "v": 1797729473
+  },
+  {
    "id": "rl-oliveyoung-awards-v5",
    "title": "올리브영 어워즈 릴스 v5 (음악만 Pink Confetti · 12/19 20:30 예약)",
    "kind": "video",
@@ -7062,5 +7073,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-19T10:59:06+09:00"
+ "updated": "2026-12-20T10:17:53+09:00"
 }
