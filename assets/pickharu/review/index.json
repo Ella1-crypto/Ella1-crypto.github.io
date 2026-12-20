@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-kakao-168-dearA-v3",
+   "title": "카카오 연말 선물 168 디어에이 릴스 v3 17.1초 (예약 X)",
+   "kind": "video",
+   "video": "rl-kakao-168-dearA-v3/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "15~18초: 거울·제형 장 빼고 낭독 줄임(속도 그대로) · 음악 Sugarplum Dancefloor(메타) · 17.1초",
+   "created": "2026-12-20T11:03:27+09:00",
+   "v": 1797732207
+  },
+  {
    "id": "rl-kakao-168-dearA-v2",
    "title": "카카오 연말 선물 168 디어에이 릴스 v2 (예약 X)",
    "kind": "video",
@@ -7097,5 +7108,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-20T10:56:23+09:00"
+ "updated": "2026-12-20T11:03:27+09:00"
 }
