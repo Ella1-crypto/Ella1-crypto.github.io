@@ -17,10 +17,11 @@
    "kind": "video",
    "video": "rl-kakao-168-dearA-v2/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "수정",
    "changes": "음악만 바꿈: Deck the Halls B → Sugarplum Dancefloor(Oshi, 메타 사운드 컬렉션), 첫 댓글 CC BY 출처 줄 뺌",
    "created": "2026-12-20T10:56:13+09:00",
-   "v": 1797731773
+   "v": 1797731773,
+   "replaced_by": "rl-kakao-168-dearA-v3"
   },
   {
    "id": "rl-kakao-168-dearA",
@@ -7108,5 +7109,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-20T11:03:27+09:00"
+ "updated": "2026-12-20T11:08:44+09:00"
 }
