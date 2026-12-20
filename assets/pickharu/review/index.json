@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-kakao-168-dearA-v2",
+   "title": "카카오 연말 선물 168 디어에이 릴스 v2 (예약 X)",
+   "kind": "video",
+   "video": "rl-kakao-168-dearA-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "음악만 바꿈: Deck the Halls B → Sugarplum Dancefloor(Oshi, 메타 사운드 컬렉션), 첫 댓글 CC BY 출처 줄 뺌",
+   "created": "2026-12-20T10:56:13+09:00",
+   "v": 1797731773
+  },
+  {
    "id": "rl-kakao-168-dearA",
    "title": "카카오 연말 선물 168 디어에이 릴스 v1 (예약 X)",
    "kind": "video",
@@ -7085,5 +7096,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-20T10:32:43+09:00"
+ "updated": "2026-12-20T10:56:13+09:00"
 }
