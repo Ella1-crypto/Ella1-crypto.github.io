@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "id": "cards-musinsa-kitty-1221",
+   "title": "무신사 AEAE 키티 카드 5장 (12/21 희야 「그대로 써」)",
+   "kind": "cards",
+   "images": [
+    "cards-musinsa-kitty-1221/01.jpg",
+    "cards-musinsa-kitty-1221/02.jpg",
+    "cards-musinsa-kitty-1221/03.jpg",
+    "cards-musinsa-kitty-1221/04.jpg",
+    "cards-musinsa-kitty-1221/05.jpg"
+   ],
+   "state": "검수 중",
+   "changes": "사진 4장만(키티 집업·5패널·트루퍼·다운), 1~3장 집업 모델 컷 그대로(희야 OK), 4장 비니 조건 가격 아래 · 캡션·첫 댓글은 03_ig_cards.md · Codex 교차검수 대기",
+   "created": "2026-12-21T15:41:44+09:00",
+   "v": 1797835304
+  },
+  {
    "id": "rl-kakao-176-booie-kitty-camera-v2",
    "title": "카카오 연말 선물 176 부이 헬로키티 카메라 릴스 v2 17.0초",
    "kind": "video",
@@ -7263,5 +7279,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-20T13:43:14+09:00"
+ "updated": "2026-12-21T15:41:44+09:00"
 }
