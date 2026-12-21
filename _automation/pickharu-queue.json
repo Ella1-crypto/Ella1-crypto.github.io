@@ -3377,5 +3377,144 @@
    "scope": "이미지만 레퍼 5장+상품컷 모음 6장 캐러셀로 변경, 첫 댓글 출처 5개. 본문·링크·12/25 20:30 그대로"
   },
   "approved_content_hash": "03355d6e27906ac4b325ccbdb5b85d3e1cd6d360839de5ae28437702c8235a98"
+ },
+ {
+  "id": "info-20261222-cider-popup",
+  "kind": "정보",
+  "label": "더현대 서울 샵사이다 팝업 (블로그 12/22 11:30 짝)",
+  "publish_at": "2026-12-22T12:00+09:00",
+  "text": "더현대 서울 5층에 샵사이다 팝업 열려 있어. 12/31까지야.\n헬로키티·해리포터 협업 옷을 직접 입어 볼 수 있는 옷장 콘셉트래 🎀",
+  "reply": "현장 혜택(브랜드 안내 기준)\n· 8만 원 이상 구매 키링, 10만 원 이상 에코백 — 둘 다 주는지·잔여 수량은 현장 확인\n· 앱 설치+가입하면 액세서리 럭키드로 참여\n· 인스타에 팝업 글 올리면 포토부스, 스티커는 1인 1장 선착순\n입장료·예약은 공식 안내를 못 찾았어. 가기 전에 더현대 서울 영업시간 확인!\n근거 ▶ https://www.peoplegate.co.kr/2026/12/news-cider-the-hyundai-seoul-dream-holiday-closet-popup-2026.html",
+  "images": [],
+  "sources": [
+   "https://www.peoplegate.co.kr/2026/12/news-cider-the-hyundai-seoul-dream-holiday-closet-popup-2026.html"
+  ],
+  "note": "초안 ~/sns/pickharu/data/find/cider-popup-20261221/01_threads.md, FACTS 같은 폴더. 권한 확인된 사진 없어 글만. Codex 검수 전 희야 지시로 예약.",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "status": "예약",
+  "source_checked_at": "2026-12-21",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261222-cider-popup",
+   "at": "2026-12-21T20:40:00+09:00",
+   "via": "chat",
+   "source_message_id": "hub4-20261221-threads-batch",
+   "approval_quote": "스레드도 지금 예약해 / 출처는 밝히고 / 스레드도 사진 올릴때 얼굴 빼고 예약해",
+   "reviewed_content_hash": "4066a31b3c3fb7da90ed99941de089a5e4ecd94d9e9a0e6c4ea3ee4ede74d692",
+   "scope": "Codex 검수 기다리지 않고 초안 v1 그대로 제안 자리에 예약(희야). 사진은 얼굴 X, 출처 첫 댓글."
+  },
+  "approved_content_hash": "4066a31b3c3fb7da90ed99941de089a5e4ecd94d9e9a0e6c4ea3ee4ede74d692",
+  "approved_by": "희야 2026-12-21 통합센터 (4): 「스레드도 지금 예약해」 + 「출처는 밝히고」 + 「스레드도 사진 올릴때 얼굴 빼고 예약해」",
+  "approval_source": "통합센터 (4) 채팅 2026-12-21 20:40",
+  "approved_at": "2026-12-21T20:40:00+09:00"
+ },
+ {
+  "id": "info-20261223-4910-holiday",
+  "kind": "정보",
+  "label": "4910 홀리데이 쿠폰 적용가 (블로그 12/23 11:30 짝)",
+  "publish_at": "2026-12-23T12:00+09:00",
+  "text": "4910 지금 쿠폰 적용가가 꽤 내려가 있어 🖤\n눕시 온볼 자켓 185,920원(60%), 미스터제이슨 핀턱 와이드 27,930원(72%), 스웨이드 더비 24,430원(74%).\n남성 플랫폼이라 사이즈는 실측표로 보고 고르면 돼. 12/21 15:26 기준이야.",
+  "reply": "눕시 온볼 https://4910.kr/goods/10682851\n핀턱 와이드 https://4910.kr/goods/48674314\n더비슈즈 https://4910.kr/goods/44132739\n쿠폰 조건은 결제 화면에서 최종가 확인! 가진 옷 어깨·총장이랑 실측 비교하고 담아.\n사진 출처: 4910 각 상품 페이지 (제휴 링크 아님)",
+  "images": [
+   "assets/pickharu/tcard-20261223-4910-holiday.jpg"
+  ],
+  "sources": [
+   "https://4910.kr/goods/10682851",
+   "https://4910.kr/goods/48674314",
+   "https://4910.kr/goods/44132739",
+   "https://4910.kr/goods/77152843"
+  ],
+  "note": "초안 ~/sns/pickharu/data/find/4910-holiday-20261221/01_threads.md, FACTS 같은 폴더. 이미지 상품컷 4장 모음(얼굴 X, 니트는 목 아래 크롭), 출처 첫 댓글. 제휴 미확인→일반 링크·고지 없음.",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "status": "예약",
+  "source_checked_at": "2026-12-21",
+  "approved_by": "희야 2026-12-21 통합센터 (4): 「스레드도 지금 예약해」 + 「출처는 밝히고」 + 「스레드도 사진 올릴때 얼굴 빼고 예약해」",
+  "approval_source": "통합센터 (4) 채팅 2026-12-21 20:40",
+  "approved_at": "2026-12-21T20:40:00+09:00",
+  "thread": [
+   "크롭 니트 24,360원 https://4910.kr/goods/77152843"
+  ],
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261223-4910-holiday",
+   "at": "2026-12-21T20:40:00+09:00",
+   "via": "chat",
+   "source_message_id": "hub4-20261221-threads-batch",
+   "approval_quote": "스레드도 지금 예약해 / 출처는 밝히고 / 스레드도 사진 올릴때 얼굴 빼고 예약해",
+   "reviewed_content_hash": "e44c2ce347180d0ab9684be39059a36f5e84452d751491dd9428a28bda5bcaab",
+   "scope": "초안 v1 그대로 예약, 링크 4개 중 1개는 답글로(첫 댓글 링크 1~3개 규칙). 사진 얼굴 X, 출처 첫 댓글."
+  },
+  "approved_content_hash": "e44c2ce347180d0ab9684be39059a36f5e84452d751491dd9428a28bda5bcaab"
+ },
+ {
+  "id": "info-20261223-musinsa-aeae-kitty",
+  "kind": "정보",
+  "label": "무신사 브랜드위크 AEAE 키티 (블로그 12/23 20:00 짝)",
+  "publish_at": "2026-12-23T20:30+09:00",
+  "text": "키티 후디랑 래글런 티, 겨울엔 어느 쪽이 더 자주 손 갈까 🎀\nAEAE 헬로키티 로고 후디 87,720원(32%), 하우스 그래픽 래글런 티 83,390원(23%).\n후디는 데님에 하나만, 래글런은 단색 가디건 아래 겹쳐 입는 용도야. 무신사 여성 브랜드위크 12/28까지.",
+  "reply": "로고 후디 차콜 브라운 https://www.musinsa.com/products/7438075\n래글런 티 베이지 https://www.musinsa.com/products/7437971\n패턴 집업 후디 카키 128,520원 https://www.musinsa.com/products/7439020\n12/21 상품 상세 표시가야. 쿠폰 적용가·옵션별 재고는 담기 전에 확인!\n사진 출처: 무신사 패턴 집업 후디 상품 페이지 (제휴 링크 아님)",
+  "images": [
+   "assets/pickharu/tcard-20261223-musinsa-aeae-kitty.jpg"
+  ],
+  "sources": [
+   "https://www.musinsa.com/products/7438075",
+   "https://www.musinsa.com/products/7437971",
+   "https://www.musinsa.com/products/7439020"
+  ],
+  "note": "초안 ~/sns/pickharu/data/find/musinsa-women-brandweek-20261221/01_threads.md, FACTS 같은 폴더. 이미지 7439020 모델컷 얼굴 아래 크롭 1장, 출처 첫 댓글.",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "status": "예약",
+  "source_checked_at": "2026-12-21",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261223-musinsa-aeae-kitty",
+   "at": "2026-12-21T20:40:00+09:00",
+   "via": "chat",
+   "source_message_id": "hub4-20261221-threads-batch",
+   "approval_quote": "스레드도 지금 예약해 / 출처는 밝히고 / 스레드도 사진 올릴때 얼굴 빼고 예약해",
+   "reviewed_content_hash": "27aa9e438dbef6f6395cfdbee3934447b6d422e47f32ffe96c2063a5a61c1853",
+   "scope": "Codex 검수 기다리지 않고 초안 v1 그대로 제안 자리에 예약(희야). 사진은 얼굴 X, 출처 첫 댓글."
+  },
+  "approved_content_hash": "27aa9e438dbef6f6395cfdbee3934447b6d422e47f32ffe96c2063a5a61c1853",
+  "approved_by": "희야 2026-12-21 통합센터 (4): 「스레드도 지금 예약해」 + 「출처는 밝히고」 + 「스레드도 사진 올릴때 얼굴 빼고 예약해」",
+  "approval_source": "통합센터 (4) 채팅 2026-12-21 20:40",
+  "approved_at": "2026-12-21T20:40:00+09:00"
+ },
+ {
+  "id": "info-20261225-chiikawa-heat-curler",
+  "kind": "정보",
+  "label": "치이카와 히트 뷰러 (블로그 12/25 11:30 짝)",
+  "publish_at": "2026-12-25T12:00+09:00",
+  "text": "치이카와 얼굴 달린 히트 뷰러가 일본에서 나왔어.\n쇼비도 집게형이라 평소 뷰러처럼 집으면 되고, 일본 가격은 3,828엔(세금 포함)!",
+  "reply": "쇼비도 공식몰 ▶ https://www.sho-bionlinestore.jp/c/DMItem/CW14464\n라쿠텐 쇼비도 공식점 ▶ https://item.rakuten.co.jp/cocobeaumo/cw14464/\n\n· 3,828엔 ≈ 31,800원 (100엔=831원 예시, 결제 수수료·배송비 빼고)\n· 공식몰은 해외 직배송을 안 해. 배대지 쓸 거면 리튬 전지 내장품이라 한국행 접수 되는지 먼저 물어보기\n· 일본도 12월 하순부터 매장마다 순차 발매라 재고는 그때그때 달라\n· 렌즈 낀 채로, 속눈썹 연장한 상태로는 쓰지 말래. 충전하면서 쓰는 것도 X\n사진 출처: 쇼비도 온라인스토어 상품 페이지 ©nagano",
+  "images": [
+   "assets/pickharu/tcard-20261225-chiikawa-curler.jpg"
+  ],
+  "sources": [
+   "https://www.sho-bionlinestore.jp/c/DMItem/CW14464",
+   "https://item.rakuten.co.jp/cocobeaumo/cw14464/"
+  ],
+  "note": "초안 ~/sns/pickharu/data/find/chiikawa-heat-curler-20261221/01_threads.md, FACTS 같은 폴더. 이미지 쇼비도 상품 배너(사람 부분 제외 크롭), 출처 첫 댓글(희야 「출처는 밝히고」). 제휴 없음.",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "status": "예약",
+  "source_checked_at": "2026-12-21",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261225-chiikawa-heat-curler",
+   "at": "2026-12-21T20:40:00+09:00",
+   "via": "chat",
+   "source_message_id": "hub4-20261221-threads-batch",
+   "approval_quote": "스레드도 지금 예약해 / 출처는 밝히고 / 스레드도 사진 올릴때 얼굴 빼고 예약해",
+   "reviewed_content_hash": "78ff18b786a5c8667e4fde7e6eb6942f6582cfeafebb1ca9a58c963552cde256",
+   "scope": "Codex 검수 기다리지 않고 초안 v1 그대로 제안 자리에 예약(희야). 사진은 얼굴 X, 출처 첫 댓글."
+  },
+  "approved_content_hash": "78ff18b786a5c8667e4fde7e6eb6942f6582cfeafebb1ca9a58c963552cde256",
+  "approved_by": "희야 2026-12-21 통합센터 (4): 「스레드도 지금 예약해」 + 「출처는 밝히고」 + 「스레드도 사진 올릴때 얼굴 빼고 예약해」",
+  "approval_source": "통합센터 (4) 채팅 2026-12-21 20:40",
+  "approved_at": "2026-12-21T20:40:00+09:00"
  }
 ]
