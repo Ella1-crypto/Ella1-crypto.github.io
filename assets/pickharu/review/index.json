@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-balletcore-velvet-v3",
+   "title": "발레코어 vs 벨벳 연말룩 릴스 v3 얼굴 X (12/26 09:30 예약)",
+   "kind": "video",
+   "video": "rl-balletcore-velvet-v3/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "희야 「릴스 올릴때 얼굴은 빼주고」: v2 판 그대로, 사진마다 턱 아래부터 크롭(흐림·모자이크 X), 얼굴 보이던 c08 체크 장 배경은 c07 아랫부분으로 교체, 음악 Dream Logic 그대로, 16.8초",
+   "created": "2026-12-21T18:52:36+09:00",
+   "v": 1797846756
+  },
+  {
    "id": "rl-balletcore-velvet-v2",
    "title": "발레코어 vs 벨벳 연말룩 릴스 v2 (예약 X, 제안 12/26 09:30)",
    "kind": "video",
@@ -7324,5 +7335,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-21T18:49:56+09:00"
+ "updated": "2026-12-21T18:52:36+09:00"
 }
