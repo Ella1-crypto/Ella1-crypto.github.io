@@ -1,6 +1,6 @@
 {
  "title": "오늘의 소재 후보",
- "checked_on": "2026-11-10",
+ "checked_on": "2026-12-22",
  "seeds": [
   "주방정리",
   "주방용품",
@@ -22,220 +22,220 @@
    "keyword": "스탠리텀블러",
    "category": "생활",
    "commission": "2% 안팎",
-   "volume": "159300",
+   "volume": "95000",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 159300 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 95000 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 2,
    "keyword": "락앤락텀블러",
    "category": "생활",
    "commission": "2% 안팎",
-   "volume": "24270",
+   "volume": "20920",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 24270 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 20920 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 3,
    "keyword": "주방선반",
    "category": "생활",
    "commission": "2% 안팎",
-   "volume": "12820",
+   "volume": "14070",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 12820 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 14070 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 4,
-   "keyword": "일회용앞치마",
-   "category": "패션",
-   "commission": "3% 안팎",
-   "volume": "12080",
-   "competition": "중간",
-   "reviews": "[확인 불가]",
-   "trend": "[확인 불가]",
-   "reason": "월간 검색 12080 ≥ 300, 패션 3% 안팎, 경쟁 중간"
-  },
-  {
-   "rank": 5,
    "keyword": "밀폐용기",
    "category": "생활",
    "commission": "2% 안팎",
-   "volume": "11620",
+   "volume": "11800",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 11620 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 11800 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+  },
+  {
+   "rank": 5,
+   "keyword": "주방용품",
+   "category": "생활",
+   "commission": "2% 안팎",
+   "volume": "8090",
+   "competition": "중간",
+   "reviews": "[확인 불가]",
+   "trend": "[확인 불가]",
+   "reason": "월간 검색 8090 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 6,
    "keyword": "주방가위",
    "category": "생활",
    "commission": "2% 안팎",
-   "volume": "7220",
+   "volume": "7250",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 7220 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 7250 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 7,
-   "keyword": "주방저울",
-   "category": "생활",
-   "commission": "2% 안팎",
-   "volume": "5580",
-   "competition": "중간",
-   "reviews": "[확인 불가]",
-   "trend": "[확인 불가]",
-   "reason": "월간 검색 5580 ≥ 300, 생활 2% 안팎, 경쟁 중간"
-  },
-  {
-   "rank": 8,
    "keyword": "헬스가방",
    "category": "패션",
    "commission": "3% 안팎",
-   "volume": "5420",
+   "volume": "7000",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 5420 ≥ 300, 패션 3% 안팎, 경쟁 중간"
+   "reason": "월간 검색 7000 ≥ 300, 패션 3% 안팎, 경쟁 중간"
+  },
+  {
+   "rank": 8,
+   "keyword": "스텐밀폐용기",
+   "category": "생활",
+   "commission": "2% 안팎",
+   "volume": "6340",
+   "competition": "중간",
+   "reviews": "[확인 불가]",
+   "trend": "[확인 불가]",
+   "reason": "월간 검색 6340 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 9,
-   "keyword": "글라스락밀폐용기",
+   "keyword": "주방저울",
    "category": "생활",
    "commission": "2% 안팎",
-   "volume": "3990",
+   "volume": "4300",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 3990 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 4300 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 10,
-   "keyword": "락앤락밀폐용기",
+   "keyword": "글라스락밀폐용기",
    "category": "생활",
    "commission": "2% 안팎",
-   "volume": "3410",
+   "volume": "3780",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 3410 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 3780 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 11,
-   "keyword": "위생장갑",
-   "category": "패션",
-   "commission": "3% 안팎",
-   "volume": "3040",
+   "keyword": "락앤락밀폐용기",
+   "category": "생활",
+   "commission": "2% 안팎",
+   "volume": "3460",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 3040 ≥ 300, 패션 3% 안팎, 경쟁 중간"
+   "reason": "월간 검색 3460 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 12,
-   "keyword": "대용량밀폐용기",
+   "keyword": "주방정리",
    "category": "생활",
    "commission": "2% 안팎",
-   "volume": "1640",
+   "volume": "2830",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 1640 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 2830 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 13,
-   "keyword": "씽크대선반",
+   "keyword": "주방정리함",
    "category": "생활",
    "commission": "2% 안팎",
-   "volume": "1500",
+   "volume": "1650",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 1500 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 1650 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 14,
-   "keyword": "냉동지퍼백",
+   "keyword": "씽크대선반",
    "category": "생활",
    "commission": "2% 안팎",
-   "volume": "740",
+   "volume": "1560",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 740 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 1560 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 15,
-   "keyword": "수납정리",
+   "keyword": "지퍼락지퍼백",
    "category": "생활",
    "commission": "2% 안팎",
-   "volume": "680",
+   "volume": "970",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 680 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 970 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 16,
-   "keyword": "걸이형선반",
+   "keyword": "수납정리",
    "category": "생활",
    "commission": "2% 안팎",
-   "volume": "570",
+   "volume": "580",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 570 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 580 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 17,
-   "keyword": "주방용전자저울",
+   "keyword": "팬트리수납",
    "category": "생활",
    "commission": "2% 안팎",
-   "volume": "490",
+   "volume": "520",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 490 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 520 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 18,
-   "keyword": "주방그릇",
+   "keyword": "부산공유주방",
    "category": "생활",
    "commission": "2% 안팎",
-   "volume": "470",
+   "volume": "360",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 470 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 360 ≥ 300, 생활 2% 안팎, 경쟁 중간"
   },
   {
    "rank": 19,
-   "keyword": "스테인리스밀폐용기",
-   "category": "생활",
-   "commission": "2% 안팎",
-   "volume": "390",
+   "keyword": "이유식용기",
+   "category": "출산육아",
+   "commission": "3% 안팎",
+   "volume": "10680",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 390 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 10680 ≥ 300, 출산육아 3% 안팎, 경쟁 중간"
   },
   {
    "rank": 20,
-   "keyword": "주방조리도구",
-   "category": "생활",
+   "keyword": "커피잔",
+   "category": "식품",
    "commission": "2% 안팎",
-   "volume": "380",
+   "volume": "8820",
    "competition": "중간",
    "reviews": "[확인 불가]",
    "trend": "[확인 불가]",
-   "reason": "월간 검색 380 ≥ 300, 생활 2% 안팎, 경쟁 중간"
+   "reason": "월간 검색 8820 ≥ 300, 식품 2% 안팎, 경쟁 중간"
   }
  ]
 }
