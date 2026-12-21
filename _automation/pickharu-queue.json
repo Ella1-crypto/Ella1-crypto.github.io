@@ -3291,5 +3291,45 @@
    "scope": "카카오 고지 「제공 받습니다」 띄어쓰기만 수정(168은 16:00 재예약), 12/20 승인 내용 유지"
   },
   "approved_content_hash": "a0f48c3de8e911f5eed53e4754137b68c6e9873e8cde83419fda7c704fac4d71"
+ },
+ {
+  "id": "lp-20261222-wconcept-yearend-sale",
+  "kind": "링크프라이스",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "label": "W컨셉 이어 엔드 세일 추천템 (블로그 12/22 08:30 짝, 가디건·하프코트·폴라티)",
+  "publish_at": "2026-12-22T09:00+09:00",
+  "status": "예약",
+  "text": "W컨셉 연말 세일 쿠폰이 12/26 오전 10시까지야 🎀\n캐시미어 가디건이 61,160원(56%)까지 내려왔고,\n코트는 쥬시쥬디 하프코트 170,660원(52%)이 제일 눈에 띄어.\n쿠폰 되는 건 표시가에 이미 들어가 있어서, 보이는 값이 그 값이야.",
+  "reply": "[광고] 링크프라이스 제휴마케팅\n이 포스팅은 링크프라이스 제휴마케팅 활동의 일환으로, 구매 발생 시 일정액의 수수료를 제공받습니다.\n\n프론트로우 캐시미어 가디건 61,160원\nhttps://click.linkprice.com/click.php?m=wconcept&a=A100707445&l=9999&l_cd1=3&l_cd2=0&tu=https://www.wconcept.co.kr/Product/307181407\n\n12/21 오후 3시 가격이라 결제 화면에서 한 번 더 봐 줘!",
+  "thread": [
+   "쥬시쥬디 캐시미어 하프코트 170,660원\nhttps://click.linkprice.com/click.php?m=wconcept&a=A100707445&l=9999&l_cd1=3&l_cd2=0&tu=https://www.wconcept.co.kr/Product/307528557",
+   "리올그 폴라티 20,944원 (쿠폰 받으면 19,040원)\nhttps://click.linkprice.com/click.php?m=wconcept&a=A100707445&l=9999&l_cd1=3&l_cd2=0&tu=https://www.wconcept.co.kr/Product/301384476\n\n10개 전부는 블로그 「W컨셉 이어 엔드 세일 추천템 10개」에 정리해 뒀어"
+  ],
+  "images": [
+   "assets/pickharu/tcard-20261222-wconcept-yearend.png"
+  ],
+  "sources": [
+   "https://display.wconcept.co.kr/rn/promotion/170",
+   "https://www.wconcept.co.kr/Product/307181407",
+   "https://www.wconcept.co.kr/Product/307528557",
+   "https://www.wconcept.co.kr/Product/301384476"
+  ],
+  "source_checked_at": "2026-12-21",
+  "note": "초안 ~/sns/pickharu/data/find/wconcept-yearend-20261221/01_threads.md(v2), FACTS·LINKS 같은 폴더, 블로그 ~/sns/blog_design/posts/20261221_wconcept-yearend-sale. 링크 도착 10개 12/21 확인. 첫 댓글 링크 1개 + 답글 2개(링크프라이스는 댓글당 링크 1개 규칙).",
+  "approved_by": "희야 2026-12-21 통합센터 (4): 「그 시간으로 예약」 (12/22 09:00)",
+  "approval_source": "통합센터 (4) 채팅 2026-12-21 16:58",
+  "approved_at": "2026-12-21T16:58:00+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "lp-20261222-wconcept-yearend-sale",
+   "at": "2026-12-21T16:58:00+09:00",
+   "via": "chat",
+   "source_message_id": "hub4-20261221-wconcept-thread",
+   "approval_quote": "그 시간으로 예약",
+   "reviewed_content_hash": "e233a89547e60dba47ade220062ce99021707a728b87adb2d13c8dbf7ce82134",
+   "scope": "W컨셉 스레드 12/22 09:00 예약(통합센터 (4) 채팅, 텔레그램 초안 v2; 링크 배치만 댓글1+답글2로)"
+  },
+  "approved_content_hash": "e233a89547e60dba47ade220062ce99021707a728b87adb2d13c8dbf7ce82134"
  }
 ]
