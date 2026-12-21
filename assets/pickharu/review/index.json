@@ -17,10 +17,11 @@
    "kind": "video",
    "video": "rl-balletcore-velvet-v1/reel.mp4",
    "fps": 30,
-   "state": "검수 중",
+   "state": "반려",
    "changes": "16.4초 10장: 첫 2초 2분할 비교(a06·c03)만 움직이고 핀 코디 사진 한 장=한 판(희야 고른 5장+a02·c06·c10·c08), 가격 장에 W컨셉 상품 사진 작게 「비슷한 상품」, 가격 12/21 표시가, 음악 Jingle Bells Disco(메타)",
    "created": "2026-12-21T17:29:38+09:00",
-   "v": 1797841778
+   "v": 1797841778,
+   "replaced_by": "rl-balletcore-velvet-v2"
   },
   {
    "id": "rl-wconcept-yearend-v1",
@@ -7323,5 +7324,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-21T18:37:11+09:00"
+ "updated": "2026-12-21T18:37:29+09:00"
 }
