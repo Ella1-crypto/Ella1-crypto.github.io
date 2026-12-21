@@ -1,0 +1,2279 @@
+{
+ "account": "ig-pickharu",
+ "handle": "pick.haru.daily",
+ "collected_at": "2026-12-21T09:12+09:00",
+ "window_days": 45,
+ "profile": {
+  "followers": 17,
+  "media_count": 86
+ },
+ "posts": {
+  "ig-skims-collage-1106-final": {
+   "media_id": null,
+   "format": "carousel",
+   "published_at": "2026-11-06T16:42+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-clip-jt-20261107-tint-gray": {
+   "media_id": null,
+   "format": "carousel",
+   "published_at": "2026-11-07T08:01+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "rl-clip-jt-20261107-tint-gray": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-11-07T08:10+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-yt06-clean-20261109": {
+   "media_id": "18128577109882803",
+   "format": "carousel",
+   "published_at": "2026-11-08T23:01:25+0000",
+   "permalink": "https://www.instagram.com/p/Dff439NE7s3/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt06-clean-20261109": {
+   "media_id": "18132997561842500",
+   "format": "reel",
+   "published_at": "2026-11-09T00:58:39+0000",
+   "permalink": "https://www.instagram.com/reel/DfgGM-eSiV0/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-ad-inpock-049-hand-warmer": {
+   "media_id": "18066442421792170",
+   "format": "carousel",
+   "published_at": "2026-11-09T11:30:45+0000",
+   "permalink": "https://www.instagram.com/p/DfhOoN8m_gg/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-ad-inpock-049-hand-warmer": {
+   "media_id": "18121212875067085",
+   "format": "reel",
+   "published_at": "2026-11-09T11:44:49+0000",
+   "permalink": "https://www.instagram.com/reel/DfhQD7MShRP/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-clip-jt-20261109-tint-gray": {
+   "media_id": "18128271988849705",
+   "format": "carousel",
+   "published_at": "2026-11-09T23:01:08+0000",
+   "permalink": "https://www.instagram.com/p/Dfido0sG6FI/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-clip-jt-20261109-tint-gray": {
+   "media_id": "18091863812677861",
+   "format": "reel",
+   "published_at": "2026-11-10T00:52:47+0000",
+   "permalink": "https://www.instagram.com/reel/DfiqWhiyrEc/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-ad-inpock-050-chiikawa-magnet-keyring": {
+   "media_id": "18082008167720766",
+   "format": "carousel",
+   "published_at": "2026-11-10T03:30:33+0000",
+   "permalink": "https://www.instagram.com/p/Dfi8eAFGi9G/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-ad-inpock-050-chiikawa-magnet-keyring": {
+   "media_id": "18135210880750757",
+   "format": "reel",
+   "published_at": "2026-11-10T04:05:25+0000",
+   "permalink": "https://www.instagram.com/reel/DfjAaTDy7L_/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-redesign-sale-calendar-1": {
+   "media_id": "18090139292282055",
+   "format": "carousel",
+   "published_at": "2026-11-10T07:30:44+0000",
+   "permalink": "https://www.instagram.com/p/DfjX9QxiZs3/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-redesign-sale-calendar-1": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-11-10T16:40+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-ad-inpock-051-kitty-seatbelt-cover": {
+   "media_id": "18030119612916747",
+   "format": "carousel",
+   "published_at": "2026-11-10T11:30:50+0000",
+   "permalink": "https://www.instagram.com/p/DfjzbKnlxZb/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-ad-inpock-051-kitty-seatbelt-cover": {
+   "media_id": "17998261068022426",
+   "format": "reel",
+   "published_at": "2026-11-10T11:42:04+0000",
+   "permalink": "https://www.instagram.com/reel/Dfj0rjwyf-n/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-aitip-urgent-higgsfield": {
+   "media_id": "18120507355991204",
+   "format": "carousel",
+   "published_at": "2026-11-10T22:00:54+0000",
+   "permalink": "https://www.instagram.com/p/Dfk7hyCD_t6/",
+   "metrics": {
+    "likes": 1,
+    "comments": 3
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-aitip-urgent-higgsfield": {
+   "media_id": "17956639200295775",
+   "format": "reel",
+   "published_at": "2026-11-11T00:42:06+0000",
+   "permalink": "https://www.instagram.com/reel/DflN73jyAbD/",
+   "metrics": {
+    "likes": 1,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt08-clean-20261111": {
+   "media_id": "17954928192342042",
+   "format": "carousel",
+   "published_at": "2026-11-10T23:01:06+0000",
+   "permalink": "https://www.instagram.com/p/DflCbc5mNfK/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt08-clean-20261111": {
+   "media_id": "18108153383204753",
+   "format": "reel",
+   "published_at": "2026-11-11T00:49:33+0000",
+   "permalink": "https://www.instagram.com/reel/DflOnwuShtU/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-ad-inpock-001-kitty-apple-lamp": {
+   "media_id": "18077503196472260",
+   "format": "carousel",
+   "published_at": "2026-11-11T03:30:49+0000",
+   "permalink": "https://www.instagram.com/p/DflhS5HFxAp/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-ad-inpock-001-kitty-apple-lamp": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-11-11T12:40+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-yt01-clean-repost": {
+   "media_id": "18083514263424827",
+   "format": "carousel",
+   "published_at": "2026-11-11T06:31:26+0000",
+   "permalink": "https://www.instagram.com/p/Dfl19IhDdHK/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt01-clean-repost": {
+   "media_id": "18201776986379857",
+   "format": "reel",
+   "published_at": "2026-11-11T09:54:35+0000",
+   "permalink": "https://www.instagram.com/reel/DfmNLXsiHz6/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-redesign-oy-honey-3": {
+   "media_id": "18119926492807200",
+   "format": "carousel",
+   "published_at": "2026-11-11T07:31:08+0000",
+   "permalink": "https://www.instagram.com/p/Dfl8yXmDXkE/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-redesign-oy-honey-3": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-11-11T16:40+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-aitip-01-chatgpt-work": {
+   "media_id": "17946138243365627",
+   "format": "carousel",
+   "published_at": "2026-11-11T09:30:48+0000",
+   "permalink": "https://www.instagram.com/p/DfmKfa2mwiD/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-aitip-01-chatgpt-work": {
+   "media_id": "17945234544384236",
+   "format": "reel",
+   "published_at": "2026-11-11T09:57:28+0000",
+   "permalink": "https://www.instagram.com/reel/DfmNfHtijAq/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-ad-inpock-005-kitty-chair-cushion": {
+   "media_id": "18256194436312187",
+   "format": "carousel",
+   "published_at": "2026-11-11T11:30:42+0000",
+   "permalink": "https://www.instagram.com/p/DfmYNm3m1uR/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-ad-inpock-005-kitty-chair-cushion": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-11-11T20:40+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-ad-inpock-057-sanrio-tree-orgel": {
+   "media_id": "18220570258344878",
+   "format": "carousel",
+   "published_at": "2026-11-12T03:31:04+0000",
+   "permalink": "https://www.instagram.com/p/DfoGGyBjb44/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-ad-inpock-057-sanrio-tree-orgel": {
+   "media_id": "18474670789190690",
+   "format": "reel",
+   "published_at": "2026-11-12T04:26:04+0000",
+   "permalink": "https://www.instagram.com/reel/DfoMVaey4YK/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt02-clean-repost": {
+   "media_id": "18122541707076279",
+   "format": "carousel",
+   "published_at": "2026-11-12T06:31:13+0000",
+   "permalink": "https://www.instagram.com/p/DfoaugjlJBO/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt02-clean-repost": {
+   "media_id": "18120936482318759",
+   "format": "reel",
+   "published_at": "2026-11-12T09:56:54+0000",
+   "permalink": "https://www.instagram.com/reel/DfoyOSFCLXq/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-redesign-daiso-honey-2": {
+   "media_id": "18172406503467840",
+   "format": "carousel",
+   "published_at": "2026-11-12T07:31:00+0000",
+   "permalink": "https://www.instagram.com/p/DfohkzFoBbz/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-redesign-daiso-honey-2": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-11-12T16:40+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-aitip-02-generative-ai-manual": {
+   "media_id": "17948021961393513",
+   "format": "carousel",
+   "published_at": "2026-11-12T09:31:04+0000",
+   "permalink": "https://www.instagram.com/p/DfovTf9lNi9/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-aitip-02-generative-ai-manual": {
+   "media_id": "18103738406356807",
+   "format": "reel",
+   "published_at": "2026-11-12T09:58:55+0000",
+   "permalink": "https://www.instagram.com/reel/DfoycHziKL2/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-cj-kleague-sanrio-20261112": {
+   "media_id": "18138811774731863",
+   "format": "carousel",
+   "published_at": "2026-11-12T10:30:42+0000",
+   "permalink": "https://www.instagram.com/p/Dfo2IgalGze/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-cj-kleague-sanrio-20261112": {
+   "media_id": "17976952602169287",
+   "format": "reel",
+   "published_at": "2026-11-12T10:47:41+0000",
+   "permalink": "https://www.instagram.com/reel/Dfo3_IESrMF/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-ad-inpock-060-dareu-keyboard": {
+   "media_id": "18128827634488625",
+   "format": "reel",
+   "published_at": "2026-11-12T11:30:31+0000",
+   "permalink": "https://www.instagram.com/reel/Dfo88u_DOau/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt09-clean-20261113": {
+   "media_id": "18159149623469783",
+   "format": "carousel",
+   "published_at": "2026-11-12T23:01:22+0000",
+   "permalink": "https://www.instagram.com/p/DfqMCdwl810/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt09-clean-20261113": {
+   "media_id": "17913167991310052",
+   "format": "reel",
+   "published_at": "2026-11-13T00:52:06+0000",
+   "permalink": "https://www.instagram.com/reel/DfqYp_wSKVl/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-ad-inpock-003-kitty-toast-handwarmer": {
+   "media_id": null,
+   "format": "carousel",
+   "published_at": "2026-11-13T12:31+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "rl-ad-inpock-003-kitty-toast-handwarmer": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-11-13T12:40+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-yt03-clean": {
+   "media_id": "18067439093518815",
+   "format": "carousel",
+   "published_at": "2026-11-13T06:31:12+0000",
+   "permalink": "https://www.instagram.com/p/Dfq_hMJF2sD/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt03-clean": {
+   "media_id": "18110581181526937",
+   "format": "reel",
+   "published_at": "2026-11-13T10:22:04+0000",
+   "permalink": "https://www.instagram.com/reel/DfrZ6CGyPR7/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-aitip-03-chatgpt-masterclass": {
+   "media_id": "18116752781125638",
+   "format": "carousel",
+   "published_at": "2026-11-13T09:31:13+0000",
+   "permalink": "https://www.instagram.com/p/DfrUIe0l2uh/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-aitip-03-chatgpt-masterclass": {
+   "media_id": "18141168832631466",
+   "format": "reel",
+   "published_at": "2026-11-13T10:24:16+0000",
+   "permalink": "https://www.instagram.com/reel/DfraKRQSoqg/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-ad-inpock-004-kitty-3d-glass": {
+   "media_id": null,
+   "format": "carousel",
+   "published_at": "2026-11-13T20:31+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-ad-inpock-003-kitty-toast-handwarmer-v2": {
+   "media_id": null,
+   "format": "carousel",
+   "published_at": "2026-11-13T22:01+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-ad-inpock-004-kitty-3d-glass-v2": {
+   "media_id": "18015183803998488",
+   "format": "carousel",
+   "published_at": "2026-11-13T13:30:55+0000",
+   "permalink": "https://www.instagram.com/p/DfrvjYUFGcB/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt10-clean-20261114": {
+   "media_id": "18140219782633821",
+   "format": "carousel",
+   "published_at": "2026-11-13T23:01:24+0000",
+   "permalink": "https://www.instagram.com/p/Dfsw1lsj4Aw/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt10-clean-20261114": {
+   "media_id": "17909100063597869",
+   "format": "reel",
+   "published_at": "2026-11-13T23:57:39+0000",
+   "permalink": "https://www.instagram.com/reel/Dfs3OVByssI/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-ad-inpock-006-kitty-wedding-figure": {
+   "media_id": null,
+   "format": "carousel",
+   "published_at": "2026-11-14T12:31+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "rl-ad-inpock-006-kitty-wedding-figure": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-11-14T12:40+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-yt04-clean-repost": {
+   "media_id": "18120482564047196",
+   "format": "carousel",
+   "published_at": "2026-11-14T06:31:14+0000",
+   "permalink": "https://www.instagram.com/p/DftkUNtDjkN/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt04-clean-repost": {
+   "media_id": "18202117945391204",
+   "format": "reel",
+   "published_at": "2026-11-14T06:52:40+0000",
+   "permalink": "https://www.instagram.com/reel/DftmuGoilAD/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-aitip-04-best-generative-ai": {
+   "media_id": "18000070313830160",
+   "format": "carousel",
+   "published_at": "2026-11-14T09:31:12+0000",
+   "permalink": "https://www.instagram.com/p/Dft46Z0lz2P/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-aitip-04-best-generative-ai": {
+   "media_id": "17916225666512933",
+   "format": "reel",
+   "published_at": "2026-11-14T10:39:12+0000",
+   "permalink": "https://www.instagram.com/reel/DfuAnIByJmZ/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-ad-inpock-007-nars-liquid-blush": {
+   "media_id": null,
+   "format": "carousel",
+   "published_at": "2026-11-14T20:31+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "rl-ad-inpock-007-nars-liquid-blush": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-11-14T20:40+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-yt05-clean-repost": {
+   "media_id": "18127895563993941",
+   "format": "carousel",
+   "published_at": "2026-11-15T06:30:56+0000",
+   "permalink": "https://www.instagram.com/p/DfwJFkaDmcH/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt05-clean-repost": {
+   "media_id": "18128616142854531",
+   "format": "reel",
+   "published_at": "2026-11-15T08:17:04+0000",
+   "permalink": "https://www.instagram.com/reel/DfwVL5mSkZ_/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-ff-coat-20261115": {
+   "media_id": "18136379146777255",
+   "format": "carousel",
+   "published_at": "2026-11-15T11:31:20+0000",
+   "permalink": "https://www.instagram.com/p/DfwrdzyDjji/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-ff-coat-20261115": {
+   "media_id": "18107723201346760",
+   "format": "reel",
+   "published_at": "2026-11-15T11:48:28+0000",
+   "permalink": "https://www.instagram.com/reel/DfwtIgMyU_J/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-ad-inpock-002-kitty-star-magnet-v5": {
+   "media_id": null,
+   "format": "carousel",
+   "published_at": "2026-11-16T12:31+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "rl-ad-inpock-002-kitty-star-magnet-v5": {
+   "media_id": "18414544897083487",
+   "format": "reel",
+   "published_at": "2026-11-16T03:40:37+0000",
+   "permalink": "https://www.instagram.com/reel/DfyaVnfDIoU/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-hometown2-clean-repost": {
+   "media_id": "18650514658021057",
+   "format": "carousel",
+   "published_at": "2026-11-16T06:31:13+0000",
+   "permalink": "https://www.instagram.com/p/Dfyt58loDXv/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-hometown2-clean-repost": {
+   "media_id": "18123698633011459",
+   "format": "reel",
+   "published_at": "2026-11-16T10:08:49+0000",
+   "permalink": "https://www.instagram.com/reel/DfzGxShyd-F/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-ff-props-20261116": {
+   "media_id": "18183360463432756",
+   "format": "carousel",
+   "published_at": "2026-11-16T11:31:21+0000",
+   "permalink": "https://www.instagram.com/p/DfzQQJ7F5AE/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-ff-props-20261116": {
+   "media_id": "18083346722749185",
+   "format": "reel",
+   "published_at": "2026-11-16T11:44:19+0000",
+   "permalink": "https://www.instagram.com/reel/DfzRoMoSd2B/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-clip-r2-20261116-tint-gray": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-11-17T12:40+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-sale-calendar-2": {
+   "media_id": "18214821553366562",
+   "format": "carousel",
+   "published_at": "2026-11-17T07:31:16+0000",
+   "permalink": "https://www.instagram.com/p/Df1ZlWbFKDJ/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-aitip-05-kocca-ai-video-story": {
+   "media_id": "18140224360636194",
+   "format": "carousel",
+   "published_at": "2026-11-17T09:30:51+0000",
+   "permalink": "https://www.instagram.com/p/Df1nQ9qGdSS/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-aitip-05-kocca-ai-video-story": {
+   "media_id": "17911115028329994",
+   "format": "reel",
+   "published_at": "2026-11-17T10:54:42+0000",
+   "permalink": "https://www.instagram.com/reel/Df1wxsSyx9F/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-ff-ugg-20261117": {
+   "media_id": "18122672833944588",
+   "format": "carousel",
+   "published_at": "2026-11-17T11:30:53+0000",
+   "permalink": "https://www.instagram.com/p/Df11AHoEfDM/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-ff-ugg-20261117": {
+   "media_id": "18189529474420745",
+   "format": "reel",
+   "published_at": "2026-11-17T11:30:31+0000",
+   "permalink": "https://www.instagram.com/reel/Df10sdQy9ES/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-ff-extra20-20261117": {
+   "media_id": null,
+   "format": "carousel",
+   "published_at": "2026-11-17T21:12+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "rl-ff-extra20-20261117": {
+   "media_id": "17954728164339407",
+   "format": "reel",
+   "published_at": "2026-11-17T13:09:35+0000",
+   "permalink": "https://www.instagram.com/reel/Df2AJ0siilF/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt12-clean-20261118": {
+   "media_id": "18643813525038869",
+   "format": "carousel",
+   "published_at": "2026-11-17T23:00:54+0000",
+   "permalink": "https://www.instagram.com/p/Df3D-OkF-Ia/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt12-clean-20261118": {
+   "media_id": "18058807139806592",
+   "format": "reel",
+   "published_at": "2026-11-18T00:45:02+0000",
+   "permalink": "https://www.instagram.com/reel/Df3P2C_y79Z/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-ad-kakao-044-chiikawa-monitor-figure": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-11-18T12:40+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-aitip-06-kocca-generation-strategy": {
+   "media_id": "17968051521241607",
+   "format": "carousel",
+   "published_at": "2026-11-18T09:30:45+0000",
+   "permalink": "https://www.instagram.com/p/Df4MDTbAHly/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-aitip-06-kocca-generation-strategy": {
+   "media_id": "18137251510756012",
+   "format": "reel",
+   "published_at": "2026-11-18T09:45:11+0000",
+   "permalink": "https://www.instagram.com/reel/Df4NqdcCGaO/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt11-clean-20261118": {
+   "media_id": "17962324323080595",
+   "format": "carousel",
+   "published_at": "2026-11-18T11:31:06+0000",
+   "permalink": "https://www.instagram.com/p/Df4Z0tVF1qD/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt11-clean-20261118": {
+   "media_id": "18215181976366796",
+   "format": "reel",
+   "published_at": "2026-11-18T12:20:57+0000",
+   "permalink": "https://www.instagram.com/reel/Df4ffkCiJpi/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt13-clean-20261119": {
+   "media_id": "18134010646769407",
+   "format": "carousel",
+   "published_at": "2026-11-18T23:01:02+0000",
+   "permalink": "https://www.instagram.com/p/Df5oyBaDUEk/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt13-clean-20261119": {
+   "media_id": "18020082746951121",
+   "format": "reel",
+   "published_at": "2026-11-19T00:58:51+0000",
+   "permalink": "https://www.instagram.com/reel/Df52LykS33r/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-kakao-087-sanrio-glass": {
+   "media_id": "18108767507629700",
+   "format": "reel",
+   "published_at": "2026-11-19T03:41:45+0000",
+   "permalink": "https://www.instagram.com/reel/Df6I2oOS3WK/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-aitip-07-kocca-intent-communication": {
+   "media_id": "18127451659710909",
+   "format": "carousel",
+   "published_at": "2026-11-19T09:30:59+0000",
+   "permalink": "https://www.instagram.com/p/Df6w3qYF7X5/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-aitip-07-kocca-intent-communication": {
+   "media_id": "17971172202227508",
+   "format": "reel",
+   "published_at": "2026-11-19T09:45:28+0000",
+   "permalink": "https://www.instagram.com/reel/Df6yf-rCBRE/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt13b-clean-20261120": {
+   "media_id": "18182319121445406",
+   "format": "carousel",
+   "published_at": "2026-11-19T23:01:18+0000",
+   "permalink": "https://www.instagram.com/p/Df8NmOljXYX/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt13b-clean-20261120": {
+   "media_id": "18136017004796038",
+   "format": "reel",
+   "published_at": "2026-11-20T00:48:14+0000",
+   "permalink": "https://www.instagram.com/reel/Df8Zx6RyD0C/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-aitip-08-gseek-faceless-shorts": {
+   "media_id": "18117610862124967",
+   "format": "carousel",
+   "published_at": "2026-11-20T09:30:47+0000",
+   "permalink": "https://www.instagram.com/p/Df9VpO9mE3K/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-aitip-08-gseek-faceless-shorts": {
+   "media_id": "18080444222722163",
+   "format": "reel",
+   "published_at": "2026-11-20T09:47:40+0000",
+   "permalink": "https://www.instagram.com/reel/Df9Xgn9Ckok/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-mj01-ig-20261120": {
+   "media_id": "18243620314319723",
+   "format": "reel",
+   "published_at": "2026-11-21T06:30:37+0000",
+   "permalink": "https://www.instagram.com/reel/Df_lxhuHC7U/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-aitip-09-gseek-capcut": {
+   "media_id": "17880247872635438",
+   "format": "carousel",
+   "published_at": "2026-11-21T09:31:02+0000",
+   "permalink": "https://www.instagram.com/p/Df_6d8CF7y8/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-aitip-09-gseek-capcut": {
+   "media_id": "18139642345736930",
+   "format": "reel",
+   "published_at": "2026-11-21T09:45:23+0000",
+   "permalink": "https://www.instagram.com/reel/Df_8Dm_yKJq/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt07-clean-20261110": {
+   "media_id": null,
+   "format": "carousel",
+   "published_at": "2026-11-22T08:01+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "rl-yt07-clean-20261110": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-11-22T08:10+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "rl-mj02-ig-20261121": {
+   "media_id": "18154046005544866",
+   "format": "reel",
+   "published_at": "2026-11-22T14:36:36+0000",
+   "permalink": "https://www.instagram.com/reel/DgDCLtECBbu/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-aitip-05p-prompt-engineering": {
+   "media_id": "18143727910621696",
+   "format": "carousel",
+   "published_at": "2026-11-22T09:30:53+0000",
+   "permalink": "https://www.instagram.com/p/DgCfO81kTw9/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-aitip-05p-prompt-engineering": {
+   "media_id": "18659937118029753",
+   "format": "reel",
+   "published_at": "2026-11-22T10:09:20+0000",
+   "permalink": "https://www.instagram.com/reel/DgCjmfVyUwx/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-mj03-ig-20261122": {
+   "media_id": "18004958832042795",
+   "format": "reel",
+   "published_at": "2026-11-23T06:31:30+0000",
+   "permalink": "https://www.instagram.com/reel/DgEvd6SIUF-/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-mj04-ig-20261123": {
+   "media_id": "18001774235826157",
+   "format": "reel",
+   "published_at": "2026-11-23T11:33:44+0000",
+   "permalink": "https://www.instagram.com/reel/DgFSDmmlSO-/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-mj05-ig-20261124": {
+   "media_id": "17945182560380283",
+   "format": "reel",
+   "published_at": "2026-11-24T07:30:58+0000",
+   "permalink": "https://www.instagram.com/reel/DgHbD-6iiBE/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-mj06-ig-20261126": {
+   "media_id": "18140942851730637",
+   "format": "reel",
+   "published_at": "2026-11-24T09:00:27+0000",
+   "permalink": "https://www.instagram.com/reel/DgHlUk3IDvV/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-mj07-ig-20261127": {
+   "media_id": "17922450738532913",
+   "format": "reel",
+   "published_at": "2026-11-24T10:30:23+0000",
+   "permalink": "https://www.instagram.com/reel/DgHvn17jgPY/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt13c-clean-20261120": {
+   "media_id": "18081485348718886",
+   "format": "carousel",
+   "published_at": "2026-11-20T11:31:08+0000",
+   "permalink": "https://www.instagram.com/p/Df9jaOUCYaG/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt13c-clean-20261120": {
+   "media_id": "17915942994482494",
+   "format": "reel",
+   "published_at": "2026-11-20T11:43:28+0000",
+   "permalink": "https://www.instagram.com/reel/Df9kybfyScv/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-kakao-098-cinna-lamp": {
+   "media_id": "18117747110126317",
+   "format": "reel",
+   "published_at": "2026-11-23T00:55:02+0000",
+   "permalink": "https://www.instagram.com/reel/DgEI7gSyLp2/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-kakao-handcream-egg": {
+   "media_id": "18110423810355792",
+   "format": "reel",
+   "published_at": "2026-11-23T00:56:49+0000",
+   "permalink": "https://www.instagram.com/reel/DgEJMMlSNNG/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-kakao-kitty-handwash": {
+   "media_id": "18063764789583797",
+   "format": "reel",
+   "published_at": "2026-11-23T00:59:00+0000",
+   "permalink": "https://www.instagram.com/reel/DgEJapbSFXA/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-20261123-nb-blackfriday": {
+   "media_id": "18099028919652231",
+   "format": "reel",
+   "published_at": "2026-11-23T12:30:38+0000",
+   "permalink": "https://www.instagram.com/reel/DgFYj4QjWMZ/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-20261123-spao-blackfriday": {
+   "media_id": "18077396735763346",
+   "format": "reel",
+   "published_at": "2026-11-26T05:46:52+0000",
+   "permalink": "https://www.instagram.com/reel/DgMYwOTSAWx/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-inpock-031-red-potion": {
+   "media_id": "18226313980341200",
+   "format": "reel",
+   "published_at": "2026-11-24T05:00:33+0000",
+   "permalink": "https://www.instagram.com/reel/DgHJ2wUEq9_/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-inpock-061-kitty-tree": {
+   "media_id": "18053579804623870",
+   "format": "reel",
+   "published_at": "2026-11-24T04:00:35+0000",
+   "permalink": "https://www.instagram.com/reel/DgHC_aBjOG3/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt16-clean-20261123": {
+   "media_id": "18065208188532363",
+   "format": "carousel",
+   "published_at": "2026-11-23T12:36:47+0000",
+   "permalink": "https://www.instagram.com/p/DgFZUJtjPlR/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yt16-clean-20261123": {
+   "media_id": "18649063159001752",
+   "format": "reel",
+   "published_at": "2026-11-23T12:46:37+0000",
+   "permalink": "https://www.instagram.com/reel/DgFaZB0idEC/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-mj08-ig-20261125": {
+   "media_id": "18202117531384222",
+   "format": "reel",
+   "published_at": "2026-11-24T12:01:01+0000",
+   "permalink": "https://www.instagram.com/reel/DgH57jXgkGh/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-20261123-mj08-carry-in": {
+   "media_id": null,
+   "format": "carousel",
+   "published_at": "2026-11-23T20:03+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-20261201-mj08-carry-in": {
+   "media_id": "18127052850368929",
+   "format": "carousel",
+   "published_at": "2026-11-24T11:30:56+0000",
+   "permalink": "https://www.instagram.com/p/DgH2ksNlwP4/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-20261124-mj01-card": {
+   "media_id": "18063425609650196",
+   "format": "carousel",
+   "published_at": "2026-11-23T13:00:33+0000",
+   "permalink": "https://www.instagram.com/p/DgFcCMkj7or/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-20261124-mj02-card": {
+   "media_id": "18124796596979635",
+   "format": "carousel",
+   "published_at": "2026-11-23T13:30:29+0000",
+   "permalink": "https://www.instagram.com/p/DgFfdeRmcIg/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-20261124-mj03-card": {
+   "media_id": "18095031122499229",
+   "format": "carousel",
+   "published_at": "2026-11-23T14:00:31+0000",
+   "permalink": "https://www.instagram.com/p/DgFi5jmDEwd/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-20261124-mj04-card": {
+   "media_id": "17915201577561155",
+   "format": "carousel",
+   "published_at": "2026-11-24T06:00:40+0000",
+   "permalink": "https://www.instagram.com/p/DgHQxUuF9AT/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-20261124-mj05-card": {
+   "media_id": "18085563659358874",
+   "format": "carousel",
+   "published_at": "2026-11-24T06:30:48+0000",
+   "permalink": "https://www.instagram.com/p/DgHUOjUF2uz/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-20261124-mj06-card": {
+   "media_id": "18103013786437017",
+   "format": "carousel",
+   "published_at": "2026-11-24T08:30:41+0000",
+   "permalink": "https://www.instagram.com/p/DgHh8CHF7dP/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-20261124-mj07-card": {
+   "media_id": "18076384709772210",
+   "format": "carousel",
+   "published_at": "2026-11-24T10:00:42+0000",
+   "permalink": "https://www.instagram.com/p/DgHsPxrl6cf/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-20261124-mj09-japan": {
+   "media_id": "18506643634102944",
+   "format": "carousel",
+   "published_at": "2026-11-24T12:30:46+0000",
+   "permalink": "https://www.instagram.com/p/DgH9bBYE1mU/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-core01-ig-20261125": {
+   "media_id": "18122807522082249",
+   "format": "reel",
+   "published_at": "2026-11-25T00:00:36+0000",
+   "permalink": "https://www.instagram.com/reel/DgJMUqOE2lg/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-core02-ig-20261125": {
+   "media_id": "18029537474864182",
+   "format": "reel",
+   "published_at": "2026-11-25T00:40:36+0000",
+   "permalink": "https://www.instagram.com/reel/DgJQ5RHJ2VB/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-core03-ig-20261125": {
+   "media_id": "18166940893499608",
+   "format": "reel",
+   "published_at": "2026-11-25T01:20:35+0000",
+   "permalink": "https://www.instagram.com/reel/DgJVfd-P67W/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-core04-ig-20261125": {
+   "media_id": "18650880994021781",
+   "format": "reel",
+   "published_at": "2026-11-25T04:00:30+0000",
+   "permalink": "https://www.instagram.com/reel/DgJnyTOO6Y5/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-core05-ig-20261125": {
+   "media_id": "18115505273131682",
+   "format": "reel",
+   "published_at": "2026-11-25T04:41:06+0000",
+   "permalink": "https://www.instagram.com/reel/DgJsayPKY_C/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-core06-ig-20261125": {
+   "media_id": "17972651894970113",
+   "format": "reel",
+   "published_at": "2026-11-25T05:21:16+0000",
+   "permalink": "https://www.instagram.com/reel/DgJxBGiTeDb/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-core07-ig-20261126": {
+   "media_id": "18122740340040752",
+   "format": "reel",
+   "published_at": "2026-11-25T09:30:36+0000",
+   "permalink": "https://www.instagram.com/reel/DgKNjY5I0gg/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-inpock-041-v2-20261130": {
+   "media_id": "18491336833114067",
+   "format": "reel",
+   "published_at": "2026-12-01T01:00:45+0000",
+   "permalink": "https://www.instagram.com/reel/DgYv-wmh_qA/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-inpock-032-v1-20261201": {
+   "media_id": "18660444694045711",
+   "format": "reel",
+   "published_at": "2026-12-01T03:30:46+0000",
+   "permalink": "https://www.instagram.com/reel/DgZBHpGxl0F/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-inpock-042-v1-20261201": {
+   "media_id": "18085539923735876",
+   "format": "reel",
+   "published_at": "2026-12-01T06:30:35+0000",
+   "permalink": "https://www.instagram.com/reel/DgZVt_YudaD/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-20261130-mj10-change": {
+   "media_id": "18116922734154238",
+   "format": "carousel",
+   "published_at": "2026-11-30T13:21:30+0000",
+   "permalink": "https://www.instagram.com/p/DgXf_HxkkNm/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-mj-core08-20261130": {
+   "media_id": "18123882665055699",
+   "format": "reel",
+   "published_at": "2026-11-30T13:30:39+0000",
+   "permalink": "https://www.instagram.com/reel/DgXhAAlh1ZP/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-sbux-kitty-teaser-20261201": {
+   "media_id": "18122815258766558",
+   "format": "reel",
+   "published_at": "2026-12-01T11:31:20+0000",
+   "permalink": "https://www.instagram.com/reel/DgZ4I8bzER5/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-aitip06-20261201": {
+   "media_id": "18083374796391767",
+   "format": "reel",
+   "published_at": "2026-12-07T09:30:33+0000",
+   "permalink": "https://www.instagram.com/reel/DgpHFrvsnM-/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-sidejob01-20261202": {
+   "media_id": "17917242123484758",
+   "format": "reel",
+   "published_at": "2026-12-08T09:30:34+0000",
+   "permalink": "https://www.instagram.com/reel/Dgrr4iJhIqQ/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-jaetech01-20261203": {
+   "media_id": "18102359423691818",
+   "format": "reel",
+   "published_at": "2026-12-09T09:30:55+0000",
+   "permalink": "https://www.instagram.com/reel/DguQuCohThc/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-huxley-monchhichi-r2-20261202": {
+   "media_id": "18041121758850269",
+   "format": "reel",
+   "published_at": "2026-12-02T06:30:30+0000",
+   "permalink": "https://www.instagram.com/reel/Dgb6hFbOzpp/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-chiikawa-yongsan-v3-20261203": {
+   "media_id": "18094344302503493",
+   "format": "reel",
+   "published_at": "2026-12-03T06:30:38+0000",
+   "permalink": "https://www.instagram.com/reel/DgefT7xz_Ld/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-ganadi-postoffice-v6-20261203": {
+   "media_id": "18148160992604169",
+   "format": "reel",
+   "published_at": "2026-12-03T12:01:15+0000",
+   "permalink": "https://www.instagram.com/reel/DgfFKMgyddU/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yearend-practical01": {
+   "media_id": "18365778784223035",
+   "format": "carousel",
+   "published_at": "2026-12-08T08:05:43+0000",
+   "permalink": "https://www.instagram.com/p/DgriNKGIEbM/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-ai06-gseek": {
+   "media_id": "18118354373030179",
+   "format": "carousel",
+   "published_at": "2026-12-08T11:31:00+0000",
+   "permalink": "https://www.instagram.com/p/Dgr5s46nHaT/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-sidejob01-shortform": {
+   "media_id": "17916921480474223",
+   "format": "carousel",
+   "published_at": "2026-12-09T11:30:31+0000",
+   "permalink": "https://www.instagram.com/p/Dguecwxj8uC/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yearend-practical02": {
+   "media_id": "18133942150833502",
+   "format": "carousel",
+   "published_at": "2026-12-08T08:15:56+0000",
+   "permalink": "https://www.instagram.com/p/DgrjYMsoG69/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt14-clean-20261210": {
+   "media_id": "18027126689949870",
+   "format": "carousel",
+   "published_at": "2026-12-10T11:31:13+0000",
+   "permalink": "https://www.instagram.com/p/DgxDUxhjeob/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt15-clean-20261211": {
+   "media_id": "18225449089349423",
+   "format": "carousel",
+   "published_at": "2026-12-11T11:30:54+0000",
+   "permalink": "https://www.instagram.com/p/DgzoFgwjIFI/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt17-clean-20261212": {
+   "media_id": "18142987495726974",
+   "format": "carousel",
+   "published_at": "2026-12-12T11:30:55+0000",
+   "permalink": "https://www.instagram.com/p/Dg2M3qfmpQj/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt18-clean-20261213": {
+   "media_id": "18138840220846922",
+   "format": "carousel",
+   "published_at": "2026-12-13T11:47:55+0000",
+   "permalink": "https://www.instagram.com/p/Dg4znzgDfS5/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt19-clean-20261214": {
+   "media_id": "18132063952880441",
+   "format": "carousel",
+   "published_at": "2026-12-14T11:31:09+0000",
+   "permalink": "https://www.instagram.com/p/Dg7WfzRF-e3/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt20-clean-20261215": {
+   "media_id": "18111369281323381",
+   "format": "carousel",
+   "published_at": "2026-12-15T11:30:56+0000",
+   "permalink": "https://www.instagram.com/p/Dg97QdmF1B5/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt21-clean-20261216": {
+   "media_id": "18025941539957628",
+   "format": "carousel",
+   "published_at": "2026-12-16T11:31:01+0000",
+   "permalink": "https://www.instagram.com/p/DhAgEmPlwHp/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yt22-clean-20261217": {
+   "media_id": "17917919826474562",
+   "format": "carousel",
+   "published_at": "2026-12-17T11:30:48+0000",
+   "permalink": "https://www.instagram.com/p/DhDE11GDwN9/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-lottecinema-goods-lavA-20261207": {
+   "media_id": "18103078241200628",
+   "format": "reel",
+   "published_at": "2026-12-07T03:30:47+0000",
+   "permalink": "https://www.instagram.com/reel/Dgod6jbpRqe/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-goods-clinic-babyangel-20261207": {
+   "media_id": "17875753698642404",
+   "format": "reel",
+   "published_at": "2026-12-07T03:45:36+0000",
+   "permalink": "https://www.instagram.com/reel/Dgofm6WBHbV/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical01-d-20261207": {
+   "media_id": "17987613986899963",
+   "format": "reel",
+   "published_at": "2026-12-07T12:11:16+0000",
+   "permalink": "https://www.instagram.com/reel/DgpZeUJTK69/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical02-d-20261208": {
+   "media_id": "17916880857603272",
+   "format": "reel",
+   "published_at": "2026-12-08T03:30:37+0000",
+   "permalink": "https://www.instagram.com/reel/DgrCsG0tWcA/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical03-d-20261209": {
+   "media_id": "18149820016589581",
+   "format": "reel",
+   "published_at": "2026-12-09T03:31:02+0000",
+   "permalink": "https://www.instagram.com/reel/DgtniKLzH5O/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical04-d-20261210": {
+   "media_id": "18177954955411330",
+   "format": "reel",
+   "published_at": "2026-12-10T03:30:55+0000",
+   "permalink": "https://www.instagram.com/reel/DgwMRnCBlcL/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical05-d-20261210": {
+   "media_id": "17902760862397345",
+   "format": "reel",
+   "published_at": "2026-12-10T07:30:37+0000",
+   "permalink": "https://www.instagram.com/reel/Dgwnvhph081/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical06-d-20261211": {
+   "media_id": "18094886489249822",
+   "format": "reel",
+   "published_at": "2026-12-11T03:31:14+0000",
+   "permalink": "https://www.instagram.com/reel/DgyxKD1x2j7/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yearend-preview-close-1218": {
+   "media_id": "17983621119176911",
+   "format": "carousel",
+   "published_at": "2026-12-07T12:50:34+0000",
+   "permalink": "https://www.instagram.com/p/DgpeBW7EYDa/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical07-d-20261211": {
+   "media_id": "18047604809685952",
+   "format": "reel",
+   "published_at": "2026-12-11T07:31:10+0000",
+   "permalink": "https://www.instagram.com/reel/DgzMmi7tYbn/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical08-d-20261212": {
+   "media_id": "18041963246911246",
+   "format": "reel",
+   "published_at": "2026-12-12T03:30:36+0000",
+   "permalink": "https://www.instagram.com/reel/Dg1V3bYJwTU/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical10-d-20261213": {
+   "media_id": "18147174334717313",
+   "format": "reel",
+   "published_at": "2026-12-13T03:30:36+0000",
+   "permalink": "https://www.instagram.com/reel/Dg36qG6zEjk/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical11-d-20261213": {
+   "media_id": "18074130845508236",
+   "format": "reel",
+   "published_at": "2026-12-13T07:30:36+0000",
+   "permalink": "https://www.instagram.com/reel/Dg4WIJ-BaqD/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical12-d-20261214": {
+   "media_id": "18121490723038338",
+   "format": "reel",
+   "published_at": "2026-12-14T03:30:33+0000",
+   "permalink": "https://www.instagram.com/reel/Dg6fdDcqLw2/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical13-d-20261214": {
+   "media_id": "17921939751262143",
+   "format": "reel",
+   "published_at": "2026-12-14T07:30:42+0000",
+   "permalink": "https://www.instagram.com/reel/Dg667BOqdt4/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical16-d-20261216": {
+   "media_id": "18186751354436452",
+   "format": "reel",
+   "published_at": "2026-12-16T03:30:36+0000",
+   "permalink": "https://www.instagram.com/reel/Dg_pDBGzs_I/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical17-d-20261216": {
+   "media_id": "18672480586033039",
+   "format": "reel",
+   "published_at": "2026-12-16T07:30:34+0000",
+   "permalink": "https://www.instagram.com/reel/DhAEgj5hcY5/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical18-d-20261217": {
+   "media_id": "18160235866533083",
+   "format": "reel",
+   "published_at": "2026-12-17T03:30:31+0000",
+   "permalink": "https://www.instagram.com/reel/DhCN15tPg8c/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical09-d-20261212": {
+   "media_id": "18142080355664311",
+   "format": "reel",
+   "published_at": "2026-12-12T07:30:34+0000",
+   "permalink": "https://www.instagram.com/reel/Dg1xVKyBFOT/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical15-d-20261215": {
+   "media_id": "18120870584108525",
+   "format": "reel",
+   "published_at": "2026-12-15T07:30:38+0000",
+   "permalink": "https://www.instagram.com/reel/Dg9ft_mg0Pj/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-practical14-d-20261215": {
+   "media_id": "18340177735262928",
+   "format": "reel",
+   "published_at": "2026-12-15T03:30:35+0000",
+   "permalink": "https://www.instagram.com/reel/Dg9EP2LBqY5/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-yearend-preview-poll-d-20261217": {
+   "media_id": "18120770768339544",
+   "format": "reel",
+   "published_at": "2026-12-17T07:30:33+0000",
+   "permalink": "https://www.instagram.com/reel/DhCpTVgBO2Y/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-akarachi-chiikawa-camera-20261207": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-12-07T20:30+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "ig-mj-core09-cards-20261210": {
+   "media_id": "17952018540359605",
+   "format": "carousel",
+   "published_at": "2026-12-10T09:30:41+0000",
+   "permalink": "https://www.instagram.com/p/Dgw1iFYje2B/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-mj-core09-20261210": {
+   "media_id": "17994782499026902",
+   "format": "reel",
+   "published_at": "2026-12-10T09:40:55+0000",
+   "permalink": "https://www.instagram.com/reel/Dgw2qbkgOBw/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-mj-core10-cards-20261211": {
+   "media_id": "17987801153905701",
+   "format": "carousel",
+   "published_at": "2026-12-11T09:30:51+0000",
+   "permalink": "https://www.instagram.com/p/DgzaUUdDczu/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-mj-core10-20261211": {
+   "media_id": "18136000255828408",
+   "format": "reel",
+   "published_at": "2026-12-11T09:40:44+0000",
+   "permalink": "https://www.instagram.com/reel/DgzbbjqqH56/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-fashion-muffler-pin18-20261209": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-12-09T21:30+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "rl-fashion-earmuff-pin18-20261210": {
+   "media_id": null,
+   "format": "reel",
+   "published_at": "2026-12-10T21:00+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "rl-fashion-maryjane-pin18-20261211": {
+   "media_id": "18088137401367182",
+   "format": "reel",
+   "published_at": "2026-12-11T12:00:30+0000",
+   "permalink": "https://www.instagram.com/reel/DgzrcKRBcIp/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-mytheresa-sale-20261210": {
+   "media_id": "18091223201309799",
+   "format": "reel",
+   "published_at": "2026-12-10T13:20:36+0000",
+   "permalink": "https://www.instagram.com/reel/DgxPzaeBDtG/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-fashion-muffler-v6-20261211": {
+   "media_id": "18108703517630361",
+   "format": "reel",
+   "published_at": "2026-12-11T13:00:37+0000",
+   "permalink": "https://www.instagram.com/reel/DgzyTdHvoID/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-fashion-earmuff-em6-20261211": {
+   "media_id": "17887687068527347",
+   "format": "reel",
+   "published_at": "2026-12-11T10:31:03+0000",
+   "permalink": "https://www.instagram.com/reel/DgzhMLWvzte/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-fashion-earmuff-hair-20261214": {
+   "media_id": "18118514165131838",
+   "format": "reel",
+   "published_at": "2026-12-14T10:30:35+0000",
+   "permalink": "https://www.instagram.com/reel/Dg7PhaJuZSy/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-yearend-dec-jan-v2-20261217": {
+   "media_id": "18194327962414563",
+   "format": "carousel",
+   "published_at": "2026-12-17T09:30:34+0000",
+   "permalink": "https://www.instagram.com/p/DhC3FNgD-sF/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-inpock123-orgol-20261212": {
+   "media_id": "18515152099098796",
+   "format": "reel",
+   "published_at": "2026-12-12T12:30:32+0000",
+   "permalink": "https://www.instagram.com/reel/Dg2TqmIzSJR/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-inpock126-20261212": {
+   "media_id": "17882922198565145",
+   "format": "reel",
+   "published_at": "2026-12-12T13:00:37+0000",
+   "permalink": "https://www.instagram.com/reel/Dg2XGOkJsAb/",
+   "metrics": {
+    "likes": 1,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-inpock128-20261212": {
+   "media_id": "18346538830260842",
+   "format": "reel",
+   "published_at": "2026-12-12T13:30:36+0000",
+   "permalink": "https://www.instagram.com/reel/Dg2aiHJBpQ4/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-inpock146-xmas-20261214": {
+   "media_id": "18114730175189891",
+   "format": "reel",
+   "published_at": "2026-12-14T13:30:36+0000",
+   "permalink": "https://www.instagram.com/reel/Dg7kH4WgLCI/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-inpock147-xmas-20261215": {
+   "media_id": "17950146021385016",
+   "format": "reel",
+   "published_at": "2026-12-15T09:31:07+0000",
+   "permalink": "https://www.instagram.com/reel/Dg9tgs0K2Vs/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-inpock148-xmas-20261216": {
+   "media_id": "18105438980400492",
+   "format": "reel",
+   "published_at": "2026-12-16T09:30:35+0000",
+   "permalink": "https://www.instagram.com/reel/DhASPpHJ-Ks/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-zara-winter-sale-20261216": {
+   "media_id": "18440364571146273",
+   "format": "reel",
+   "published_at": "2026-12-16T10:30:35+0000",
+   "permalink": "https://www.instagram.com/reel/DhAZHGvt7A_/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "ig-mcd-chiikawa-r2-20261216": {
+   "media_id": null,
+   "format": "carousel",
+   "published_at": "2026-12-16T22:00+09:00",
+   "permalink": null,
+   "metrics": {},
+   "not_found": "인스타 미디어 목록에서 못 찾음(지웠거나 보관함, 또는 캡션이 다름)"
+  },
+  "rl-ganadi-gifts-20261218": {
+   "media_id": "17946789387402375",
+   "format": "reel",
+   "published_at": "2026-12-18T03:30:43+0000",
+   "permalink": "https://www.instagram.com/reel/DhEypQhogsh/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-aitip07-20261218": {
+   "media_id": "18123983362778001",
+   "format": "reel",
+   "published_at": "2026-12-18T11:32:52+0000",
+   "permalink": "https://www.instagram.com/reel/DhFp1EaNMdO/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-musinsa-used-20261219": {
+   "media_id": "18146470648616795",
+   "format": "reel",
+   "published_at": "2026-12-20T11:30:35+0000",
+   "permalink": "https://www.instagram.com/reel/DhKzKNKBHNR/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-sidejob02-20261220": {
+   "media_id": "18402083593164560",
+   "format": "reel",
+   "published_at": "2026-12-20T03:31:09+0000",
+   "permalink": "https://www.instagram.com/reel/DhJ8TJBtUm_/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-8seconds-supersale-20261219": {
+   "media_id": "18154299991603867",
+   "format": "reel",
+   "published_at": "2026-12-19T03:30:37+0000",
+   "permalink": "https://www.instagram.com/reel/DhHXbgmBIFE/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  },
+  "rl-oliveyoung-awards-20261219": {
+   "media_id": "18132923459305056",
+   "format": "reel",
+   "published_at": "2026-12-19T11:30:36+0000",
+   "permalink": "https://www.instagram.com/reel/DhIOXILTtcO/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   },
+   "insights_error": "HTTP 400: (#10) Application does not have permission for this action"
+  }
+ },
+ "unmatched": [
+  {
+   "media_id": "18080250710738383",
+   "format": "reel",
+   "published_at": "2026-11-16T10:46:06+0000",
+   "caption_first_line": "이 컵케이크, 먹는 거 아니에요 🧁",
+   "permalink": "https://www.instagram.com/reel/DfzK_aXSO3F/",
+   "metrics": {
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "media_id": "18111508634239944",
+   "format": "reel",
+   "published_at": "2026-11-12T07:11:07+0000",
+   "caption_first_line": "연말정산 9탄, 국민연금 낸 만큼 전부 소득공제예요 🧾",
+   "permalink": "https://www.instagram.com/reel/DfofOVmiM9Z/",
+   "metrics": {
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
+   "media_id": "18351393061255535",
+   "format": "reel",
+   "published_at": "2026-11-06T11:29:21+0000",
+   "caption_first_line": "닝닝이 자주 입는 스킴스, 블프 전 30% 세일 중이에요 🛍️",
+   "permalink": "https://www.instagram.com/reel/DfZf9RvC_Wg/",
+   "metrics": {
+    "likes": 0,
+    "comments": 1
+   }
+  }
+ ],
+ "errors": [
+  "인사이트 권한 없음(instagram_manage_insights 필요) — like/comments만 저장: HTTP 400: (#10) Application does not have permission for this action"
+ ]
+}
