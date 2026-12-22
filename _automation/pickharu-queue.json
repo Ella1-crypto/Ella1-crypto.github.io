@@ -3299,7 +3299,7 @@
   "channel": "threads-pickharu",
   "label": "W컨셉 이어 엔드 세일 추천템 (블로그 12/22 08:30 짝, 가디건·하프코트·폴라티)",
   "publish_at": "2026-12-22T09:00+09:00",
-  "status": "올리는 중",
+  "status": "올림",
   "text": "W컨셉 연말 세일 쿠폰이 12/26 오전 10시까지야 🎀\n캐시미어 가디건이 61,160원(56%)까지 내려왔고,\n코트는 쥬시쥬디 하프코트 170,660원(52%)이 제일 눈에 띄어.\n쿠폰 되는 건 표시가에 이미 들어가 있어서, 보이는 값이 그 값이야.",
   "reply": "[광고] 링크프라이스 제휴마케팅\n이 포스팅은 링크프라이스 제휴마케팅 활동의 일환으로, 구매 발생 시 일정액의 수수료를 제공받습니다.\n\n프론트로우 캐시미어 가디건 61,160원\nhttps://click.linkprice.com/click.php?m=wconcept&a=A100707445&l=9999&l_cd1=3&l_cd2=0&tu=https://www.wconcept.co.kr/Product/307181407\n\n12/21 오후 3시 가격이라 결제 화면에서 한 번 더 봐 줘!",
   "thread": [
@@ -3330,7 +3330,10 @@
    "reviewed_content_hash": "e233a89547e60dba47ade220062ce99021707a728b87adb2d13c8dbf7ce82134",
    "scope": "W컨셉 스레드 12/22 09:00 예약(통합센터 (4) 채팅, 텔레그램 초안 v2; 링크 배치만 댓글1+답글2로)"
   },
-  "approved_content_hash": "e233a89547e60dba47ade220062ce99021707a728b87adb2d13c8dbf7ce82134"
+  "approved_content_hash": "e233a89547e60dba47ade220062ce99021707a728b87adb2d13c8dbf7ce82134",
+  "post_id": "18237614485332803",
+  "published_at": "2026-12-22T09:00+09:00",
+  "reply_error": "링크 댓글 실패: HTTP 400: Fatal — 본문은 올라감, 댓글만 직접 달기"
  },
  {
   "id": "lp-20261225-balletcore-velvet",
