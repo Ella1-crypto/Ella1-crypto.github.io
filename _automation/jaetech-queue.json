@@ -4136,5 +4136,44 @@
     "approved_content_hash": "95b8ff43ba15435f920330e718bbf201ab3f4dbc90f2950c1284af132303d34f",
     "approved_by": "희야 2026-12-21 통합센터 (4): 「스레드도 지금 예약해」 + 「출처는 밝히고」 + 「스레드도 사진 올릴때 얼굴 빼고 예약해」",
     "approved_at": "2026-12-21T20:40:00+09:00"
+  },
+  {
+    "channel": "threads-heeya",
+    "account": "heeya.dailyfit",
+    "id": "jt-20261222-ai-table-check",
+    "kind": "정보",
+    "publish_at": "2026-12-22T13:00+09:00",
+    "status": "예약",
+    "text": "AI한테 세일 상품 20개\n비교표 만들어 달랬는데\n세어 보니 17줄이었던 적 있지? 🧾\n\nClaude Academy\n「AI의 기능과 한계」에\n'작업 기억' 강의가 있어\nAI가 한 번에 보는 양은 정해져 있고\n넘치면 조용히 잘릴 수 있대\n경고가 늘 뜨진 않는다고\n\n그래서 표 받으면 세 칸만 봐\n① 누락: 줄 수가 넣은 수와 같은지\n② 단위: 원·달러, 개·세트 섞였는지\n③ 출처: 숫자마다 어디서 왔는지\n\n강의 팁은 두 가지\n중요한 건 맨 앞에 두고\n긴 작업은 나눠서 맡기기\n\n이렇게 써 봐\n\"상품 20개를 10개씩 나눠 줄게.\n표 맨 아래에 줄 수를 적고,\n가격은 원으로 통일해 줘.\n값마다 어느 글에서 가져왔는지\n출처 칸도 붙여 줘.\"\n\n줄 수만 맞춰 봐도\n빠진 줄을 찾기 쉬워져\n마지막 확인은 내 눈으로\n\n세일 비교표 만들기 전에\n꺼내 보게 저장해 둬",
+    "reply": "📌 출처: Claude Academy 「AI의 기능과 한계」\n(작업 기억 · 영상 6분)\nhttps://academy.claude.com/ko/courses/ai-capabilities-and-limitations/working-memory\n\n강좌 목록: Claude Academy 한국어 홈\nhttps://academy.claude.com/ko\n\n(12/21 강의 페이지 확인 · 누락·단위·출처 세 칸과 예시 질문은 우리가 만든 것)",
+    "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20261222-ai-table-check.png",
+    "series_category": "AI 팁·사용법",
+    "purpose": "expertise",
+    "topic_key": "common-2026w4-2",
+    "editorial_slot": "2026-12-22-base",
+    "source": "ai-knowhow-series 12/21 실행 초안 ai-20261222-am · Claude Academy 「AI의 기능과 한계」 작업 기억 편",
+    "sources": [
+      "https://academy.claude.com/ko/courses/ai-capabilities-and-limitations/working-memory",
+      "https://academy.claude.com/ko"
+    ],
+    "source_checked_at": "2026-12-21",
+    "note": "원래 09:30 자리였으나 확정이 늦어 13:00으로(12/22 10:40 통합센터). 누락·단위·출처 세 칸과 예시 질문은 우리가 만든 것(첫 댓글에 명시). 이미지=한 장 요약 카드.",
+    "approved_by": "희야 2026-12-22 10:40 통합센터 (4) 채팅 「13시 예약해 실전도 해」 (AI 팁 초안 13:00 예약 제안에 대한 답)",
+    "review_approval": {
+      "decision": "final_approve",
+      "draft_id": "jt-20261222-ai-table-check",
+      "at": "2026-12-22T10:41:43+09:00",
+      "via": "chat",
+      "source_message_id": "hub4-chat-20261222-1040",
+      "approval_quote": "13시 예약해 실전도 해",
+      "reviewed_content_hash": "9515adbdb682567aa8befe70f6adef5d75dcffca8cb0b73a1e4728cd698ee407",
+      "scope": [
+        "text",
+        "reply",
+        "image_url",
+        "publish_at"
+      ]
+    },
+    "approved_content_hash": "9515adbdb682567aa8befe70f6adef5d75dcffca8cb0b73a1e4728cd698ee407"
   }
 ]
