@@ -3395,7 +3395,7 @@
   "note": "초안 ~/sns/pickharu/data/find/cider-popup-20261221/01_threads.md, FACTS 같은 폴더. 권한 확인된 사진 없어 글만. Codex 검수 전 희야 지시로 예약.",
   "account": "pick.haru__1",
   "channel": "threads-pickharu",
-  "status": "올리는 중",
+  "status": "올림",
   "source_checked_at": "2026-12-21",
   "review_approval": {
    "decision": "final_approve",
@@ -3410,7 +3410,10 @@
   "approved_content_hash": "4066a31b3c3fb7da90ed99941de089a5e4ecd94d9e9a0e6c4ea3ee4ede74d692",
   "approved_by": "희야 2026-12-21 통합센터 (4): 「스레드도 지금 예약해」 + 「출처는 밝히고」 + 「스레드도 사진 올릴때 얼굴 빼고 예약해」",
   "approval_source": "통합센터 (4) 채팅 2026-12-21 20:40",
-  "approved_at": "2026-12-21T20:40:00+09:00"
+  "approved_at": "2026-12-21T20:40:00+09:00",
+  "post_id": "18058815053615520",
+  "published_at": "2026-12-22T12:00+09:00",
+  "reply_id": "17961605868276963"
  },
  {
   "id": "info-20261223-4910-holiday",
