@@ -418,3 +418,55 @@ tr:last-child > * { border-bottom: 0; }
 .kpi small { font-size: 11.5px; color: var(--muted); line-height: 1.35; }
 
 .cf-year td.info { color: var(--muted); }
+
+
+/* ---------- 집결과 같은 결: 크림 바탕, 먹선, 색색 포인트 ---------- */
+:root[data-theme="light"] {
+  --paper: #fdf4e6; --paper-2: #fffaf0; --card: #fffdf8; --ink: #241e1b; --ink-2: #54483f; --muted: #6a5c52;
+  --line: #e6d6c1; --line-2: #241e1b; --navy: #d5421a; --navy-ink: #ffffff; --sky: #fff0bd;
+  --land: #1d6b45; --bld: #3560c9; --cmt: #f9c83c; --warn: #a83210; --warn-bg: #ffe0d2; --focus: #4f7be8;
+  --shadow: none; --r-lg: 16px; --serif: "Bagel Fat One", "Pretendard Variable", "Malgun Gothic", sans-serif;
+}
+body { letter-spacing: -.02em; word-break: keep-all; }
+body::before { content: ""; display: block; height: 26px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='26' fill='none' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 17v-6l6-5 6 5v6z' stroke='%23f36a3a'/%3E%3Cg stroke='%234f7be8'%3E%3Ccircle cx='46' cy='12' r='4'/%3E%3Cpath d='M50 12h12v4M57 12v3'/%3E%3C/g%3E%3Cpath d='M88 18V6h10v12zM95 12h.1' stroke='%235dba86'/%3E%3Cg stroke='%23f58fb8'%3E%3Cpath d='M128 18v-7M128 11c-5 0-5-6 0-5 5-1 5 5 0 5z'/%3E%3C/g%3E%3Cg stroke='%23e0a911'%3E%3Ccircle cx='165' cy='12' r='6'/%3E%3Cpath d='M165 9.500v5'/%3E%3C/g%3E%3Cpath d='M200 18V9l7-4v13M207 9h7v9z' stroke='%234f7be8'/%3E%3C/svg%3E") repeat-x center; }
+.brand, .hero h1, .list-head h2, .empty-t, .band h2, .prose h2, .timeline .m, .sub-h, .total, .kpi b { font-family: var(--serif); font-weight: 400; letter-spacing: 0; }
+.brand { font-size: 24px; }
+.sub-h { font-size: 18px; }
+.logo { background: #f58fb8; border: 2px solid var(--ink); border-radius: 8px; }
+.logo::after { inset: 5px 5px 3px; border-color: var(--ink); background: #fffdf8; }
+.top { border-bottom: 2px solid var(--ink); }
+.kicker { color: var(--navy); }
+.stamp { color: var(--ink); background: #d6f0e0; border-color: var(--ink); }
+.chips li { border: 1.5px solid var(--ink); font-weight: 600; }
+.chips li:nth-child(4n+1) { background: #fbd9e4; } .chips li:nth-child(4n+2) { background: #d9e4ff; }
+.chips li:nth-child(4n+3) { background: #fff0bd; } .chips li:nth-child(4n) { background: #d6f0e0; }
+.top nav.kind, .seg, .opts, .pcard, .detail, .cmp-card, .history, .map, .summary, .kpi, .results { border: 1.5px solid var(--ink); }
+.top nav.kind a.to-home { background: #fff0bd; color: var(--ink); font-weight: 700; }
+.pno { background: #f9c83c; color: var(--ink); border: 1.5px solid var(--ink); }
+.fld select, .num input, .fld input[type="date"] { min-height: 44px; border: 1.5px solid var(--ink); border-radius: 12px; background: var(--card); }
+.ghost { border-width: 1.5px; border-radius: 99px; }
+.ghost:hover, .btn:hover { background: #ffe9b0; }
+.btn.primary:hover { background: #b93613; }
+.summary { background: #f9c83c; color: var(--ink); box-shadow: none; }
+.summary::before { display: none; }
+.summary .btn { background: var(--card); border-color: var(--ink); }
+.summary .btn.primary { background: var(--ink); border-color: var(--ink); color: #fffdf8; }
+.summary .btn.primary:hover { background: #45392f; }
+.summary .btn:hover { transform: none; }
+.summary .warn-line { color: #8d2a0c; font-weight: 600; }
+.summary .fine, .eyebrow, .total-sub, .parts small { opacity: 1; }
+.relief-line { color: #14553a; }
+.stack { height: 14px; background: #fffdf8; border: 1.5px solid var(--ink); gap: 0; }
+.seg-cmt { background: #f36a3a; } .summary .seg-bld { background: var(--bld); } .summary .seg-house, .dot.seg-house { background: #a585e6; }
+.kpi { border-radius: 12px; }
+.band { background: #fffaf0; border-color: var(--line); }
+.cmp .pcol.is-on b { color: var(--navy); }
+.pcard.is-active { border-color: var(--navy); box-shadow: 0 0 0 3px #ffd9cc; }
+.parcel-path.is-active { fill: #f36a3a; stroke: var(--navy); }
+.mbar { background: #f9c83c; color: var(--ink); border-top: 2px solid var(--ink); }
+@media (max-width: 640px) {
+  .top nav.kind { justify-content: flex-start; border-radius: 14px; }
+  .top nav.kind a { flex: none; padding: 8px 10px; }
+}
+@media print { body::before { display: none; } }
+.top nav.kind { scrollbar-width: none; }
