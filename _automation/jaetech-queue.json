@@ -4175,5 +4175,46 @@
       ]
     },
     "approved_content_hash": "9515adbdb682567aa8befe70f6adef5d75dcffca8cb0b73a1e4728cd698ee407"
+  },
+  {
+    "id": "jt-20261223-yearend-practical07",
+    "publish_at": "2026-12-23T13:00+09:00",
+    "text": "중소기업 다니는데\n소득세 감면 신청했어? 💼\n\n최대 5년, 1년 200만 원까지 깎여\n신청서 한 장 회사에 내면 끝\n맨 아래 예시에 내 세액만 넣어 봐 👇\n\n① 대상\n근로계약일 기준 15~34세 청년\n(군 복무 기간 최대 6년은 빼고)\n2026년 12월 31일까지\n대상 업종 중소기업에 취업\n임원·일용근로자 등은 제외\n\n② 얼마나\n최초 취업일부터 5년이 되는 날이\n속한 달 말일까지 소득세 90%\n1년 200만 원까지\n60세 이상·장애인·경력단절은\n3년 · 70%\n\n③ 방법\n회사에 '중소기업 취업자\n소득세 감면신청서' 제출\n취업한 달의 다음 달 말일까지\n퇴직했으면 주소지 세무서에\n기한 넘긴 재직자는 회사 담당자에게\n\n예) 청년 · 산출세액 150만 원\n→ 135만 원 감면, 15만 원 남아\n(감면만 놓고 단순 계산)\n\n오늘 담당자한테\n신청서 접수됐는지 물어보자 🤍\n\n연말정산 실전 7편\n스치니들 회사는 신청서 받아 줬어?",
+    "reply": "내 상황에 해당하는 공제만 체크해 봐 👇\nhttps://heeya-calc.pages.dev/yearend/\n\n2026년 귀속 기준 · 조세특례제한법 제30조(대상·감면율·한도·신청), 같은 법 시행령 제27조(청년 나이·제외 대상·업종·신청 기한). 12/7 원문 확인\nhttps://www.law.go.kr/법령/조세특례제한법/제30조\nhttps://www.law.go.kr/법령/조세특례제한법시행령/제27조\n\n기한 넘긴 재직자의 사후 절차는 회사 담당자에게 확인",
+    "status": "예약",
+    "kind": "정보",
+    "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20261223-yearend-practical07.png",
+    "channel": "threads-heeya",
+    "account": "heeya.dailyfit",
+    "source": "연말정산 실전 7편 · 인스타 ig-yearend-practical07와 같은 사실",
+    "series_category": "연말정산 실전",
+    "purpose": "전문성",
+    "topic_key": "yearend-practical07-sme-income-tax-reduction",
+    "practical_episode": 7,
+    "sources": [
+      "https://www.law.go.kr/법령/조세특례제한법/제30조",
+      "https://www.law.go.kr/법령/조세특례제한법시행령/제27조"
+    ],
+    "source_checked_at": "2026-12-07",
+    "note": "THREADS-DAILYFIT-PRACTICAL07-20261222. 사실은 studio/jobs/20261207-yearend-catchup/실전07/FACTS.md 기반 인스타 캡션(ig-yearend-practical07, 게이트 통과)과 같은 숫자만. 양식은 12/8 COPY_FORMULA판(jt-20261212-yearend-practical06과 동일). 이미지=스레드 요약 카드(make_ai_cards.py cards_yearend-practical07.json, 1080px). 첫 댓글 맨 위 체크리스트 사이트 + 1차 자료 2개. 블로그 실전 7편 RSS 미발행이라 블로그 주소 없음(발행되면 blog_link_sync). 12/23 13:00 자리 비어 있음 확인.",
+    "approved_by": "희야 2026-12-22 10:40 통합센터 (4) 채팅 「13시 예약해 실전도 해」",
+    "approval_source": "통합센터 (4) 채팅 hub4-chat-20261222-1040",
+    "approved_at": "2026-12-22T10:44:59+09:00",
+    "review_approval": {
+      "decision": "final_approve",
+      "draft_id": "jt-20261223-yearend-practical07",
+      "at": "2026-12-22T10:44:59+09:00",
+      "via": "chat",
+      "source_message_id": "hub4-chat-20261222-1040",
+      "approval_quote": "13시 예약해 실전도 해",
+      "reviewed_content_hash": "1eded8380a057ac1c7e7d43442f99412af79537a58b3b4b456665125f0de4b44",
+      "scope": [
+        "text",
+        "reply",
+        "image_url",
+        "publish_at"
+      ]
+    },
+    "approved_content_hash": "1eded8380a057ac1c7e7d43442f99412af79537a58b3b4b456665125f0de4b44"
   }
 ]
