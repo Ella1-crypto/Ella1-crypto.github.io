@@ -3484,7 +3484,7 @@
   "note": "초안 ~/sns/pickharu/data/find/musinsa-women-brandweek-20261221/01_threads.md, FACTS 같은 폴더. 이미지 7439020 모델컷 얼굴 아래 크롭 1장, 출처 첫 댓글.",
   "account": "pick.haru__1",
   "channel": "threads-pickharu",
-  "status": "올리는 중",
+  "status": "올림",
   "source_checked_at": "2026-12-21",
   "review_approval": {
    "decision": "final_approve",
@@ -3499,7 +3499,10 @@
   "approved_content_hash": "27aa9e438dbef6f6395cfdbee3934447b6d422e47f32ffe96c2063a5a61c1853",
   "approved_by": "희야 2026-12-21 통합센터 (4): 「스레드도 지금 예약해」 + 「출처는 밝히고」 + 「스레드도 사진 올릴때 얼굴 빼고 예약해」",
   "approval_source": "통합센터 (4) 채팅 2026-12-21 20:40",
-  "approved_at": "2026-12-21T20:40:00+09:00"
+  "approved_at": "2026-12-21T20:40:00+09:00",
+  "post_id": "18122630494820479",
+  "published_at": "2026-12-23T20:30+09:00",
+  "reply_id": "17922312423261624"
  },
  {
   "id": "info-20261225-chiikawa-heat-curler",
