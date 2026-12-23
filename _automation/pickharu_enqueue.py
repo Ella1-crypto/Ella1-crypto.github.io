@@ -21,7 +21,7 @@ from threads_review_gate import approval_problem, stamp_approval
 from jaetech_publish import DONE, IN_PROGRESS, KST, READY, load_queue, save_queue
 from pickharu_publish import (
     COUPANG, FOLLOWUP, GENERAL, INFO, KAKAO, MAX_SESSION, NAVER, OLIVEYOUNG, OY_BF_END, QUEUE_PATH, SHOPS, cap_of,
-    problem_of, shop_of, total_cap,
+    problem_of, layout_problem, shop_of, total_cap,
 )
 
 QUEUE_FIELDS = ("id", "kind", "publish_at", "text", "reply", "thread", "keyword", "product", "video", "images", "gif", "quote_of", "expires_at")
@@ -118,6 +118,8 @@ def build(drafts: list[dict], ids: list[str], queue: list[dict], start: datetime
         if d["id"] in existing:
             problems.append(f"{d['id']}: 이미 예약 목록에 있음")
         elif problem := problem_of(d):
+            problems.append(f"{d['id']}: {problem}")
+        elif problem := layout_problem(d):  # 2026-12-24 희야: 줄바꿈
             problems.append(f"{d['id']}: {problem}")
     if problems:
         raise ValueError("넣지 않았습니다 — " + "; ".join(problems))

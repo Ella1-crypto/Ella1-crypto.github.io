@@ -231,6 +231,32 @@ def shop_of(item: dict) -> str:
     return item.get("kind") or COUPANG  # 종류가 없으면 쿠팡 글(기존 큐 호환)
 
 
+# 2026-12-24 희야 「스레드 올릴때 줄바꾸기좀 잘해줘」(4910 글: 상품 3개·문장 2개가 한 줄에 붙어 있었음)
+# 본문·댓글 줄마다: 문장은 한 줄에 하나, 가격 붙은 상품 나열은 줄마다 하나, 한 줄 50자 안.
+# 예약(enqueue)에서만 막는다. 발행기는 이미 큐에 있는 옛 글을 막지 않는다.
+LINE_MAX = 50
+SENTENCE_RUN_RE = re.compile(r"(?<!\d)[.!?]\s+[가-힣A-Za-z0-9]")  # 문장 끝 뒤에 다음 문장이 이어짐 ("1. 이케아"는 제외)
+PRICE_ITEM_RE = re.compile(r"\d[\d,]*\s*(?:원|엔|달러|\$)(?:\s*\([^)]*\))?\s*,")  # "185,920원(60%)," 꼴 나열 항목
+PRICE_RE = re.compile(r"\d[\d,]*\s*(?:원|엔|달러)")
+
+
+def layout_problem(item: dict) -> str:
+    """줄바꿈 검사(2026-12-24). 주소 줄과 고지 문구 줄은 건너뛴다."""
+    disclosures = [r["disclosure"] for r in SHOPS.values()]
+    for field, label in (("text", "본문"), ("reply", "댓글")):
+        for n, line in enumerate(str(item.get(field) or "").split("\n"), 1):
+            s = line.strip()
+            if not s or ANY_URL_RE.search(s) or any(d in s for d in disclosures):
+                continue
+            if SENTENCE_RUN_RE.search(s):
+                return f"{label} {n}번째 줄에 문장이 2개 이상 — 문장마다 줄을 바꿔 주세요"
+            if PRICE_ITEM_RE.search(s) and len(PRICE_RE.findall(s)) >= 2:
+                return f"{label} {n}번째 줄에 가격 붙은 상품이 2개 이상 — 상품마다 한 줄씩"
+            if len(s) > LINE_MAX:
+                return f"{label} {n}번째 줄이 {len(s)}자 — {LINE_MAX}자 안으로 나눠 주세요"
+    return ""
+
+
 def problem_of(item: dict) -> str:
     text, reply = item.get("text", ""), item.get("reply", "")
     if not text.strip():
