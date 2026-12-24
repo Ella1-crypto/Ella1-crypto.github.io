@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-sidejob04-filings-v1",
+   "title": "부업 10분 4편 신고 2가지 (1/3 20:30 예약)",
+   "kind": "video",
+   "video": "rl-sidejob04-filings-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "카드 넘김 D2, Feels Good(메타), 20일·50회 12/24 법령 재확인",
+   "created": "2026-12-24T17:55:27+09:00",
+   "v": 1798102527
+  },
+  {
    "id": "rl-aitip09-claudecode-v1",
    "title": "AI 노하우 9편 클로드 코드 파일 정리 (1/1 20:30 예약)",
    "kind": "video",
@@ -7630,5 +7641,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T17:55:18+09:00"
+ "updated": "2026-12-24T17:55:27+09:00"
 }
