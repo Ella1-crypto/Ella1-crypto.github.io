@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-sidejob03-pickone-v2",
+   "title": "부업 3편 과정 1개 고르기 (12/27 20:30 예약)",
+   "kind": "video",
+   "video": "rl-sidejob03-pickone-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "음악만 바꿈: Carefree(CC BY) → Game On(메타 사운드 컬렉션). 화면·캡션 그대로.",
+   "created": "2026-12-24T17:25:21+09:00",
+   "v": 1798100721
+  },
+  {
    "id": "rl-kakao-kitty-diffuser-muse-v3",
    "title": "키티 방향제 Muse 편집본 v3 (12/25 20:30 예약)",
    "kind": "video",
@@ -7553,5 +7564,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T17:25:11+09:00"
+ "updated": "2026-12-24T17:25:21+09:00"
 }
