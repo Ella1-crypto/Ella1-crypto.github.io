@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-jaetech04-credit-v1",
+   "title": "재테크 10분 4편 신용점수 조회 0% (1/5 20:30 예약)",
+   "kind": "video",
+   "video": "rl-jaetech04-credit-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "카드 넘김 D6, Sun Drops(메타), KCB 12/24 재확인",
+   "created": "2026-12-24T17:55:35+09:00",
+   "v": 1798102535
+  },
+  {
    "id": "rl-sidejob04-filings-v1",
    "title": "부업 10분 4편 신고 2가지 (1/3 20:30 예약)",
    "kind": "video",
@@ -7641,5 +7652,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T17:55:27+09:00"
+ "updated": "2026-12-24T17:55:35+09:00"
 }
