@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-kakao-kitty-eyemask-muse-v2",
+   "title": "카카오 키티 온열안대 릴스 Muse 재편집 v2 17.2초 (예약 X)",
+   "kind": "video",
+   "video": "rl-kakao-kitty-eyemask-muse-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "Muse A_온열안대 컷 순서·자막 그대로, 모양은 v9(흰+노란 Pretendard, 가운데) · 흐림 배경 X 단색 바탕 · 사진 cut/ 교체(선정리기 증정 표시·INKO 글자 잘라 냄) · 낭독 SunHi + 음악 Pink Confetti · 가격 X",
+   "created": "2026-12-24T15:49:10+09:00",
+   "v": 1798094950
+  },
+  {
    "id": "rl-aitip08-request-v1",
    "title": "AI 노하우 10분 8편 요청문 네 칸 릴스 v1 20.2초 (예약 X)",
    "kind": "video",
@@ -7509,5 +7520,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T15:28:48+09:00"
+ "updated": "2026-12-24T15:49:10+09:00"
 }
