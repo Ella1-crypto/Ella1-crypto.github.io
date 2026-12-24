@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-oy-harrypotter-v3",
+   "title": "올영 해리포터 릴스 (12/31 20:30 예약)",
+   "kind": "video",
+   "video": "rl-oy-harrypotter-v3/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "음악만 바꿈: Sneaky Snitch(CC BY) → Best Behavior(메타 사운드 컬렉션). 화면 그대로. 캡션·첫 댓글 인포크 195~214번, 힌스 201·클리오 196·토르홉 205.",
+   "created": "2026-12-24T17:36:39+09:00",
+   "v": 1798101399
+  },
+  {
    "id": "rl-sidejob03-pickone-v2",
    "title": "부업 3편 과정 1개 고르기 (12/27 20:30 예약)",
    "kind": "video",
@@ -7564,5 +7575,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T17:25:21+09:00"
+ "updated": "2026-12-24T17:36:39+09:00"
 }
