@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-yearend-simplified-v2",
+   "title": "연말정산 간소화 날짜 (1/15 20:30 예약) 음악 교체",
+   "kind": "video",
+   "video": "rl-yearend-simplified-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "1/13 21탄과 같은 곡이라 Reflections(메타)로 바꿈, 화면·캡션 그대로",
+   "created": "2026-12-24T17:55:42+09:00",
+   "v": 1798102542
+  },
+  {
    "id": "rl-jaetech04-credit-v1",
    "title": "재테크 10분 4편 신용점수 조회 0% (1/5 20:30 예약)",
    "kind": "video",
@@ -7652,5 +7663,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T17:55:35+09:00"
+ "updated": "2026-12-24T17:55:42+09:00"
 }
