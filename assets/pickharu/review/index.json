@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-kakao-kitty-diffuser-muse-v2",
+   "title": "카카오 키티 방향제 릴스 Muse 재편집 v2 18.3초 (예약 X)",
+   "kind": "video",
+   "video": "rl-kakao-kitty-diffuser-muse-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "Muse B 컷 순서·자막, v9 모양 · B_hand(본품+리필 작은 사진 잘라 냄)·B_where(색 띠 이름표 빼고 다시 붙임) · B_set 노란 이름표 지움 · 「차 화면·모니터·컵홀더」와 「두께 3cm 미만이면 OK」 같은 컷 · 테슬라 X · 음악 Sugarplum Dancefloor",
+   "created": "2026-12-24T15:49:20+09:00",
+   "v": 1798094960
+  },
+  {
    "id": "rl-kakao-kitty-eyemask-muse-v2",
    "title": "카카오 키티 온열안대 릴스 Muse 재편집 v2 17.2초 (예약 X)",
    "kind": "video",
@@ -7520,5 +7531,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T15:49:10+09:00"
+ "updated": "2026-12-24T15:49:20+09:00"
 }
