@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-jaetech06-review-v1",
+   "title": "재테크 10분 6편 2주 돌아보기 (1/11 20:30 예약)",
+   "kind": "video",
+   "video": "rl-jaetech06-review-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "카드 넘김 D6, Rainy Haze(메타), 크몽 검색 문구만",
+   "created": "2026-12-24T18:07:36+09:00",
+   "v": 1798103256
+  },
+  {
    "id": "rl-jaetech05-account-v1",
    "title": "재테크 10분 5편 옛 통장 정리 (1/9 20:30 예약)",
    "kind": "video",
@@ -7685,5 +7696,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T18:07:29+09:00"
+ "updated": "2026-12-24T18:07:36+09:00"
 }
