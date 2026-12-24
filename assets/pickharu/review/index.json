@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-kakao-kitty-eyemask-v2",
+   "title": "카카오 키티 온열안대 릴스 v2 17.0초 (예약 X)",
+   "kind": "video",
+   "video": "rl-kakao-kitty-eyemask-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "v1에서 USB 장면 사진 왼쪽 위 리본 조각만 잘라냄. 글씨·판·음악·훅(추천 1번)은 그대로",
+   "created": "2026-12-24T15:10:47+09:00",
+   "v": 1798092647
+  },
+  {
    "id": "rl-oy-harrypotter-v1",
    "title": "올영 해리포터 릴스 v1 15.6초 (예약 X · 12/31 출시)",
    "kind": "video",
@@ -7432,5 +7443,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T14:58:04+09:00"
+ "updated": "2026-12-24T15:10:47+09:00"
 }
