@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-yearend-simplified-v1",
+   "title": "연말정산 · 간소화 열린 날 날짜 (1/15 20:30 예약)",
+   "kind": "video",
+   "video": "rl-yearend-simplified-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "새 편. 1/15 간소화·15~17 의료비 신고·19 일괄제공 동의·4/9 환급 기한. 음악 Acoustic Whispers(메타).",
+   "created": "2026-12-24T17:48:59+09:00",
+   "v": 1798102139
+  },
+  {
    "id": "rl-yearend-mistakes-v1",
    "title": "연말정산 · 자주 틀리는 4가지 (1/4 20:30 예약)",
    "kind": "video",
@@ -7608,5 +7619,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T17:48:52+09:00"
+ "updated": "2026-12-24T17:48:59+09:00"
 }
