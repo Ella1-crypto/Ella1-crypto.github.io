@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-aitip10-vibe-v1",
+   "title": "AI 노하우 10편 바이브코딩 첫 앱 한 조각 (1/7 20:30 예약)",
+   "kind": "video",
+   "video": "rl-aitip10-vibe-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "카드 넘김 D1, Hopeful Road(메타), GSEEK 목차·4칸 틀",
+   "created": "2026-12-24T18:07:20+09:00",
+   "v": 1798103240
+  },
+  {
    "id": "rl-yearend-simplified-v2",
    "title": "연말정산 간소화 날짜 (1/15 20:30 예약) 음악 교체",
    "kind": "video",
@@ -7663,5 +7674,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T17:55:42+09:00"
+ "updated": "2026-12-24T18:07:20+09:00"
 }
