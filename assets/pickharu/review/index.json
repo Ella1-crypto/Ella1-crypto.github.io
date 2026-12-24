@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-kakao-kitty-moodlamp-muse-v2",
+   "title": "카카오 키티 무드등 릴스 Muse 재편집 v2 14.3초 (예약 X)",
+   "kind": "video",
+   "video": "rl-kakao-kitty-moodlamp-muse-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "Muse C 컷 순서·자막, v9 모양 · 화면에 045 X · 키링·머리가 스위치 X · 음악 Sun Drops",
+   "created": "2026-12-24T15:49:27+09:00",
+   "v": 1798094967
+  },
+  {
    "id": "rl-kakao-kitty-diffuser-muse-v2",
    "title": "카카오 키티 방향제 릴스 Muse 재편집 v2 18.3초 (예약 X)",
    "kind": "video",
@@ -7531,5 +7542,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T15:49:20+09:00"
+ "updated": "2026-12-24T15:49:27+09:00"
 }
