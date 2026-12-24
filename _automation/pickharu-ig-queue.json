@@ -7784,5 +7784,26 @@
   },
   "memo": "카드 넘김 D6, 내레이션 없음. 원고 블로그 20261225_jaetech-day9-credit-score. 0%·5영업일 10만원·8영업일·최장 3년은 12/24 KCB 페이지 다시 확인. 통신요금은 납부 실적 제출 대상으로만(FACTS 155줄). 인스타 소재 겹침 없음. 금융상품 권유·제휴 X.",
   "note": "studio/jobs/20261224-jaetech-04-credit-score/reel_jaetech04.mp4"
+ },
+ {
+  "id": "rl-aitip10-20270107",
+  "label": "AI 노하우 10분 10편 바이브코딩 첫 앱 한 조각 릴스 (1/7 20:30)",
+  "review_id": "rl-aitip10-vibe-v1",
+  "publish_at": "2027-01-07T20:30+09:00",
+  "status": "예약",
+  "caption": "AI로 첫 앱, 어디부터 부탁하지? 🧩\n\nGSEEK 「대화로 시작하는 생성형 AI 코딩,\n바이브코딩 입문」 강좌 목차를 봤어요.\n14차시, 5시간 35분, 초급이에요.\n\n목차는 앱 하나를 여러 차시로 나눠요.\n3~5차시: 할일 추가·편집 → 달력 → 필터링\n배포는 10차시부터,\n데이터베이스 연동은 12차시예요.\n\n그래서 저는 첫 부탁 전에 4칸을 적어요.\n(강의가 이렇게 쓰라고 한 건 아니에요)\n1) 이름·용도: 커피값 기록\n2) 화면: 날짜·금액 칸, 「추가」 버튼, 목록\n3) 첫 조각: 적은 줄을 넣고 지우는 것만\n4) 나중 칸: 저장·월 합계·꾸미기·배포\n\n금액 적고 「추가」 → 줄이 생기고,\n「삭제」 → 줄이 사라지면 첫 조각은 끝이에요.\n그다음 나중 칸에서 하나씩 꺼내요.\n4칸 틀과 커피값 예시는 제가 만든 거예요.\n\n강좌 페이지엔 무료 칸이 없고,\nGSEEK 서비스 소개에 「회원가입이나 로그인 없이도\n누구나 무료로 바로 학습」이라고 적혀 있어요.\nGSEEK에서 「바이브코딩 입문」으로 찾으면 나와요.\n\n📩 무료 강의 100개+ 노션 목록이 필요하면\nDM으로 '강의'라고 보내 주세요.\n\n#바이브코딩 #생성형AI #앱만들기 #AI코딩 #무료강의",
+  "comment": "출처: GSEEK 「대화로 시작하는 생성형 AI 코딩, 바이브코딩 입문」 https://www.gseek.kr/course/online/computer/programming/coding/vibe-coding-generative-ai (2026-12-22 확인: 14차시·5시간 35분·초급, 목차 순서) · GSEEK 서비스 소개 https://www.gseek.kr/user/service/intro (무료 학습 문장). 각 차시 안의 내용은 보지 않았고 목차 제목만 옮겼어요. 2차시 제목의 Cursor는 이 글에서 확인하지 못했어요. 4칸 틀·예시는 희야가 만든 연습용이에요. 제휴 없음.",
+  "video": "assets/pickharu/ig/rl-aitip10-20270107/reel.mp4",
+  "video_md5": "b7403fee17bce1084557c1378f253fbb",
+  "auto": true,
+  "share_to_feed": false,
+  "approved_by": "희야 2026-12-24 17:13 통합센터 (4) 채팅 「연재 다음 편들도 미리 만들어줘」(uuid 38de368e-b508-8165-8581-f11277f72ae5) + 「만들어서 다 예약 걸어줘」(uuid 4fca7435-bf4a-83ad-a30c-3577223b1385, 기록 줄 f5da6985-b3cd-42fe-b9b7-89f6c77755ef) + 「놓치지않고 올라가게 해주고」 — 편 고르기·시각은 통합센터 기본안, 통합센터 (4) 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl",
+  "approval_source": "통합센터 (4) → 01 세션 cross-session 메시지 2026-12-24 (희야 원문·uuid 전달)",
+  "approved_at": "2026-12-24T17:13+09:00",
+  "bgm": {
+   "note": "영상에 01이 섞은 음악 들어 있음(Hopeful Road, 메타 사운드 컬렉션) — 앱에서 음악 추가 X"
+  },
+  "memo": "카드 넘김 D1, 내레이션 없음. 원고 블로그 20261230_ai-tip-11-vibe-coding-first-app(FACTS 12/22). GSEEK 다른 강좌는 11월 AI 1·2·4·8·9편에 썼지만 바이브코딩 강좌는 처음. Cursor 설명·요금 X. DM 「강의」 CTA. 제휴 아님.",
+  "note": "studio/jobs/20261224-aitip-10-vibe-coding/reel_aitip10.mp4"
  }
 ]
