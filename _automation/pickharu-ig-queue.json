@@ -7805,5 +7805,26 @@
   },
   "memo": "카드 넘김 D1, 내레이션 없음. 원고 블로그 20261230_ai-tip-11-vibe-coding-first-app(FACTS 12/22). GSEEK 다른 강좌는 11월 AI 1·2·4·8·9편에 썼지만 바이브코딩 강좌는 처음. Cursor 설명·요금 X. DM 「강의」 CTA. 제휴 아님.",
   "note": "studio/jobs/20261224-aitip-10-vibe-coding/reel_aitip10.mp4"
+ },
+ {
+  "id": "rl-jaetech05-20270109",
+  "label": "재테크 10분 5편 옛 통장 정리 1년·100만 원 릴스 (1/9 20:30)",
+  "review_id": "rl-jaetech05-account-v1",
+  "publish_at": "2027-01-09T20:30+09:00",
+  "status": "예약",
+  "caption": "안 쓰는 옛 통장, 아직 두고 있나요? 🏦\n\n금융결제원 어카운트인포 FAQ에\n「1년 동안 입출금거래가 없고,\n잔고가 100만원 이하인 계좌」를\n소액 비활동성 계좌로 적어 두었어요.\n이런 계좌는 해지하고 잔고를\n다른 계좌로 옮길 수 있어요(전액 이전).\n\n누르기 전에 세 가지만 봐요.\n1) 실시간 처리라 신청 후 취소가 안 돼요\n2) 다른 은행으로 옮기면 이체수수료가\n붙을 수 있어요\n3) 이용 시간은 안내마다 달라요\n(서비스 안내: 조회 매일 09~22시,\n해지·잔고이전 영업일 09~17시 /\nFAQ엔 다른 시간이 적혀 있어요)\n\n오늘은 조회만 먼저 해 보세요.\n1년 넘게 안 쓴 통장을 적어 두고,\n옮겨 받을 계좌번호를 확인해요.\n통장 정리할 때 같이 보게 저장해 두세요.\n\n#계좌정보통합관리 #재테크 #숨은돈찾기 #휴면계좌 #통장정리",
+  "comment": "출처: 금융결제원 어카운트인포 자주하는 질문 https://www.payinfo.or.kr/cs/faq/qryListWebFaq.do (2026-12-24 다시 확인: 「1년 동안 입출금거래가 없고, 잔고가 100만원 이하인 계좌」, 실시간 처리·취소 불가, 타 금융회사 이전 시 이체수수료 발생 가능) · 서비스소개 https://www.payinfo.or.kr/guide/intro.do (이용시간 사이드바) · 금융감독원 파인 「내계좌 통합조회 및 관리」 https://fine.fss.or.kr/fine/main/contents.do?menuNo=900029 . 이용 시간은 서비스 안내와 FAQ가 달라 접속 전에 사이트 안내를 다시 봐 주세요. 금융상품 권유 아니에요. 제휴 없음.",
+  "video": "assets/pickharu/ig/rl-jaetech05-20270109/reel.mp4",
+  "video_md5": "fa5b4b1d5b22a914e705b82c36786458",
+  "auto": true,
+  "share_to_feed": false,
+  "approved_by": "희야 2026-12-24 17:13 통합센터 (4) 채팅 「연재 다음 편들도 미리 만들어줘」(uuid 38de368e-b508-8165-8581-f11277f72ae5) + 「만들어서 다 예약 걸어줘」(uuid 4fca7435-bf4a-83ad-a30c-3577223b1385, 기록 줄 f5da6985-b3cd-42fe-b9b7-89f6c77755ef) + 「놓치지않고 올라가게 해주고」 — 편 고르기·시각은 통합센터 기본안, 통합센터 (4) 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl",
+  "approval_source": "통합센터 (4) → 01 세션 cross-session 메시지 2026-12-24 (희야 원문·uuid 전달)",
+  "approved_at": "2026-12-24T17:13+09:00",
+  "bgm": {
+   "note": "영상에 01이 섞은 음악 들어 있음(The Blessings, 메타 사운드 컬렉션) — 앱에서 음악 추가 X"
+  },
+  "memo": "카드 넘김 D6, 내레이션 없음. 원고 블로그 20270101_jaetech-day10-account-info. 1년·100만원·취소 불가·수수료·이용 시간 불일치는 12/24 어카운트인포 FAQ·서비스소개 다시 확인. 스레드 dailyfit 12/18 휴면예금 글과 각도 다름(통계 X). 인스타 겹침 없음. 금융상품 권유·제휴 X.",
+  "note": "studio/jobs/20261224-jaetech-05-account-info/reel_jaetech05.mp4"
  }
 ]
