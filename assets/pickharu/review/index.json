@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-yearend-mistakes-v2",
+   "title": "연말정산 자주 틀리는 4가지 (1/4 20:30 예약) 카드 넘김 판",
+   "kind": "video",
+   "video": "rl-yearend-mistakes-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "아래 자막·낭독 없앰, yt-clean 카드, Shine On Me",
+   "created": "2026-12-24T18:21:46+09:00",
+   "v": 1798104106
+  },
+  {
    "id": "rl-yearend-new2026-v2",
    "title": "연말정산 늘어난 4가지 (1/2 20:30 예약) 카드 넘김 판",
    "kind": "video",
@@ -7718,5 +7729,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T18:21:39+09:00"
+ "updated": "2026-12-24T18:21:46+09:00"
 }
