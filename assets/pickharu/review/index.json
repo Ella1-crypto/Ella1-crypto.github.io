@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-aitip08-request-v1",
+   "title": "AI 노하우 10분 8편 요청문 네 칸 릴스 v1 20.2초 (예약 X)",
+   "kind": "video",
+   "video": "rl-aitip08-request-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "블로그 20261215_ai-tip-09-request-template(희야 수정본 12:17 기준) 짝 · 7편 판 그대로(D1 인디고, 또과장, 카드 7장 넘김 v2) · 예시는 주간 보고(6편 회의 메모와 다름) · 「무료」 단정 X(강좌 페이지에 칸 없음) · 네 칸은 MS Learn에서 빌린 이름(Copilot 기준)이라고 밝힘 · DM '강의' CTA · 음악 Elevator To Space",
+   "created": "2026-12-24T15:28:48+09:00",
+   "v": 1798093728
+  },
+  {
    "id": "rl-jaetech03-purchasing-v1",
    "title": "재테크 10분 3편 월급÷장바구니 릴스 v1 17.2초 (예약 X)",
    "kind": "video",
@@ -7498,5 +7509,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T15:26:13+09:00"
+ "updated": "2026-12-24T15:28:48+09:00"
 }
