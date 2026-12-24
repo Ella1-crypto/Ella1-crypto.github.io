@@ -4113,7 +4113,7 @@
   "id": "jt-20261224-black-coat-office-dinner",
   "kind": "정보",
   "publish_at": "2026-12-24T20:30+09:00",
-  "status": "올리는 중",
+  "status": "올림",
   "text": "스치니들, 퇴근하고 바로 모임 가는 날 있잖아.\n블랙 코트에 1번은 그레이 니트로 단정하게,\n2번은 블랙 이너랑 작은 백으로 저녁 모임용으로 골라 봤어.\n스치니들은 몇 번이 더 좋아?",
   "reply": "그레이 니트는 낮에 밝아 보이고, 블랙 이너는 저녁 조명에서 코트랑 한 덩어리로 정돈돼 보여. 가방만 작은 걸로 바꾸면 끝.\n사진은 핀터레스트 레퍼런스야(얼굴은 뺐어) · 1번 kr.pinterest.com/pin/457045062208319801 · 2번 kr.pinterest.com/pin/179229260166837768",
   "image_url": "https://ella1-crypto.github.io/threads-media/jt-20261224-black-coat-office-dinner.jpg",
@@ -4138,7 +4138,10 @@
   },
   "approved_content_hash": "95b8ff43ba15435f920330e718bbf201ab3f4dbc90f2950c1284af132303d34f",
   "approved_by": "희야 2026-12-21 통합센터 (4): 「스레드도 지금 예약해」 + 「출처는 밝히고」 + 「스레드도 사진 올릴때 얼굴 빼고 예약해」",
-  "approved_at": "2026-12-21T20:40:00+09:00"
+  "approved_at": "2026-12-21T20:40:00+09:00",
+  "post_id": "17918579829483798",
+  "published_at": "2026-12-24T20:30+09:00",
+  "reply_id": "17984339024918560"
  },
  {
   "channel": "threads-heeya",
