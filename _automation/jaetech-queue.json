@@ -4271,7 +4271,7 @@
   "publish_at": "2026-12-24T13:00+09:00",
   "text": "연말정산에서 자동으로 빠지는 칸,\n내가 볼 칸은 구분돼? 👶\n\n근로소득은 알아서, 자녀 칸만 확인하면 끝\n맨 아래 예시에 내 숫자만 넣어 봐 👇\n\n① 근로소득세액공제 (자동)\n산출세액 130만 원까지 55%\n넘는 금액은 30%\n한도는 총급여 3,300만 원 이하 74만\n4,300만~7천만 원은 66만 원\n\n② 자녀세액공제 (직접 확인)\n내 기본공제 대상인 13세 이상 자녀\n1명 25만 · 2명 55만\n3명째부터 1명당 +40만 원\n올해 출산·입양 신고했다면\n첫째 30만 · 둘째 50만\n셋째 이상 70만 원\n\n③ 중복만 조심\n자녀는 부부 중 한 사람만\n기본공제로 올릴 수 있어\n자녀세액공제도 그 사람에게 붙어\n\n예) 총급여 4,000만 · 산출세액 150만\n→ 근로소득세액공제 77만 5천 원\n→ 한도 68만 4천 원\n자녀 2명(13세 이상) 55만\n+ 올해 둘째 출산 50만 = 105만\n\n오늘 누가 올릴지 부부가 정하자 🤍\n\n연말정산 실전 8편\n스치니들은 자녀 누구 앞으로 올려?",
   "reply": "내 상황에 해당하는 공제만 체크해 봐 👇\nhttps://heeya-calc.pages.dev/yearend/\n\n2026년 귀속 기준 · 소득세법 제59조(근로소득세액공제율·한도), 제59조의2(자녀·출산입양 세액공제), 제50조(기본공제대상자·중복 불가). 12/7 원문 확인\nhttps://www.law.go.kr/법령/소득세법/제59조의2\n\n블로그 실전 08 정리\nhttps://blog.naver.com/goghibli/224509793237",
-  "status": "올리는 중",
+  "status": "올림",
   "kind": "정보",
   "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20261224-yearend-practical08.png",
   "channel": "threads-heeya",
@@ -4305,7 +4305,10 @@
    ],
    "reviewed_content_hash": "2ea33076884bd7739372d74fb4d810fe7debbdbc7651bcd6c4f62261f07bef60"
   },
-  "approved_content_hash": "2ea33076884bd7739372d74fb4d810fe7debbdbc7651bcd6c4f62261f07bef60"
+  "approved_content_hash": "2ea33076884bd7739372d74fb4d810fe7debbdbc7651bcd6c4f62261f07bef60",
+  "post_id": "18241729396326056",
+  "published_at": "2026-12-24T13:00+09:00",
+  "reply_id": "18235107340336928"
  },
  {
   "channel": "threads-heeya",
