@@ -3579,5 +3579,40 @@
    "18109487534640991",
    "18125001247990079"
   ]
+ },
+ {
+  "id": "info-20261229-29cm-aardvark-kitty",
+  "kind": "정보",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "label": "29CM×아드바크×헬로키티 뜨개 6종 (블로그 12/28 짝)",
+  "publish_at": "2026-12-29T12:10+09:00",
+  "text": "방금 12시, 29CM에 헬로키티 뜨개 키트 열렸어 🧶\n아드바크랑 만든 29CM 단독 컬렉션이야.\n\n직접 뜨는 키트 4종\n· 헤어밴드 17,000원 (난이도 중)\n· 비니 19,000원 (난이도 하)\n· 숄더백 35,700원 (난이도 상)\n· 목도리 59,000원 (난이도 상)\n\n바로 쓰는 도구 2종\n· 코바늘 세트 82,000원\n· 프로젝트 백 74,000원\n\n키트마다 강의 영상이 1편씩 있어.\n대바늘·코바늘은 안 들어 있으니까\n집에 맞는 굵기가 있는지 먼저 봐 줘.\n\n뜨개 처음이면 난이도 하인 비니부터.\n스치니들은 하나만 뜬다면?\n🎀 비니 vs 헤어밴드",
+  "reply": "🧶 바로가기 (12/29 낮 12시 오픈)\n\n· 기획전 전체 6종 (1/10까지)\nhttps://www.29cm.co.kr/content/29edition/2026/12/aardvark\n\n· 비니 키트\nhttps://www.29cm.co.kr/products/4430336\n\n· 코바늘 세트\nhttps://www.29cm.co.kr/products/4430374\n\n가격·시각은 12/25 29CM 상품 정보 기준이야\n사진: 29CM 상품 상세 (제휴 링크 아님)",
+  "images": [
+   "assets/pickharu/tcard-20261229-29cm-aardvark-kitty.jpg"
+  ],
+  "sources": [
+   "https://www.29cm.co.kr/content/29edition/2026/12/aardvark",
+   "https://www.29cm.co.kr/products/4430336",
+   "https://www.29cm.co.kr/products/4430374"
+  ],
+  "source_checked_at": "2026-12-25",
+  "expires_at": "2027-01-10T23:59",
+  "note": "초안 ~/sns/pickharu/drafts/threads-20261225-29cm-kitty, FACTS ~/sns/blog_design/posts/20261228_29cm-aardvark-kitty-knit/FACTS.md. 비제휴(29CM 링크 방법 없음)라 [광고] 없음. 이미지 상품 단독 컷만(얼굴 X). 판매 시작 API 12:00 — 올리는 날 상품 페이지 열림 다시 확인.",
+  "status": "예약",
+  "approved_by": "희야 2026-12-25 01:41 통합센터 (4) 채팅 「둘 다 예약해줘」 (질문: 릴스 12/28 12:30, 스레드 12/29 12:10 예약할까요? — 이어서 「릴스는 못봤는데」라 이번엔 스레드만 예약)",
+  "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid 87ea0821-38af-839a-861f-ff51723c540b",
+  "approved_at": "2026-12-25T01:41:41+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261229-29cm-aardvark-kitty",
+   "at": "2026-12-25T01:41:41+09:00",
+   "via": "chat",
+   "source_message_id": "87ea0821-38af-839a-861f-ff51723c540b",
+   "approval_quote": "둘 다 예약해줘 (스레드 12/29 12:10)",
+   "reviewed_content_hash": "c61144a2eb12b9479376752e8382a2b34d6b8a6f49f01f176437c89e32169d62"
+  },
+  "approved_content_hash": "c61144a2eb12b9479376752e8382a2b34d6b8a6f49f01f176437c89e32169d62"
  }
 ]
