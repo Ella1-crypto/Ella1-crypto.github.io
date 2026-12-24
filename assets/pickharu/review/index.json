@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-kakao-kitty-diffuser-muse-v3",
+   "title": "키티 방향제 Muse 편집본 v3 (12/25 20:30 예약)",
+   "kind": "video",
+   "video": "rl-kakao-kitty-diffuser-muse-v3/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "거는 조건 장면만 수정: 화면에 걸 땐 두께 3cm 미만 / 뒤쪽 여유 6cm 이상(자막·낭독). 인포크 194번.",
+   "created": "2026-12-24T17:25:11+09:00",
+   "v": 1798100711
+  },
+  {
    "id": "rl-kakao-kitty-moodlamp-muse-v2",
    "title": "카카오 키티 무드등 릴스 Muse 재편집 v2 14.3초 (예약 X)",
    "kind": "video",
@@ -7542,5 +7553,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T15:49:27+09:00"
+ "updated": "2026-12-24T17:25:11+09:00"
 }
