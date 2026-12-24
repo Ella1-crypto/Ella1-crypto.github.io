@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-yt18-clean-v2",
+   "title": "연말정산 18탄 교육비 (1/8 20:30 예약)",
+   "kind": "video",
+   "video": "rl-yt18-clean-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "낭독 2026년분, 끝 칩 회사에 서류 낼 때, Golden Flowers Bloom",
+   "created": "2026-12-24T18:22:01+09:00",
+   "v": 1798104121
+  },
+  {
    "id": "rl-yearend-simplified-v3",
    "title": "연말정산 간소화 날짜 (1/15 20:30 예약) 카드 넘김 판",
    "kind": "video",
@@ -7740,5 +7751,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-24T18:21:53+09:00"
+ "updated": "2026-12-24T18:22:01+09:00"
 }
