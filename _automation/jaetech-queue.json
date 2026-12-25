@@ -4373,10 +4373,10 @@
   "account": "heeya.dailyfit",
   "id": "jt-20261226-card-fee-refund",
   "kind": "정보",
-  "publish_at": "2026-12-26T20:30+09:00",
+  "publish_at": "2026-12-27T20:30+09:00",
   "text": "카드 해지 전에 알아 둘 거 3개 💳\n연회비, 남은 날만큼은 돌아와\n\n새해 카드 정리하기 전에 봐 둬\n\n사실\n① 카드를 해지하면 이미 낸 연회비 중\n남은 기간만큼 날짜로 나눠서 돌려줘\n② 해지한 날부터 10영업일 안에 받는 게 원칙\n③ 발급·배송 비용, 부가서비스 비용은 빼고 줘서\n발급 첫해엔 기본 연회비 대부분은 못 받아\n\n나와의 관계\n날짜로 나누는 거라\n연회비 빠진 지 얼마 안 됐을수록 돌려받는 몫이 커\n\n다음 행동\n어카운트인포 '내카드 한눈에'에서\n안 쓰는 카드부터 찾아보기\n\n스치니들은 지갑에 카드 몇 장 있어?",
-  "reply": "출처 (12/25 확인)\n· 법제처 찾기쉬운 생활법령정보: 해지한 날부터 일수에 비례해 반환, 신규 발급 비용·부가서비스 비용 제외, 해지일부터 10영업일 안 반환(불가피하면 3개월 안, 미리 사유·예정일 안내), 여신전문금융업법 제16조의5\nhttps://www.easylaw.go.kr/CSA/template/hwp/csm/2984/3-2-1-1/parsed/content.view.html\n· 디지털데일리 (2026-06-09, 금융감독원 신용카드 유의사항 인용): 남은 기간 일할 반환, 발급·배송·부가서비스 비용 제외, 발급 첫해엔 기본 연회비 대부분 돌려받기 어려움\nhttps://www.ddaily.co.kr/page/view/2026060914143928254\n\n알아 둘 것\n· 1년 넘게 안 쓴 휴면카드는 어카운트인포(payinfo.or.kr) '내카드 한눈에'에서 한 번에 조회하고 해지 신청할 수 있어\n· 정확한 반환 금액은 카드사마다 달라서 해지할 때 카드사에 확인\n제휴 링크 없음",
-  "status": "보류",
+  "reply": "출처 (12/25 확인)\n법제처 생활법령정보, 여신전문금융업법 제16조의5\nhttps://www.easylaw.go.kr/CSA/template/hwp/csm/2984/3-2-1-1/parsed/content.view.html\n금감원 유의사항을 다룬 디지털데일리 기사\nhttps://www.ddaily.co.kr/page/view/2026060914143928254\n\n알아 둘 것\n쓴 혜택 확인이 길어지면 3개월까지 걸릴 수 있어\n이땐 카드사가 이유랑 날짜를 미리 알려 줘\n정확한 금액은 해지할 때 카드사에 확인해",
+  "status": "예약",
   "series_category": "10분 재테크",
   "purpose": "유입",
   "topic_key": "jaetech-card-annual-fee-refund",
@@ -4405,7 +4405,22 @@
   ],
   "chosen": 3,
   "stop_reason": "직전 12/25 K-패스가 ①장면형이라 다른 유형인 ⑥정리형(12/23 이후 이틀 띄움), 둘째 줄에 '남은 날만큼'(H1은 10영업일 숫자 본문), 첫 줄 20자 안",
-  "note": "jaetech-one-liner 12/25 자동 실행 — 12/26(토) dailyfit 20:30 빈자리(12/7 희야 「ㅇㅋ」 규칙; 13:00은 실전 자리라 안 씀). 같은 날 재테크 글 없음. 정보원 순서상 머니스토리 차례지만 공식 근거가 분명한 법제처 생활법령+금감원 발표 보도로. 3단계(사실→나와의 관계→다음 행동). 사실(두 출처 원문 확인)·규정·줄바꿈(check_lines 통과) 검토 끝. 첫 댓글: 체험판 링크(7-4077) 뺌(11/24 규칙), 크몽 템플릿 줄도 뺌(희야 12/25 「30일 동전판 글 없애」 따름). 발행기 threads_review_gate가 초안별 희야 최종승인 증거를 요구해 자동 실행은 승인을 만들 수 없음 → 보류. 희야가 승인하면 status 예약 + stamp_approval로 올리면 됨. 초안 파일 /Users/jebbi/sns/jaetech-routine/content/threads/jt-20261226-card-fee-refund.txt"
+  "note": "jaetech-one-liner 12/25 자동 실행 — 12/26(토) dailyfit 20:30 빈자리(12/7 희야 「ㅇㅋ」 규칙; 13:00은 실전 자리라 안 씀). 같은 날 재테크 글 없음. 정보원 순서상 머니스토리 차례지만 공식 근거가 분명한 법제처 생활법령+금감원 발표 보도로. 3단계(사실→나와의 관계→다음 행동). 사실(두 출처 원문 확인)·규정·줄바꿈(check_lines 통과) 검토 끝. 첫 댓글: 체험판 링크(7-4077) 뺌(11/24 규칙), 크몽 템플릿 줄도 뺌(희야 12/25 「30일 동전판 글 없애」 따름). 발행기 threads_review_gate가 초안별 희야 최종승인 증거를 요구해 자동 실행은 승인을 만들 수 없음 → 보류. 희야가 승인하면 status 예약 + stamp_approval로 올리면 됨. 초안 파일 /Users/jebbi/sns/jaetech-routine/content/threads/jt-20261226-card-fee-refund.txt | 12/25 통합센터: 첫 댓글이 505자라 게시가 실패할 상태여서 줄임(출처 2개 유지, 법제처 원문 다시 대조). 본문은 그대로. 12/26 → 12/27 20:30.",
+  "approved_by": "희야 2026-12-25 19:01 통합센터 (4) 채팅 「카드 해지 전에 알아 둘 거 3개」 글은 12/27(일) 20:30에 예약할까요? → 「예약해」 (uuid 1a53e803-fcf8-43fc-b253-43e63f9812ae, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl)",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261226-card-fee-refund",
+   "at": "2026-12-25T19:01:27+09:00",
+   "via": "chat",
+   "source_message_id": "1a53e803-fcf8-43fc-b253-43e63f9812ae",
+   "approval_quote": "12/27(일) 20:30에 예약할까요? → 「예약해」",
+   "scope": [
+    "text",
+    "publish_at"
+   ],
+   "reviewed_content_hash": "2af889b97d9dadc12748905a7db8eb1df4e4739f83bd86cb3edaecb065691fde"
+  },
+  "approved_content_hash": "2af889b97d9dadc12748905a7db8eb1df4e4739f83bd86cb3edaecb065691fde"
  },
  {
   "channel": "threads-heeya",
