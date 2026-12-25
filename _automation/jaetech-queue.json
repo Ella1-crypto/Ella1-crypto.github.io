@@ -4406,5 +4406,117 @@
   "chosen": 3,
   "stop_reason": "직전 12/25 K-패스가 ①장면형이라 다른 유형인 ⑥정리형(12/23 이후 이틀 띄움), 둘째 줄에 '남은 날만큼'(H1은 10영업일 숫자 본문), 첫 줄 20자 안",
   "note": "jaetech-one-liner 12/25 자동 실행 — 12/26(토) dailyfit 20:30 빈자리(12/7 희야 「ㅇㅋ」 규칙; 13:00은 실전 자리라 안 씀). 같은 날 재테크 글 없음. 정보원 순서상 머니스토리 차례지만 공식 근거가 분명한 법제처 생활법령+금감원 발표 보도로. 3단계(사실→나와의 관계→다음 행동). 사실(두 출처 원문 확인)·규정·줄바꿈(check_lines 통과) 검토 끝. 첫 댓글: 체험판 링크(7-4077) 뺌(11/24 규칙), 크몽 템플릿 줄도 뺌(희야 12/25 「30일 동전판 글 없애」 따름). 발행기 threads_review_gate가 초안별 희야 최종승인 증거를 요구해 자동 실행은 승인을 만들 수 없음 → 보류. 희야가 승인하면 status 예약 + stamp_approval로 올리면 됨. 초안 파일 /Users/jebbi/sns/jaetech-routine/content/threads/jt-20261226-card-fee-refund.txt"
+ },
+ {
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "kind": "정보",
+  "id": "jt-20261226-widepants-3looks",
+  "publish_at": "2026-12-26T20:30+09:00",
+  "text": "와이드 팬츠 사 놓고\n맨날 같은 티에만 입고 있지? 👖\n\n위에 뭘 입느냐에 따라\n출근룩도 되고 주말룩도 돼\n\n① 출근\n스트라이프 와이드에 네이비 후디\n롱코트 하나 걸치면 정리돼 보여\n\n② 동네 산책\n위아래 같은 회색 세트\n가방만 밝은 색으로 골라 봐\n\n③ 주말 약속\n큰 숫자 들어간 그래픽 후디 세트\n허리끈은 길게 빼는 게 포인트\n\n비슷한 바지 세 개는 첫 댓글에 달아둘게\n스치니들은 출근룩이랑 주말룩 중 어느 쪽이 더 좋아?",
+  "reply": "[광고] 링크프라이스 제휴 링크라\n구매하면 수수료를 받아요\n\n① 모슈파모슈\nhttps://click.linkprice.com/click.php?m=wconcept&a=A100707445&l=9999&l_cd1=3&l_cd2=0&tu=https://www.wconcept.co.kr/Product/308290704\n② 레이지지\nhttps://click.linkprice.com/click.php?m=wconcept&a=A100707445&l=9999&l_cd1=3&l_cd2=0&tu=https://www.wconcept.co.kr/Product/308979393\n③ 마스 언 에브릴\nhttps://click.linkprice.com/click.php?m=wconcept&a=A100707445&l=9999&l_cd1=3&l_cd2=0&tu=https://www.wconcept.co.kr/Product/307434161\n사진은 핀터레스트 레퍼런스야",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-fashion-widepants-3looks-20261226.jpg",
+  "series_category": "패션",
+  "purpose": "판매",
+  "topic_key": "fashion-widepants-3looks",
+  "source": "핀터레스트 코디 레퍼런스 + W컨셉 링크프라이스 제휴 3개(06 12/25 18:18 확인)",
+  "sources": [
+   "https://kr.pinterest.com/pin/1108941108271273857/",
+   "https://kr.pinterest.com/pin/1085789791447442768/",
+   "https://kr.pinterest.com/pin/1041457482631141392/"
+  ],
+  "status": "예약",
+  "source_checked_at": "2026-12-25",
+  "note": "희야 12/25 「dailyfit 스레드용 글도」 → 원고·사진을 채팅에서 본 뒤 「다 예약해」",
+  "approved_by": "희야 2026-12-25 18:31 통합센터 (4) 채팅 「다 예약해」 (uuid 6e7e5b6f-16ef-4758-aa23-2a61effacabd, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl) — 통합센터가 보여 준 예약표 5건(12/26 20:30 · 12/28 20:30 · 12/29 12:30 · 1/7 12:30 · 1/7 20:30)에 대한 답",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261226-widepants-3looks",
+   "at": "2026-12-25T18:31:05+09:00",
+   "via": "chat",
+   "source_message_id": "6e7e5b6f-16ef-4758-aa23-2a61effacabd",
+   "approval_quote": "다 예약해",
+   "scope": [
+    "text",
+    "reply",
+    "publish_at"
+   ],
+   "reviewed_content_hash": "c103374a991353c1a6783beba409f0d5f91c3d0cb28d64150cc083c3384c0965"
+  },
+  "approved_content_hash": "c103374a991353c1a6783beba409f0d5f91c3d0cb28d64150cc083c3384c0965"
+ },
+ {
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "kind": "정보",
+  "id": "jt-20261228-day-to-night",
+  "publish_at": "2026-12-28T20:30+09:00",
+  "text": "검정 와이드 팬츠 입고 나온 날\n갑자기 저녁 약속 잡히면 어떡해? 🖤\n\n옷은 그대로 두고\n소품 세 개만 바꿔 봐\n\n1. 목걸이\n목 올라오는 검정 상의엔\n가는 금색 줄 하나면 돼\n\n2. 시계랑 팔찌\n같은 금색으로 맞추면\n따로 안 놀아\n\n3. 버건디 구두\n운동화에서 이거 하나만 갈아 신어도\n저녁 느낌이 제일 크게 나\n\n짐 늘리기 싫으면 1번이랑 2번만\n파우치에 넣어 가면 돼\n\n스치니들은 1, 2, 3 중에 뭐부터 바꿀래?",
+  "reply": "사진 출처 (핀터레스트 코디 레퍼런스)\nhttps://kr.pinterest.com/pin/682084306117522641/\nhttps://kr.pinterest.com/pin/159666749286504343/\nhttps://kr.pinterest.com/pin/1003880573243001862/\n\n사진마다 다른 사람이라 옷도 조금씩 달라",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-fashion-day-to-night-20261228.jpg",
+  "series_category": "패션",
+  "purpose": "유입",
+  "topic_key": "fashion-day-to-night-3items",
+  "source": "핀터레스트 코디 레퍼런스",
+  "sources": [
+   "https://kr.pinterest.com/pin/682084306117522641/",
+   "https://kr.pinterest.com/pin/159666749286504343/",
+   "https://kr.pinterest.com/pin/1003880573243001862/"
+  ],
+  "status": "예약",
+  "source_checked_at": "2026-12-25",
+  "note": "희야 12/25 「dailyfit 스레드용 글도」 → 원고·사진을 채팅에서 본 뒤 「다 예약해」",
+  "approved_by": "희야 2026-12-25 18:31 통합센터 (4) 채팅 「다 예약해」 (uuid 6e7e5b6f-16ef-4758-aa23-2a61effacabd, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl) — 통합센터가 보여 준 예약표 5건(12/26 20:30 · 12/28 20:30 · 12/29 12:30 · 1/7 12:30 · 1/7 20:30)에 대한 답",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261228-day-to-night",
+   "at": "2026-12-25T18:31:05+09:00",
+   "via": "chat",
+   "source_message_id": "6e7e5b6f-16ef-4758-aa23-2a61effacabd",
+   "approval_quote": "다 예약해",
+   "scope": [
+    "text",
+    "reply",
+    "publish_at"
+   ],
+   "reviewed_content_hash": "8902a3714cfceb92713366720bed167d459a838eda10bc459b0e83f083c6d11b"
+  },
+  "approved_content_hash": "8902a3714cfceb92713366720bed167d459a838eda10bc459b0e83f083c6d11b"
+ },
+ {
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "kind": "정보",
+  "id": "jt-20270107-yearend-preview-diff",
+  "publish_at": "2027-01-07T20:30+09:00",
+  "text": "연말정산 미리보기에서 본 환급액\n캡처해 둔 사람? 📸\n\n회사 정산 결과랑 다를 수 있어\n내가 넣은 예상 숫자로 계산한 거거든\n\n달라질 수 있는 건 두 가지야\n\n① 급여\n예상으로 넣은 총급여랑\n1년 동안 실제로 받은 총급여\n\n② 공제\n미리보기에 넣은 공제랑\n회사 정산에서 인정된 공제\n\n그래서 늘 수도 있고 줄 수도 있어\n비교는 꼭 2026년 귀속끼리 해\n\n스치니들은 미리보기에서\n돌려받는 쪽이었어, 더 내는 쪽이었어?",
+  "reply": "출처: 국세청 연말정산 미리보기 안내(2026.10.23)\n「예상세액은 확정 금액이 아니며, 실제 소득과 지출에 따라 달라질 수 있습니다」\nhttps://www.korea.kr/multi/visualNewsView.do?newsId=148974171\n연말정산 체크리스트\nhttps://heeya-calc.pages.dev/yearend/",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-yearend-preview-diff-20270107.jpg",
+  "series_category": "연말정산",
+  "purpose": "유입",
+  "topic_key": "yearend-preview-diff",
+  "source": "정책브리핑(국세청) 연말정산 미리보기 안내 2026-10-23",
+  "sources": [
+   "https://www.korea.kr/multi/visualNewsView.do?newsId=148974171"
+  ],
+  "status": "예약",
+  "source_checked_at": "2026-12-25",
+  "note": "희야 12/25 「dailyfit 스레드용 글도」 → 원고·사진을 채팅에서 본 뒤 「다 예약해」",
+  "approved_by": "희야 2026-12-25 18:31 통합센터 (4) 채팅 「다 예약해」 (uuid 6e7e5b6f-16ef-4758-aa23-2a61effacabd, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl) — 통합센터가 보여 준 예약표 5건(12/26 20:30 · 12/28 20:30 · 12/29 12:30 · 1/7 12:30 · 1/7 20:30)에 대한 답",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20270107-yearend-preview-diff",
+   "at": "2026-12-25T18:31:05+09:00",
+   "via": "chat",
+   "source_message_id": "6e7e5b6f-16ef-4758-aa23-2a61effacabd",
+   "approval_quote": "다 예약해",
+   "scope": [
+    "text",
+    "reply",
+    "publish_at"
+   ],
+   "reviewed_content_hash": "cf878892815cea1036a63ef7ca4f782c833d357ce32261713f814533d00845de"
+  },
+  "approved_content_hash": "cf878892815cea1036a63ef7ca4f782c833d357ce32261713f814533d00845de"
  }
 ]
