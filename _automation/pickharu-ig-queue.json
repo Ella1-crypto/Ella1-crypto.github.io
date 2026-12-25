@@ -7870,5 +7870,25 @@
   },
   "memo": "카드 넘김 D6, 내레이션 없음. 원고 블로그 20261223_jaetech-day11-two-week-review(FACTS 노션 원문 12/23). 크몽은 검색 문구만, 체험판·제휴 링크 X, 가격 X. 인스타 겹침 없음.",
   "note": "studio/jobs/20261224-jaetech-06-two-week-review/reel_jaetech06.mp4"
+ },
+ {
+  "id": "rl-29cm-aardvark-kitty-20261228",
+  "label": "29CM 아드바크 × 헬로키티 뜨개 릴스 · 화보판 (12/28 12:30)",
+  "publish_at": "2026-12-28T12:30+09:00",
+  "status": "예약",
+  "caption": "이 키티 가방, 직접 뜨는 거예요 🎀\n\n29CM에 아드바크 × 헬로키티\n뜨개 컬렉션이 12월 29일 낮 12시에 열려요.\n\n직접 뜨는 키트 4가지\n🧶 헤어밴드 17,000원 · 난이도 중\n🧶 비니 19,000원 · 난이도 하\n🧶 숄더백 35,700원 · 난이도 상\n🧶 목도리 59,000원 · 난이도 상\n\n바로 쓰는 도구 2가지\n🪡 코바늘 세트 82,000원 · 키티 참 6개\n👜 프로젝트 백 74,000원\n\n키트마다 강의 영상이 1편씩 있어요.\n대바늘·코바늘은 들어 있지 않아서\n집에 맞는 굵기가 있는지 먼저 보세요.\n\n뜨개가 처음이면\n난이도 하인 비니부터 시작해 보세요.\n\n저장해 두고 12/29 낮 12시에\n꺼내 보세요.\n29CM 기획전 링크는 첫 댓글에 있어요.\n\n#29CM #헬로키티 #뜨개질 #코바늘 #DIY키트",
+  "comment": "하나만 뜬다면? 🎀 비니 vs 헤어밴드\n댓글로 골라 주세요.\n\n29CM 기획전 (12/29 낮 12시 ~ 1/10)\nhttps://www.29cm.co.kr/content/29edition/2026/12/aardvark\n\n가격·시각은 12/25 29CM 상품 정보 기준이에요.\n사진은 29CM 상품 상세에서 가져왔어요.\n제휴 링크는 아니에요.",
+  "video": "assets/pickharu/ig/rl-29cm-aardvark-kitty-20261228/reel.mp4",
+  "video_md5": "0587cae4d83251aa41020e91a3807d49",
+  "auto": true,
+  "share_to_feed": false,
+  "approved_by": "희야 2026-12-25 17:56 통합센터 (4) 채팅 「2. 예약해」 (uuid 89f903e9-5071-40bd-9456-bd1c798c927d, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl) — 통합센터 질문 「29CM 화보판 릴스를 12/28(월) 12:30에 예약할까요?」에 대한 답",
+  "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
+  "approved_at": "2026-12-25T17:56+09:00",
+  "bgm": {
+   "note": "영상에 음악 들어 있음(rose-petal-love, reel_music.py) — 앱에서 음악 추가 X"
+  },
+  "memo": "제휴 아님(29CM 일반 링크), [광고]·인포크 번호 없음. 사실은 studio/jobs/20261225-29cm-aardvark-kitty/FACTS.md. 판매 시작 12/29 12:00.",
+  "note": "studio/jobs/20261225-29cm-aardvark-kitty/reel_v4/reel_v4.mp4"
  }
 ]
