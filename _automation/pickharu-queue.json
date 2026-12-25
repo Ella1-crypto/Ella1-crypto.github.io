@@ -3521,7 +3521,7 @@
   "note": "초안 ~/sns/pickharu/data/find/chiikawa-heat-curler-20261221/01_threads.md, FACTS 같은 폴더. 이미지 쇼비도 상품 배너(사람 부분 제외 크롭), 출처 첫 댓글(희야 「출처는 밝히고」). 제휴 없음.",
   "account": "pick.haru__1",
   "channel": "threads-pickharu",
-  "status": "올리는 중",
+  "status": "올림",
   "source_checked_at": "2026-12-21",
   "review_approval": {
    "decision": "final_approve",
@@ -3536,7 +3536,10 @@
   "approved_content_hash": "78ff18b786a5c8667e4fde7e6eb6942f6582cfeafebb1ca9a58c963552cde256",
   "approved_by": "희야 2026-12-21 통합센터 (4): 「스레드도 지금 예약해」 + 「출처는 밝히고」 + 「스레드도 사진 올릴때 얼굴 빼고 예약해」",
   "approval_source": "통합센터 (4) 채팅 2026-12-21 20:40",
-  "approved_at": "2026-12-21T20:40:00+09:00"
+  "approved_at": "2026-12-21T20:40:00+09:00",
+  "post_id": "18195028849413296",
+  "published_at": "2026-12-25T12:00+09:00",
+  "reply_id": "18386372584243259"
  },
  {
   "id": "if-20261222radar-1",
