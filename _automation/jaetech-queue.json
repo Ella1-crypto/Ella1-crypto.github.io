@@ -4443,7 +4443,7 @@
    "https://kr.pinterest.com/pin/1085789791447442768/",
    "https://kr.pinterest.com/pin/1041457482631141392/"
   ],
-  "status": "올리는 중",
+  "status": "올림",
   "source_checked_at": "2026-12-25",
   "note": "희야 12/25 「dailyfit 스레드용 글도」 → 원고·사진을 채팅에서 본 뒤 「다 예약해」 | 희야 12/25 「스레드용 코디사진 넣어주고 / 스레드용 이미지 알지? 양식 잘 만들어서 넣어줘」 → 12월 머플러·귀마개 글 양식으로 사진 교체(글은 그대로)",
   "approved_by": "희야 2026-12-25 18:31 통합센터 (4) 채팅 「다 예약해」 (uuid 6e7e5b6f-16ef-4758-aa23-2a61effacabd, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl) — 통합센터가 보여 준 예약표 5건(12/26 20:30 · 12/28 20:30 · 12/29 12:30 · 1/7 12:30 · 1/7 20:30)에 대한 답",
@@ -4465,7 +4465,10 @@
   "image_urls": [
    "https://ella1-crypto.github.io/threads-media/tcard-fashion-widepants-01-collage.jpg",
    "https://ella1-crypto.github.io/threads-media/tcard-fashion-widepants-02-picks.jpg"
-  ]
+  ],
+  "post_id": "18352485355286653",
+  "published_at": "2026-12-26T20:30+09:00",
+  "reply_id": "18136871095763358"
  },
  {
   "channel": "threads-heeya",
