@@ -4830,5 +4830,34 @@
    "reviewed_content_hash": "651b623042d157f5c7303586611b2b2acb97e6660dab3ee2702704dda10c423c"
   },
   "approved_content_hash": "651b623042d157f5c7303586611b2b2acb97e6660dab3ee2702704dda10c423c"
+ },
+ {
+  "id": "maeum-special-20261231",
+  "kind": "마음",
+  "account": "heeya.dailyfit",
+  "channel": "threads-heeya",
+  "label": "마음 10분 연말 특별편",
+  "publish_at": "2026-12-31T20:30+09:00",
+  "text": "스치니들, 올해 뭐 했냐는 말에\n내세울 게 없어서 머쓱했던 적 있어?\n\n김창옥 강연에서 반려견 얘기가 나오더라.\n집에 돌아오면 뭘 해냈는지 묻기도 전에\n일단 반겨 주잖아.\n대단한 타이틀이 없어도\n그냥 나라서 좋아해 주는 거야.\n\n그 얘기 듣고 올해를 돌아보는 질문을 바꿔봤어.\n\n오늘 마음 10분은\n'올해 내가 해낸 일' 대신\n'올해 나를 반겨 준 순간' 하나만 적어 봐.\n\n오랜만에 연락했는데\n\"언제 볼까?\"부터 물어본 친구처럼.\n\n스치니들은 어떤 순간이 떠올라?",
+  "reply": "하루 10분, 나한테 한 문장 남기는 7일 기록지 + 고양이 스티커 무료로 나눠요 👇\nhttps://blog.naver.com/goghibli/224447684965",
+  "source": "김창옥 정기강연 190회 22:12~23:06",
+  "sources": [
+   "https://www.youtube.com/watch?v=P7OyG-aaum0"
+  ],
+  "note": "Codex DAILYFIT-MIND10 초안을 통합센터가 고침. 강연 자막 22:12~23:06 대조함(youtube P7OyG-aaum0, 김창옥 정기강연 190회). 첫 댓글은 희야 지시로 기존 10분 메모 양식.",
+  "status": "예약",
+  "approved_by": "희야 2026-12-27 21:48 통합센터 (4) 채팅 「고친글로 기존 댓글양식으로 \n마음10분 댓글 양식 있지않아?」 (uuid 06e59920-9ce3-4a69-95bb-92c33fd7599f) — 「고친 글로 dailyfit 스레드에 12/31(목) 20:30 예약할까요?」에 대한 답",
+  "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
+  "approved_at": "2026-12-27T21:48:42+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "maeum-special-20261231",
+   "at": "2026-12-27T21:48:42+09:00",
+   "via": "chat",
+   "source_message_id": "06e59920-9ce3-4a69-95bb-92c33fd7599f",
+   "approval_quote": "고친글로 기존 댓글양식으로 \n마음10분 댓글 양식 있지않아?",
+   "reviewed_content_hash": "f8dfec0765ca00448f099fb6b1eb24848f88874958020048033d3b8d73c14034"
+  },
+  "approved_content_hash": "f8dfec0765ca00448f099fb6b1eb24848f88874958020048033d3b8d73c14034"
  }
 ]
