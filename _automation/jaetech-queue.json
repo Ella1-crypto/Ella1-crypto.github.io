@@ -4589,7 +4589,7 @@
   "kind": "정보",
   "id": "jt-20261229-balletcore-velvet",
   "publish_at": "2026-12-29T20:30+09:00",
-  "text": "연말룩 고민이면 둘 중 하나 골라 봐 🩰🖤\n\n발레코어\n· 오프숄더 울 니트 60,515원\n· 니하이 레그워머 34,496원\n\n벨벳\n· 벨벳 미디 스커트 85,536원\n· 알파카 니트 가디건 110,759원\n\n니트랑 레그워머는 출근길에도 입기 좋아.\n벨벳은 연말 모임 쪽이야.\n\n스치니들은 연말 모임엔 어느 쪽이야?",
+  "text": "연말룩 고민이면 둘 중 하나 골라 봐 🩰🖤\n\n발레코어\n· 오프숄더 울 니트 쿠폰가 60,515원\n· 니하이 레그워머 쿠폰가 34,496원\n\n벨벳\n· 벨벳 미디 스커트 쿠폰가 85,536원\n· 알파카 니트 가디건 쿠폰가 110,759원\n\n니트랑 레그워머는 출근길에도 입기 좋아.\n벨벳은 연말 모임 쪽이야.\n\n스치니들은 연말 모임엔 어느 쪽이야?",
   "reply": "[광고] 링크프라이스 제휴 링크라\n구매하면 수수료를 받아요\n\n오프숄더 니트\nhttps://click.linkprice.com/click.php?m=wconcept&a=A100707445&l=9999&l_cd1=3&l_cd2=0&tu=https://www.wconcept.co.kr/Product/309274500\n벨벳 스커트\nhttps://click.linkprice.com/click.php?m=wconcept&a=A100707445&l=9999&l_cd1=3&l_cd2=0&tu=https://www.wconcept.co.kr/Product/309187810\n알파카 가디건\nhttps://click.linkprice.com/click.php?m=wconcept&a=A100707445&l=9999&l_cd1=3&l_cd2=0&tu=https://www.wconcept.co.kr/Product/309086878\n레그워머는 W컨셉에 「그란데라인」 검색\n가격은 12/26 기준",
   "image_url": "https://ella1-crypto.github.io/threads-media/tcard-20261229-balletcore-velvet.jpg",
   "series_category": "패션",
@@ -4604,19 +4604,19 @@
   ],
   "status": "예약",
   "source_checked_at": "2026-12-26",
-  "note": "12/25 pick.haru 실패 글(lp-20261225-balletcore-velvet)을 dailyfit으로 옮김. 12/29 가격 재확인. 댓글 500자 한도라 링크 3개",
-  "approved_by": "희야 2026-12-26 17:56 통합센터 (4) 채팅 「룰루레몬도 바꾸고 스레드 4편 다 예약해」 (uuid 07b6c7ec-b5e7-8a99-8420-72df5c8a3a33, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl) — A 잡지판 그림과 계정·시각을 적은 스레드 4편 제안에 대한 답",
+  "note": "12/25 pick.haru 실패 글(lp-20261225-balletcore-velvet)을 dailyfit으로 옮김. 12/29 가격 재확인. 댓글 500자 한도라 링크 3개 | 12/27 가격 네 줄에 「쿠폰가」 표기 추가(W컨셉 최대혜택가, 12/27 18:59 값 같음).",
+  "approved_by": "희야 2026-12-27 18:57 통합센터 (4) 채팅 「고쳐서 올려」 (uuid 991ac723-729f-4193-a534-668b3cedd863, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl) — 가격 네 줄에 「쿠폰가」를 넣은 문구로 12/29 20:30 dailyfit 스레드에 다시 예약할지 물은 것에 대한 답",
   "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
-  "approved_at": "2026-12-26T17:56:41+09:00",
+  "approved_at": "2026-12-27T18:57:22+09:00",
   "review_approval": {
    "decision": "final_approve",
    "draft_id": "jt-20261229-balletcore-velvet",
-   "at": "2026-12-26T17:56:41+09:00",
+   "at": "2026-12-27T18:57:22+09:00",
    "via": "chat",
-   "source_message_id": "07b6c7ec-b5e7-8a99-8420-72df5c8a3a33",
-   "approval_quote": "스레드 4편 다 예약해",
-   "reviewed_content_hash": "bf5cc7f99d944c9074ba22a9f35b5c5043bb4ec28cb2c817b5706db65d0809fd"
+   "source_message_id": "991ac723-729f-4193-a534-668b3cedd863",
+   "approval_quote": "고쳐서 올려",
+   "reviewed_content_hash": "22f24fdd32d51f25e5b016a784361a4bf05eb1704f64c5d0de9581db4db42322"
   },
-  "approved_content_hash": "bf5cc7f99d944c9074ba22a9f35b5c5043bb4ec28cb2c817b5706db65d0809fd"
+  "approved_content_hash": "22f24fdd32d51f25e5b016a784361a4bf05eb1704f64c5d0de9581db4db42322"
  }
 ]
