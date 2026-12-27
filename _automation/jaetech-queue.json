@@ -4859,5 +4859,35 @@
    "reviewed_content_hash": "f8dfec0765ca00448f099fb6b1eb24848f88874958020048033d3b8d73c14034"
   },
   "approved_content_hash": "f8dfec0765ca00448f099fb6b1eb24848f88874958020048033d3b8d73c14034"
+ },
+ {
+  "account": "heeya.dailyfit",
+  "channel": "threads-heeya",
+  "id": "maeum-24-20270103",
+  "kind": "마음",
+  "label": "마음 10분 24편",
+  "publish_at": "2027-01-03T20:30+09:00",
+  "text": "나를 위한 10분 메모 ㉔\n고민은 꽉 찼는데 답은 없는 날\n\n자려고 누웠는데\n같은 걱정만 자꾸 꺼내 보게 되잖아.\n\n김창옥 강연에서는\n생각을 냉장고에 빗대더라.\n꽉 차 있는데 막상 먹을 건 없는 냉장고.\n언젠가 쓸 것 같아 넣어 두고\n결국 안 쓰는 것들이래.\n\n그리고 생각으로는 생각을 못 잡는대.\n몸을 써야 잡힌대.\n\n오늘 10분은 이렇게.\n냉장고든 서랍이든 한 칸만 고르기.\n안 쓰는 것부터 꺼내기.\n손이 바쁜 동안 걱정은 잠깐 내려놓기.\n\n🐾 나를 위한 한마디\n\"오래 넣어 둔 걱정일 수도 있어.\"\n\"오늘은 한 칸만 비워도 돼.\"\n\n힘든 날 꺼내 보게 저장하고,\n생각나는 사람한테 공유해 줘 🤍\n#나를아껴주는10분",
+  "reply": "하루 10분, 나한테 한 문장 남기는 7일 기록지 + 고양이 스티커 무료로 나눠요 👇\nhttps://blog.naver.com/goghibli/224447684965",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-maeum-24-20270103.png",
+  "source": "김창옥 정기강연 190회 17:00~20:40",
+  "sources": [
+   "https://www.youtube.com/watch?v=P7OyG-aaum0"
+  ],
+  "note": "희야 「다음 편도 예약해」에 따라 통합센터가 씀. 글 전문은 예약 전에 따로 안 보여 줬고 예약 뒤 바로 공유. 강연 자막 대조함.",
+  "status": "예약",
+  "approved_by": "희야 2026-12-27 21:50 통합센터 (4) 채팅 「또 마음10분 할거없나\n다음 편도 예약해」 (uuid 858bdab4-dccc-46c3-88fa-ddc541eba4a6)",
+  "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
+  "approved_at": "2026-12-27T21:50:45+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "maeum-24-20270103",
+   "at": "2026-12-27T21:50:45+09:00",
+   "via": "chat",
+   "source_message_id": "858bdab4-dccc-46c3-88fa-ddc541eba4a6",
+   "approval_quote": "또 마음10분 할거없나\n다음 편도 예약해",
+   "reviewed_content_hash": "259c7067b4747c10bcfb67d84a593393e00dd283df0e2389a2c505a7bcabd3ea"
+  },
+  "approved_content_hash": "259c7067b4747c10bcfb67d84a593393e00dd283df0e2389a2c505a7bcabd3ea"
  }
 ]
