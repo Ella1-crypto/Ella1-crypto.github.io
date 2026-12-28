@@ -4639,7 +4639,7 @@
    "https://www.law.go.kr/법령/소득세법/제59조의3",
    "https://www.law.go.kr/법령/소득세법/제129조"
   ],
-  "status": "올리는 중",
+  "status": "올림",
   "source_checked_at": "2026-12-27",
   "note": "조문·부칙 12/27 다시 확인. 글·시각은 같은 날 채팅에서 보여 준 뒤 승인.",
   "practical_episode": 9,
@@ -4655,7 +4655,10 @@
    "approval_quote": "ㅇㅇ dailyfit이랑 pick.haru 스레드 다 올려",
    "reviewed_content_hash": "5ae99d7f0e4db12ee3f1da523829205c368b366ba83596fa5e079a66c80aa7fe"
   },
-  "approved_content_hash": "5ae99d7f0e4db12ee3f1da523829205c368b366ba83596fa5e079a66c80aa7fe"
+  "approved_content_hash": "5ae99d7f0e4db12ee3f1da523829205c368b366ba83596fa5e079a66c80aa7fe",
+  "post_id": "17968302672258595",
+  "published_at": "2026-12-28T13:00+09:00",
+  "reply_id": "18293549626291795"
  },
  {
   "channel": "threads-heeya",
