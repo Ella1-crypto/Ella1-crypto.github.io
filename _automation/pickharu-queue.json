@@ -3603,7 +3603,7 @@
   "source_checked_at": "2026-12-25",
   "expires_at": "2027-01-10T23:59",
   "note": "초안 ~/sns/pickharu/drafts/threads-20261225-29cm-kitty, FACTS ~/sns/blog_design/posts/20261228_29cm-aardvark-kitty-knit/FACTS.md. 비제휴(29CM 링크 방법 없음)라 [광고] 없음. 이미지 상품 단독 컷만(얼굴 X). 판매 시작 API 12:00 — 올리는 날 상품 페이지 열림 다시 확인.",
-  "status": "예약",
+  "status": "올리는 중",
   "approved_by": "희야 2026-12-25 01:41 통합센터 (4) 채팅 「둘 다 예약해줘」 (질문: 릴스 12/28 12:30, 스레드 12/29 12:10 예약할까요? — 이어서 「릴스는 못봤는데」라 이번엔 스레드만 예약)",
   "approval_source": "통합센터 (4) 채팅 jsonl fbd3b651-c5ac-4051-9014-e1422bb984f4 · message uuid 87ea0821-38af-839a-861f-ff51723c540b",
   "approved_at": "2026-12-25T01:41:41+09:00",
