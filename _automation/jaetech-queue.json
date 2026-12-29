@@ -4608,7 +4608,7 @@
    "https://www.wconcept.co.kr/Product/309187810",
    "https://www.wconcept.co.kr/Product/309086878"
   ],
-  "status": "올리는 중",
+  "status": "올림",
   "source_checked_at": "2026-12-26",
   "note": "12/25 pick.haru 실패 글(lp-20261225-balletcore-velvet)을 dailyfit으로 옮김. 12/29 가격 재확인. 댓글 500자 한도라 링크 3개 | 12/27 가격 네 줄에 「쿠폰가」 표기 추가(W컨셉 최대혜택가, 12/27 18:59 값 같음).",
   "approved_by": "희야 2026-12-27 18:57 통합센터 (4) 채팅 「고쳐서 올려」 (uuid 991ac723-729f-4193-a534-668b3cedd863, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl) — 가격 네 줄에 「쿠폰가」를 넣은 문구로 12/29 20:30 dailyfit 스레드에 다시 예약할지 물은 것에 대한 답",
@@ -4623,7 +4623,10 @@
    "approval_quote": "고쳐서 올려",
    "reviewed_content_hash": "22f24fdd32d51f25e5b016a784361a4bf05eb1704f64c5d0de9581db4db42322"
   },
-  "approved_content_hash": "22f24fdd32d51f25e5b016a784361a4bf05eb1704f64c5d0de9581db4db42322"
+  "approved_content_hash": "22f24fdd32d51f25e5b016a784361a4bf05eb1704f64c5d0de9581db4db42322",
+  "post_id": "18018543954003670",
+  "published_at": "2026-12-29T20:30+09:00",
+  "reply_id": "17946095133162008"
  },
  {
   "channel": "threads-heeya",
