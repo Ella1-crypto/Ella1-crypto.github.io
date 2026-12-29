@@ -5024,5 +5024,75 @@
    "reviewed_content_hash": "92da19f6962c209e9a055ec081747b39d06fcb6dc5360645b44bf8786b63aefc"
   },
   "approved_content_hash": "92da19f6962c209e9a055ec081747b39d06fcb6dc5360645b44bf8786b63aefc"
+ },
+ {
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "kind": "정보",
+  "id": "jt-20261231-yearend-practical12",
+  "publish_at": "2026-12-31T13:00+09:00",
+  "text": "병원비 350만 원 썼는데\n얼마나 돌아올까? 🏥\n\n총급여 3%를 넘은 만큼만 들어가\n맨 아래 예시에 내 숫자만 넣어 봐 👇\n\n사실\n① 총급여 3%를 넘는 의료비의 15%\n일반 의료비는 연 700만 원까지\n② 본인·65세 이상·6세 이하·\n장애인·중증질환자 몫은 한도 없어\n③ 실손보험금으로 받은 돈,\n미용·성형 비용은 빠져\n\n나와의 관계\n안경·렌즈는 1명당 연 50만 원,\n산후조리원은 출산 1회 200만 원까지야\n\n다음 행동\n올해 병원비랑 실손 받은 돈 합계 적기\n\n예) 총급여 4,000만 원이면 문턱 120만 원\n의료비 350만 − 실손 50만 = 300만 원\n300만 − 120만 = 180만 원\n180만 × 15% = 27만 원\n\n연말정산 실전 12편\n스치니들은 올해 병원비 많이 나왔어?",
+  "reply": "내 상황에 해당하는 공제만 체크해 봐 👇\nhttps://heeya-calc.pages.dev/yearend/\n\n2026년 귀속 기준 · 소득세법 제59조의4·시행령 제118조의5 (12/7 원문 확인)\nhttps://www.law.go.kr/법령/소득세법/제59조의4\n\n블로그 실전 12 정리\nhttps://blog.naver.com/goghibli/224511000775",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20261231-yearend-practical12.png",
+  "series_category": "연말정산 실전",
+  "purpose": "전문성",
+  "topic_key": "yearend-practical12-medical",
+  "source": "연말정산 실전 12편",
+  "sources": [
+   "https://www.law.go.kr/법령/소득세법/제59조의4",
+   "https://www.law.go.kr/법령/소득세법시행령/제118조의5"
+  ],
+  "status": "예약",
+  "source_checked_at": "2026-12-07",
+  "note": "매일 작업 threads-yearend-practical-daily 2026-12-29 실행분. 숫자는 인스타 카드 캡션·FACTS.md(12/7 원문 확인)만 사용. 요약 카드 1장.",
+  "practical_episode": 12,
+  "approved_by": "희야 2026-12-07 통합센터 채팅 「dailyfit 스레드 계획 어떻게 되는지 확인해주고 연재 큐 올려줘」 (uuid 97199013-632a-48fc-aa37-37845cecc4fa) + 매일 작업 제안에 「ㅇㅋ」 — threads-yearend-practical-daily 범위(실전 편 13:00 예약)",
+  "approval_source": "통합센터 채팅에서 희야가 직접 (매일 작업 승인 범위)",
+  "approved_at": "2026-12-07T00:00:00+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261231-yearend-practical12",
+   "at": "2026-12-29T21:10:00+09:00",
+   "via": "chat",
+   "source_message_id": "97199013-632a-48fc-aa37-37845cecc4fa",
+   "approval_quote": "dailyfit 스레드 계획 어떻게 되는지 확인해주고 연재 큐 올려줘",
+   "reviewed_content_hash": "ebfb9b0802c596161e089415659db02e04eeaea4c0526835981080e31faf778b"
+  },
+  "approved_content_hash": "ebfb9b0802c596161e089415659db02e04eeaea4c0526835981080e31faf778b"
+ },
+ {
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "kind": "정보",
+  "id": "jt-20270101-yearend-practical13",
+  "publish_at": "2027-01-01T13:00+09:00",
+  "text": "학원비·교복·등록금,\n어디까지 공제될까? 🎒\n\n한도만 나눠 보면 금방이야\n맨 아래 예시에 내 숫자만 넣어 봐 👇\n\n사실\n① 교육비는 15% 세액공제\n② 자녀 대학생 1명당 연 900만 원,\n초중고·취학 전 1명당 연 300만 원\n③ 본인 대학·대학원 교육비와\n학자금 대출 상환액은 한도 없어\n\n나와의 관계\n교복은 중·고생 1명당 연 50만 원,\n현장체험학습비는 연 30만 원까지\n자녀 대학원 등록금·장학금은 빠져\n\n다음 행동\n영수증을 자녀별·본인으로 나눠 모으기\n\n예) 고등학생 자녀 수업료 등 250만 원\n+ 교복 60만 원 → 교복은 50만 원까지\n300만 원 × 15% = 45만 원\n\n연말정산 실전 13편\n스치니들은 교육비 어디에 제일 많이 써?",
+  "reply": "내 상황에 해당하는 공제만 체크해 봐 👇\nhttps://heeya-calc.pages.dev/yearend/\n\n2026년 귀속 기준 · 소득세법 제59조의4·시행령 제118조의6 (12/7 원문 확인)\nhttps://www.law.go.kr/법령/소득세법/제59조의4\n\n블로그 실전 13 정리\nhttps://blog.naver.com/goghibli/224511004154",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20270101-yearend-practical13.png",
+  "series_category": "연말정산 실전",
+  "purpose": "전문성",
+  "topic_key": "yearend-practical13-education",
+  "source": "연말정산 실전 13편",
+  "sources": [
+   "https://www.law.go.kr/법령/소득세법/제59조의4",
+   "https://www.law.go.kr/법령/소득세법시행령/제118조의6"
+  ],
+  "status": "예약",
+  "source_checked_at": "2026-12-07",
+  "note": "매일 작업 threads-yearend-practical-daily 2026-12-29 실행분. 숫자는 인스타 카드 캡션·FACTS.md(12/7 원문 확인)만 사용. 요약 카드 1장.",
+  "practical_episode": 13,
+  "approved_by": "희야 2026-12-07 통합센터 채팅 「dailyfit 스레드 계획 어떻게 되는지 확인해주고 연재 큐 올려줘」 (uuid 97199013-632a-48fc-aa37-37845cecc4fa) + 매일 작업 제안에 「ㅇㅋ」 — threads-yearend-practical-daily 범위(실전 편 13:00 예약)",
+  "approval_source": "통합센터 채팅에서 희야가 직접 (매일 작업 승인 범위)",
+  "approved_at": "2026-12-07T00:00:00+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20270101-yearend-practical13",
+   "at": "2026-12-29T21:10:00+09:00",
+   "via": "chat",
+   "source_message_id": "97199013-632a-48fc-aa37-37845cecc4fa",
+   "approval_quote": "dailyfit 스레드 계획 어떻게 되는지 확인해주고 연재 큐 올려줘",
+   "reviewed_content_hash": "f0fd974fb5e24fb89dcf4e74b715307d3ff3a42427b0a664be0a6c1a2829c5bd"
+  },
+  "approved_content_hash": "f0fd974fb5e24fb89dcf4e74b715307d3ff3a42427b0a664be0a6c1a2829c5bd"
  }
 ]
