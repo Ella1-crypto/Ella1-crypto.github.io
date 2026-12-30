@@ -3796,5 +3796,58 @@
    "reviewed_content_hash": "ec39339b1e125abec68609396127c5c3bfd97de2c5b7eb7e574f20604815e84d"
   },
   "approved_content_hash": "ec39339b1e125abec68609396127c5c3bfd97de2c5b7eb7e574f20604815e84d"
+ },
+ {
+  "id": "info-20261231-yearend-money-check",
+  "kind": "정보",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "label": "12/31 전 돈 체크 (연금저축+고향사랑) — 새해 TOP10 1번",
+  "publish_at": "2026-12-31T12:30+09:00",
+  "text": "스치니들, 오늘 연금저축·고향사랑 마감 전에\n확인할 것부터 봐 💸\n\n둘 다 낼 세금이 남아 있어야 공제가 돼.\n작년 결정세액은 참고용이야.\n올해 예상 세액부터 가늠해 봐.\n\n연금저축은 연 600만 원,\nIRP까지 합치면 900만 원이 공제 한도야.\n근로소득만 있다면 총급여 5,500만 원 이하 15%, 초과 12%.\n지방소득세 합치면 16.5%·13.2%야.\n다른 종합소득이 있으면 종합소득금액 4,500만 원 기준이야.\n올해 납입으로 인정되는 마감은 금융사마다 달라.\n내 금융사에 먼저 확인해.\n\n고향사랑은 10만 원 기부하면\n지방소득세 포함 최대 10만 원까지 공제돼.\n실제 공제액은 내 세액에 따라 달라져.\n답례품 포인트는 기부액 30%, 최대 3만이야.\n내 주소지 아닌 지자체에 해야 해.\n오늘 접수 마감은 고향사랑e음 공지를 먼저 봐.\n\n순서는 예상 세액 → 올해 넣은 금액 → 부족한 만큼만.\n\n연말정산 얘기하는 동료한테 이 글 보내줘.",
+  "reply": "공식 안내 👇\n고향사랑e음 기부 안내\nhttps://ilovegohyang.go.kr/donation/guide1.html\n\n연금 세액공제 얼마인지 미리 계산해 보기\nhttps://heeya-calc.pages.dev/pension/\n\n근거: 소득세법 제59조의3 제1항(연금계좌 600만·900만, 15%·12%)\n조세특례제한법 제58조(고향사랑 10만 원까지 110분의 100)\n고향사랑 기부금에 관한 법률 시행령 제5조(답례품 30%)\n12/30 원문 확인\nhttps://www.law.go.kr/법령/소득세법/제59조의3",
+  "images": [],
+  "sources": [
+   "https://ilovegohyang.go.kr/donation/guide1.html",
+   "https://www.law.go.kr/법령/소득세법/제59조의3",
+   "https://www.law.go.kr/법령/조세특례제한법/제58조"
+  ],
+  "source_checked_at": "2026-12-30",
+  "expires_at": "2026-12-31T23:59",
+  "note": "Muse 검수함 newyear-top10-20261230-reservation-request-1-7.md 정정본 + Codex relay 329 수정(마감 시각 단정 없음, 환급 보장 없음). 소득세법 59조의3·조특법 58조·고향사랑법 시행령 5조 12/30 통합센터가 원문 대조. 이미지 없음. 비제휴.",
+  "status": "예약",
+  "approved_by": "희야 2026-12-30 11:39 통합센터 (4) 채팅 「1번은 마감 시각 단정 없이 예약하고」 (uuid 25f77c3e-111f-43f8-b7d4-69d00c5cea22, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl)",
+  "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
+  "approved_at": "2026-12-30T11:39:34+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261231-yearend-money-check",
+   "at": "2026-12-30T11:39:34+09:00",
+   "via": "chat",
+   "source_message_id": "25f77c3e-111f-43f8-b7d4-69d00c5cea22",
+   "approval_quote": "1번은 마감 시각 단정 없이 예약하고",
+   "reviewed_content_hash": "9c3cacac46b3010f63dcda39ff69ee25d595e7be2b4e634a15379973488cb648"
+  },
+  "approved_content_hash": "9c3cacac46b3010f63dcda39ff69ee25d595e7be2b4e634a15379973488cb648"
+ },
+ {
+  "id": "info-20261231-sale-total-cost-nike",
+  "kind": "정보",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "label": "세일 마감 총비용 (나이키 연말 20%) — 새해 TOP10 7번",
+  "publish_at": "2026-12-31T16:30+09:00",
+  "text": "스치니들, 세일가만 보고 사면\n배송비에서 놀라 👟\n\n나이키 연말 프로모션이 오늘까지야.\n대상 상품은 장바구니에서 추가 20%가 자동으로 붙어.\n그래서 상품 페이지 가격이 끝이 아니야.\n\n볼 건 총비용이야.\n실결제액 = 쿠폰 적용 상품가 + 배송비 + 옵션 추가금.\n무료배송 기준 맞추려고 안 살 것까지 담으면 그게 더 비싸.\n\n사이즈 교환하면 배송비가 또 붙을 수 있어.\n반품비가 얼마인지, 무료반품인지 결제 전에 봐.\n\n쿠폰은 최소 주문금액이랑 중복 가능 여부,\n마감 시각까지 먼저 확인해.\n\n장바구니 담아두고 고민하는 친구한테 이 글 보내줘.",
+  "reply": "나이키 연말 프로모션 (12월 15일~31일) 👇\n대상 상품 장바구니 추가 20% 자동 적용\nhttps://www.nike.com/kr/w/winter-essentials-37dplze7sr\n\n12/31 16시 기준으로 확인했어\n배송비·반품비는 결제 화면에서 다시 봐\n제휴 링크 아님",
+  "images": [],
+  "sources": [
+   "https://www.nike.com/kr/w/winter-essentials-37dplze7sr"
+  ],
+  "source_checked_at": "2026-12-30",
+  "expires_at": "2026-12-31T23:59",
+  "note": "희야 12/30: 16:30에 할인 적용 확인되면 예약(Muse 요청서의 20:00 대신 희야 지시 16:30). 12/30 11:50 확인: 나이키 페이지 제목 「연말 프로모션 (12월 15일 – 12월 31일) 추가 20% 할인 (장바구니 자동 적용)」 32개. 12/31 16:00 재확인 뒤 예약으로 바꿈. 비제휴.",
+  "status": "보류",
+  "stop_reason": "12/31 16:00 나이키 20% 유효 확인 전",
+  "approval_source": "조건부 — 희야 12/30 「7번은 16시 30분에 할인 적용되는지 확인되면 예약」 (uuid 25f77c3e-111f-43f8-b7d4-69d00c5cea22)"
  }
 ]
