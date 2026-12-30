@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "ig-mj-core11-cards-v1",
+   "title": "마운자로 핵심 11편 카드 5장 · 나라별 출처와 확인일 (E판 분홍)",
+   "kind": "video",
+   "video": "ig-mj-core11-cards-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "12/31 12:20 카드(릴스 12:30 짝). 일본 PMDA 제12판만 확인·한국/중국 미확인·11판 대비 확인 불가. 캡션 인포크 145, 저장 CTA.",
+   "created": "2026-12-30T14:48:11+09:00",
+   "v": 1798609691
+  },
+  {
    "id": "rl-jaetech07-aftertax-v2",
    "title": "재테크 10분 7편 릴스 v2 · Rose Petal Love",
    "kind": "video",
@@ -7905,5 +7916,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-30T14:39:37+09:00"
+ "updated": "2026-12-30T14:48:11+09:00"
 }
