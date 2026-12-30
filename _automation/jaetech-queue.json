@@ -5287,5 +5287,88 @@
   "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
   "approved_at": "2026-12-30T14:09:46+09:00",
   "stop_reason": "첫 댓글 블로그 링크 대기 — 블로그 발행(부업 4편 12/31 09:30·재테크 10일차 1/1) 뒤 주소 넣고 스탬프·예약 전환 (희야 승인은 받음)"
+ },
+ {
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "id": "jt-20270119-ai-tip-11",
+  "kind": "정보",
+  "publish_at": "2027-01-19T09:30+09:00",
+  "status": "예약",
+  "text": "메모장에 표 그려서 쓰는 거 하나쯤 있지?\n딱 맞는 앱이 없어서 말이야 😂\n\nAI한테 만들어 달라고 하기 전에\n메모에 네 칸만 먼저 적어 봐\n\n사실\nGSEEK 「바이브코딩 입문」 강의 목차를 보면\n스케줄 앱 하나를 세 차시로 나눠 만들어\n할일 추가·편집, 달력, 필터링 순서야\n배포는 10차시부터 나와\n\n나와의 관계\n첫 부탁에 저장, 합계, 꾸미기까지 적고 있었다면\n그건 뒤로 미뤄 둬도 돼\n\n다음 행동 (커피값 기록 앱이라면)\n① 이름·용도: 이번 달 커피값 적기\n② 화면: 날짜 칸, 금액 칸, 추가 버튼, 목록\n③ 첫 조각: 한 줄 넣고 지우기\n④ 나중에: 저장, 월 합계, 색\nAI한테는 ③까지만 부탁해 봐\n(네 칸은 내가 만든 틀이야)\n\n스치니들은 어떤 앱이 있었으면 좋겠어?",
+  "reply": "복사해서 쓰는 요청문은 블로그에 있어\nhttps://blog.naver.com/goghibli/224527918096\n\n강의: GSEEK 「대화로 시작하는 생성형 AI 코딩, 바이브코딩 입문」\nhttps://www.gseek.kr/course/online/computer/programming/coding/vibe-coding-generative-ai\n14차시, 5시간 35분 (12/30 확인)\n\n강의 페이지엔 금액 칸이 없고\nGSEEK 소개엔 로그인 없이도 무료로 배울 수 있대\n수료증은 수강신청을 해야 받을 수 있어\n나는 목차만 보고 썼고 요청문은 직접 돌려 보진 않았어",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20270119-ai-tip-11.png",
+  "series_category": "AI 팁·사용법",
+  "purpose": "expertise",
+  "topic_key": "ai-tip-11-vibe-coding-first-app",
+  "source": "블로그 20261230_ai-tip-11-vibe-coding-first-app (224527918096, 12/30 발행)",
+  "sources": [
+   "https://www.gseek.kr/course/online/computer/programming/coding/vibe-coding-generative-ai",
+   "https://www.gseek.kr/user/service/intro"
+  ],
+  "source_checked_at": "2026-12-30",
+  "note": "초안(10 작성 12/30). 희야 확정 전 예약 X.",
+  "approved_by": "희야 2026-12-30 14:4x 통합센터 (4) 채팅, 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl 「스레드는 다 예약해」 (기록 uuid 8f88e81b-787b-4f58-be0e-287eabc7b34a) — 본문·첫 댓글·카드 3장은 14:3x 같은 채팅·텔레그램 초안 봇으로 보여 주고 부업 5편 7일 기산점 정정본까지 보여 준 뒤 승인",
+  "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
+  "approved_at": "2026-12-30T14:25:44+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20270119-ai-tip-11",
+   "at": "2026-12-30T14:25:44+09:00",
+   "via": "chat",
+   "source_message_id": "8f88e81b-787b-4f58-be0e-287eabc7b34a",
+   "approval_quote": "스레드는 다 예약해",
+   "reviewed_content_hash": "a7b347cab672e0e058ad06b2d2c56c6fb634081481577a10203c4a8354800011"
+  },
+  "approved_content_hash": "a7b347cab672e0e058ad06b2d2c56c6fb634081481577a10203c4a8354800011"
+ },
+ {
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "id": "jt-20270120-sidejob-05",
+  "kind": "정보",
+  "publish_at": "2027-01-20T20:30+09:00",
+  "status": "보류",
+  "text": "첫 주문보다 첫 반품 연락이 더 당황스럽지 📦\n며칠까지 받아 줘야 하는지 바로 답할 수 있어?\n\n온라인으로 파는 사람이면\n전자상거래법에 적힌 기한부터 적어 둬\n\n사실\n① 마음이 바뀐 반품\n계약 서면 받은 날부터 7일 이내야\n물건이 더 늦게 오면 물건 받은 날부터 세\n배송비는 소비자가 내\n② 광고나 계약 내용과 다를 때\n받은 날부터 3개월, 안 날부터 30일 이내야\n이땐 배송비를 판매자가 내\n③ 환불\n물건 돌려받은 날부터 3영업일 이내야\n\n나와의 관계\n상세페이지랑 다른 물건이 가면\n7일이 아니라 ②번으로 봐야 해\n\n다음 행동\n답장에 넣을 질문 두 개만 저장해 둬\n· 물건 받은 날이 언제예요?\n· 설명이랑 다른 점이 있었어요?\n\n스치니들은 반품할 때 뭐가 제일 답답했어?",
+  "reply": "반품을 안 받아도 되는 경우랑 조건은 블로그에 정리했어\n[링크]\n\n출처: 전자상거래법 제17조, 제18조 (12/30 확인)\nhttps://www.law.go.kr/법령/전자상거래등에서의소비자보호에관한법률\n\n7일은 계약 내용이 적힌 서면을 받은 날부터 세는데\n물건이 더 늦게 오면 물건 받은 날부터야\n더 길게 약속했으면 그 기간을 따라가\n②번 30일은 알 수 있었던 날부터 셀 수도 있어\n질문 두 개는 내가 만든 거야",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20270120-sidejob-05.png",
+  "series_category": "부업 시작하기",
+  "purpose": "acquisition",
+  "topic_key": "sidejob-05-refund-7days",
+  "source": "블로그 20270107_sidejob-05-refund-7days (1/7 발행 예정, 주소 발행 뒤)",
+  "sources": [
+   "https://www.law.go.kr/법령/전자상거래등에서의소비자보호에관한법률/제17조",
+   "https://www.law.go.kr/법령/전자상거래등에서의소비자보호에관한법률/제18조"
+  ],
+  "source_checked_at": "2026-12-30",
+  "note": "초안(10 작성 12/30). 희야 확정 전 예약 X. 첫 댓글 [링크]는 블로그 발행 뒤 교체. 제17·18조는 2027-01-20 기준 시행본으로 확인.",
+  "approved_by": "희야 2026-12-30 14:4x 통합센터 (4) 채팅, 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl 「스레드는 다 예약해」 (기록 uuid 8f88e81b-787b-4f58-be0e-287eabc7b34a) — 본문·첫 댓글·카드 3장은 14:3x 같은 채팅·텔레그램 초안 봇으로 보여 주고 부업 5편 7일 기산점 정정본까지 보여 준 뒤 승인",
+  "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
+  "approved_at": "2026-12-30T14:25:44+09:00",
+  "stop_reason": "첫 댓글 블로그 링크 대기 — 블로그 발행(부업 5편 1/7 09:30·재테크 11일차 1/8) 뒤 주소 넣고 스탬프·예약 전환 (희야 승인은 받음)"
+ },
+ {
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "id": "jt-20270122-jaetech-11",
+  "kind": "정보",
+  "publish_at": "2027-01-22T20:30+09:00",
+  "status": "보류",
+  "text": "경제 공부한다고 적어 둔 메모 중에\n진짜 해 본 건 몇 개야? 📝\n\n오늘은 새 글 읽지 말고\n적어 둔 것만 세어 봐\n\n사실\n내가 만든 기록표엔 「다음 행동」 칸이 있어\n공부, 관심, 실행, 참고 중에 하나를 골라\n\n나와의 관계\n「실행」이라고 적고 안 한 게 쌓여 있으면\n다음 2주도 읽기만 하다 끝날 수 있어\n\n다음 행동\n① 메모에서 「해야지」 했던 것만 세기\n② 진짜 한 것에 동그라미\n③ 못 한 건 지우지 말고 다시 고르기\n더 알아봐야 하면 공부\n나중에 볼 거면 관심\n지금 나랑 멀면 참고\n④ 남은 실행 하나만 다음 2주에 하기\n\n스치니들은 몇 개 중에 몇 개 했어?",
+  "reply": "기록 7줄을 세어 본 예시 표는 블로그에 있어\n[링크]\n\n기록표가 없어도 메모장이면 돼\n한 줄에 이렇게만 적어\n본 것 → 나랑 무슨 상관인지 → 다음 행동\n\n네 가지로 나누는 건 내가 만든 방법이야\n금융상품이나 종목 추천은 아니야",
+  "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20270122-jaetech-11.png",
+  "series_category": "10분 재테크",
+  "purpose": "expertise",
+  "topic_key": "jaetech-day11-two-week-review",
+  "source": "블로그 20261223_jaetech-day11-two-week-review (1/8 발행 예정, 주소 발행 뒤)",
+  "sources": [
+   "블로그 FACTS 20261223_jaetech-day11-two-week-review (직접 만든 7일 기록표)"
+  ],
+  "source_checked_at": "2026-12-30",
+  "note": "초안(10 작성 12/30). 희야 확정 전 예약 X. 첫 댓글 [링크]는 블로그 발행 뒤 교체. 체험판 주소·크몽 문구는 넣지 않음.",
+  "approved_by": "희야 2026-12-30 14:4x 통합센터 (4) 채팅, 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl 「스레드는 다 예약해」 (기록 uuid 8f88e81b-787b-4f58-be0e-287eabc7b34a) — 본문·첫 댓글·카드 3장은 14:3x 같은 채팅·텔레그램 초안 봇으로 보여 주고 부업 5편 7일 기산점 정정본까지 보여 준 뒤 승인",
+  "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
+  "approved_at": "2026-12-30T14:25:44+09:00",
+  "stop_reason": "첫 댓글 블로그 링크 대기 — 블로그 발행(부업 5편 1/7 09:30·재테크 11일차 1/8) 뒤 주소 넣고 스탬프·예약 전환 (희야 승인은 받음)"
  }
 ]
