@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-sidejob05-refund-v3",
+   "title": "부업 시작 10분 5편 릴스 v3 · 9:16 E판 초록 · Feels So Good",
+   "kind": "video",
+   "video": "rl-sidejob05-refund-v3/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "곡만 교체: Oceanside(1/1 rl-aitip09와 겹침) → Feels So Good(메타). 장·캡션 그대로, 1/10 12:30 자리.",
+   "created": "2026-12-30T14:39:30+09:00",
+   "v": 1798609170
+  },
+  {
    "id": "rl-jaetech07-aftertax-v1",
    "title": "재테크 10분 7편 릴스 · 예금 이자는 세후로 봐요 (9:16 E판 민트초록)",
    "kind": "video",
@@ -7883,5 +7894,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-30T14:38:23+09:00"
+ "updated": "2026-12-30T14:39:30+09:00"
 }
