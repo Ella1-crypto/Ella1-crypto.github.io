@@ -2984,7 +2984,7 @@
    "assets/pickharu/thread-20261230-black-3textures.jpg"
   ],
   "publish_at": "2026-12-30T18:55+09:00",
-  "status": "올리는 중",
+  "status": "올림",
   "note": "12/30 누끼 모음 사진으로 바꾸고 첫 댓글에 출처 한 줄 추가, 희야 확정",
   "approved_by": "희야 2026-12-30 「새 사진으로 예약」 (10 세션 채팅)",
   "review_approval": {
@@ -2996,7 +2996,10 @@
    "approval_quote": "희야: 「새 사진으로 예약」 — 새 사진(black-3textures)과 첫 댓글 출처 한 줄로 바꿔 오늘 18:55에 예약할지 물은 것에 대한 답",
    "reviewed_content_hash": "8fd426fbf37cca1f5104fe30d1be64e676786968e6d4ccc48734dacb3ac754a2"
   },
-  "approved_content_hash": "8fd426fbf37cca1f5104fe30d1be64e676786968e6d4ccc48734dacb3ac754a2"
+  "approved_content_hash": "8fd426fbf37cca1f5104fe30d1be64e676786968e6d4ccc48734dacb3ac754a2",
+  "post_id": "18102942977134002",
+  "published_at": "2026-12-30T18:55+09:00",
+  "reply_id": "17902107444413792"
  },
  {
   "id": "info-20261220-naver-highend-holiday",
