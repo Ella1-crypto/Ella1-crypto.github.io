@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-jaetech07-aftertax-v2",
+   "title": "재테크 10분 7편 릴스 v2 · Rose Petal Love",
+   "kind": "video",
+   "video": "rl-jaetech07-aftertax-v2/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "곡만 교체: Shine On Me(1/4 rl-yearend-mistakes와 겹침) → Rose Petal Love(메타). 장·캡션 그대로, 1/15 12:30 자리.",
+   "created": "2026-12-30T14:39:37+09:00",
+   "v": 1798609177
+  },
+  {
    "id": "rl-sidejob05-refund-v3",
    "title": "부업 시작 10분 5편 릴스 v3 · 9:16 E판 초록 · Feels So Good",
    "kind": "video",
@@ -7894,5 +7905,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-30T14:39:30+09:00"
+ "updated": "2026-12-30T14:39:37+09:00"
 }
