@@ -8110,5 +8110,28 @@
   },
   "memo": "9:16 E판 7장(민트초록 D6, 또과장 없음). 원고 블로그 20270115_jaetech-day12-deposit-after-tax FACTS(금융상품 한눈에 12/30 화면, 소득세법 129조). 금융회사·상품명 없음, 추천 표현 없음(금소법). 저장 CTA, 해시태그 5. 제휴 아님.",
   "note": "studio/jobs/20261230-jaetech-07-after-tax/reel_jaetech07.mp4"
+ },
+ {
+  "id": "ig-mj-core11-cards-20261231",
+  "label": "마운자로 핵심 11편 카드뉴스 E판 · 어느 나라 설명서인지 (12/31 12:20)",
+  "review_id": "ig-mj-core11-cards-v1",
+  "publish_at": "2026-12-31T12:20+09:00",
+  "status": "예약",
+  "caption": "마운자로 안내 글 볼 때,\n그게 어느 나라 설명서 얘기인지\n먼저 확인해요 📋\n\n이번에 직접 본 건 일본 하나예요.\n· 일본 PMDA 첨부문서 제12판\n  (2026년 12월 개정)\n· 확인일 2026-12-30\n· 본 항목 8.13 · 8.14 · 11.1.6\n\n한국 식약처, 중국 NMPA의\n12월 변경은 확인하지 않았어요.\n같다고도 다르다고도 말하지 않아요.\n\n제11판(2026년 9월)과는 여기까지만 알아요.\n12판 표시(**)가 붙은 자리가\n8.13 · 8.14 · 11.1.6이라는 것.\n11판 원문을 대조하지 않아서\n새로 생긴 문장인지는 몰라요.\n\n증상이 이어지면 처방한 의료진에게\n먼저 물어봐요. 설명서 볼 때\n꺼내 보게 저장해 두세요.\n\n비용 계산기는 프로필 인포크 145번이에요.\n의학적 조언이 아니에요.\n\n#마운자로 #일본마운자로 #마운자로처방 #마운자로구토",
+  "comment": "📌 출처: 일본 PMDA 「マンジャロ皮下注 アテオス」 첨부문서 제12판(2026년 12월 개정) 1쪽 판 표시 「2026年12月改訂（第12版）**」 「2026年9月改訂（第11版）*」, 8.13·8.14·11.1.6 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12 (2026-12-30 확인) · 한국 식약처·중국 NMPA의 12월 변경은 확인하지 않았어요 · 제11판 원문과는 대조하지 않았어요 · 구매·처방 권유 아님",
+  "images": [
+   "assets/pickharu/ig/ig-mj-core11-cards-20261231/01.jpg",
+   "assets/pickharu/ig/ig-mj-core11-cards-20261231/02.jpg",
+   "assets/pickharu/ig/ig-mj-core11-cards-20261231/03.jpg",
+   "assets/pickharu/ig/ig-mj-core11-cards-20261231/04.jpg",
+   "assets/pickharu/ig/ig-mj-core11-cards-20261231/05.jpg"
+  ],
+  "auto": true,
+  "share_to_feed": false,
+  "approved_by": "희야 2026-12-30 14:09 통합센터 (4) 채팅 「⑥ 마운자로 11편 판(또과장 / 캐릭터 빼고). 진행」(uuid a72a6cd8-d50e-4659-a8ce-e0ff845c59f3) + 14:28 「카드 E판(기존 연재 색) 확정」·「음악 안겹치게 선정해서 예약 큐 걸어」(uuid a8f64717-88e5-443d-b189-87cfa99d8143) — 카드 시트는 14:2x 같은 채팅으로 보여 줌, 9·10편처럼 카드→릴스 10분 간격 짝은 통합센터 기본안, 통합센터 (4) 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl",
+  "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
+  "approved_at": "2026-12-30T14:28+09:00",
+  "memo": "Codex MOUNJARO-SAFETY-20261230. 1:1 E판 5장(1080×1350, 분홍, 또과장 없음). 릴스 짝 rl-mj11-safety-20261231 12:30. FACTS calc-ui2/mounjaro-safety-20261230/FACTS.md. 「새 경고」·빈도 숫자·[광고]·「제휴 없음」 없음.",
+  "note": "studio/jobs/20261123-mj-ig-cards/mj-safety-1230/E_cards"
  }
 ]
