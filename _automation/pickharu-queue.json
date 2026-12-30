@@ -3879,5 +3879,37 @@
    "reviewed_content_hash": "e4398f9877ebe507298ce88821fc521e889622d1fd16edae5cfaaa42f7d3af49"
   },
   "approved_content_hash": "e4398f9877ebe507298ce88821fc521e889622d1fd16edae5cfaaa42f7d3af49"
+ },
+ {
+  "id": "info-20261231-mounjaro-vomit-japan",
+  "kind": "정보",
+  "account": "pick.haru__1",
+  "channel": "threads-pickharu",
+  "label": "마운자로 심한 구토 계속될 때 — 일본 설명서 제12판 기준 (핵심 11편 짝)",
+  "publish_at": "2026-12-31T21:30+09:00",
+  "text": "마운자로 맞고 심하게 토하는데\n며칠 더 버텨 볼까 고민한 적 있어? 😣\n\n일본 설명서에는\n이럴 때 어떻게 하라고 적혀 있어\n\n사실\n심한 메스꺼움이나 구토가 계속되면\n사용을 중단하고 빨리 진료받게 하라고\n의사가 환자에게 지도하도록 돼 있어\n(제12판, 2026년 12월)\n\n이유도 한 줄 있어\n심한 구토는 말로리-바이스 증후군으로\n이어질 수 있대\n식도와 위 경계가 찢어져 피가 나는 병이야\n\n나와의 관계\n심한 구토가 멈추지 않으면\n참고 넘길 일이 아니라 진료받을 신호야\n\n다음 행동\n처방받은 병원 연락처를 폰에 저장해 둬\n증상이 이어지면 바로 연락할 수 있게\n\n스치니들은 그 번호 바로 찾을 수 있어?\n\n일본 기준이고, 한국 식약처 내용은 확인하지 않았어",
+  "reply": "출처: 일본 PMDA 마운자로 설명서 제12판\n8.14항, 11.1.6항 (2026-12-30 확인)\nhttps://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12\n\n설명서는 의사에게 쓴 문서라 우리말로 풀어 옮겼어\n내 증상은 처방한 의료진에게 물어봐\n\n🧮 마운자로 비용 계산기\nhttps://heeya-calc.pages.dev/mounjaro/",
+  "images": [
+   "assets/pickharu/tcard-20261231-mounjaro-vomit-japan.png"
+  ],
+  "sources": [
+   "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
+  ],
+  "source_checked_at": "2026-12-30",
+  "note": "Codex MOUNJARO-SAFETY-20261230(희야 요청). FACTS ~/sns/calc-ui2/mounjaro-safety-20261230/FACTS.md (PMDA 제12판 8.14·11.1.6, 제11판 대비 신규 단정 X, 식약처·NMPA 미확인). 10 세션 초안, 계정은 10 추천대로 pick.haru__1(마운자로 스레드 전부 여기), 계산기 링크는 12/10 규칙(마운자로엔 계산기 늘)대로 유지. 비제휴.",
+  "status": "예약",
+  "approved_by": "희야 2026-12-30 14:09 통합센터 (4) 채팅, 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl 「⑤ 마운자로 구토 스레드 계정·계산기 링크 : 진행」 (기록 uuid a72a6cd8-d50e-4659-a8ce-e0ff845c59f3) — 본글·첫 댓글·카드는 14:0x 같은 채팅·텔레그램 초안 봇으로 보여 주고, 계정 선택지(pick.haru__1 추천/dailyfit)와 계산기 링크 여부를 물은 뒤 「진행」",
+  "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
+  "approved_at": "2026-12-30T14:09:46+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20261231-mounjaro-vomit-japan",
+   "at": "2026-12-30T14:09:46+09:00",
+   "via": "chat",
+   "source_message_id": "a72a6cd8-d50e-4659-a8ce-e0ff845c59f3",
+   "approval_quote": "⑤ 마운자로 구토 스레드 계정·계산기 링크 : 진행",
+   "reviewed_content_hash": "c5c1dee45480321ee2a7407f2b474f6cb644a4eec12c1f2686cd6c1146442d05"
+  },
+  "approved_content_hash": "c5c1dee45480321ee2a7407f2b474f6cb644a4eec12c1f2686cd6c1146442d05"
  }
 ]
