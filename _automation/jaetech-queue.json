@@ -5106,7 +5106,7 @@
   "publish_at": "2027-01-05T09:30+09:00",
   "status": "예약",
   "text": "AI한테 회의록 정리 맡기면서\n지난주에 한 설명, 오늘 또 적고 있지? 😂\n\n요청문을 네 줄로 메모에 저장해 둬\n같은 일이면 달라진 줄만 고치면 되거든\n\n사실\n마이크로소프트 지원 문서는\nCopilot 프롬프트를 네 부분으로 설명해\n목표 · 컨텍스트 · 소스 · 기대 사항\n\n나와의 관계\n매주 하는 회의록 정리라면\n꼭 바꿀 건 새로 붙여 넣는 회의록이야\n\n다음 행동\n이 네 줄을 메모에 붙여 둬\n① 회의록에서 핵심이랑 할 일을 뽑아 줘\n② 팀장님께 공유할 거야\n③ 아래 회의록만 쓰고, 없는 말은 지어내지 마\n④ 3줄 요약 먼저, 그다음 담당·할 일·마감 표\n(이 네 줄은 내가 만든 예시야)\n\n스치니들은 AI한테\n매주 똑같이 설명하는 일이 뭐야?",
-  "reply": "반복 업무 15개 목록이랑 요청문 전체는 블로그에 있어\nhttps://blog.naver.com/goghibli/224511182204\n\n출처: Microsoft 지원 문서 (12/30 다시 확인)\n「Microsoft Copilot에서 프롬프트 작성 시작」\nhttps://support.microsoft.com/ko-kr/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot\n\n한국어판은 「소스」 칸 이름이 깨져 있어서 영문판을 봤어\nCopilot 기준 설명이고\n같은 요청문도 답은 매번 달라질 수 있대\n받은 답은 꼭 읽어 보고 써\n제휴·수수료 없음",
+  "reply": "반복 업무 15개 목록이랑 요청문 전체는 블로그에 있어\nhttps://blog.naver.com/goghibli/224511182204\n\n출처: Microsoft 지원 문서 (12/30 다시 확인)\n「Microsoft Copilot에서 프롬프트 작성 시작」\nhttps://support.microsoft.com/ko-kr/microsoft-365-copilot/get-started-writing-prompts-in-microsoft-365-copilot\n\n한국어판은 「소스」 칸 이름이 깨져 있어서 영문판을 봤어\nCopilot 기준 설명이고\n같은 요청문도 답은 매번 달라질 수 있대\n받은 답은 꼭 읽어 보고 써",
   "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20270105-ai-tip-09.png",
   "series_category": "AI 팁·사용법",
   "purpose": "expertise",
@@ -5118,7 +5118,7 @@
   ],
   "source_checked_at": "2026-12-30",
   "note": "초안(10 작성 12/30). 희야 확정 전 예약 X. 네 줄 예시는 우리가 만든 것으로 명시.",
-  "approved_by": "희야 2026-12-30 13:32 통합센터 (4) 채팅 「3편 다 예약」 (기록 uuid dede7a5e-64f4-43f5-a4b0-5839cce5865f, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl) — 본문·첫 댓글·시각(1/5 09:30·1/6 20:30·1/8 20:30)은 같은 채팅에서 보여 준 뒤 승인",
+  "approved_by": "희야 2026-12-30 13:32 통합센터 (4) 채팅 「3편 다 예약」 (기록 uuid dede7a5e-64f4-43f5-a4b0-5839cce5865f, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl) — 본문·첫 댓글·시각(1/5 09:30·1/6 20:30·1/8 20:30)은 같은 채팅에서 보여 준 뒤 승인 · 12/30 희야 「제휴 링크 없음 이거 안들어가게 해줘」(기록 uuid 26e1bcc3-3155-4ac5-ab83-04850ccbae0f)로 첫 댓글의 「제휴 없음」 줄만 뺌, 다른 내용 그대로",
   "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
   "approved_at": "2026-12-30T13:32:19+09:00",
   "review_approval": {
@@ -5128,9 +5128,9 @@
    "via": "chat",
    "source_message_id": "dede7a5e-64f4-43f5-a4b0-5839cce5865f",
    "approval_quote": "3편 다 예약",
-   "reviewed_content_hash": "b7dfa3dd740749b464f03874d84cda5b72dc30980bd8125572a22f016fd1a5d4"
+   "reviewed_content_hash": "df4a2c9d3cf3a361ee344c75cb99e1ca127e1da80f67fddafd9293ab5de52cc2"
   },
-  "approved_content_hash": "b7dfa3dd740749b464f03874d84cda5b72dc30980bd8125572a22f016fd1a5d4"
+  "approved_content_hash": "df4a2c9d3cf3a361ee344c75cb99e1ca127e1da80f67fddafd9293ab5de52cc2"
  },
  {
   "channel": "threads-heeya",
@@ -5140,7 +5140,7 @@
   "publish_at": "2027-01-06T20:30+09:00",
   "status": "예약",
   "text": "부업 강의 목록 열었는데\n17개가 줄줄이 나오면 창부터 닫게 되지? 😮‍💨\n\n다 듣지 말고\n오늘은 딱 1개만 골라 봐\n\n사실\n소상공인 지식배움터 「이커머스 1단계 패키지」는\n17개 과정이고 교육기간은 상시교육이야\n인정시간을 더해 보니 15시간이더라\n\n나와의 관계\n보여 줄 샘플이 한 장 있다면\n지금 막힌 질문 하나부터 풀면 돼\n\n다음 행동\n빈칸 세 개만 채워 봐\n· 내 샘플은?\n· 지금 막힌 질문은?\n· 제목이 제일 가까운 과정은 몇 번?\n\n예) 캐릭터 시트 한 장\n→ 이거 팔려면 허가가 필요할까?\n→ 10번 「인허가가 필요한 사업」\n\n동그라미가 두 개면 아직 못 고른 거야\n\n스치니들은 지금 뭐가 제일 막혀?",
-  "reply": "17개 과정 이름이랑 빈칸 틀은 블로그에 정리했어\nhttps://blog.naver.com/goghibli/224526629124\n\n패키지 페이지 (12/30 다시 확인)\nhttps://edu.sbiz.or.kr/edu/online/onlinePackageForm.do?packageno=74\n\n15시간은 과정마다 적힌 인정시간을 내가 더한 값이야\n영상 길이랑은 다를 수 있어\n예시는 과정 제목만 보고 골랐어\n페이지에 수강료나 「무료」 표기는 없어\n빈칸 틀은 내 제안이고, 제휴·수수료 없음",
+  "reply": "17개 과정 이름이랑 빈칸 틀은 블로그에 정리했어\nhttps://blog.naver.com/goghibli/224526629124\n\n패키지 페이지 (12/30 다시 확인)\nhttps://edu.sbiz.or.kr/edu/online/onlinePackageForm.do?packageno=74\n\n15시간은 과정마다 적힌 인정시간을 내가 더한 값이야\n영상 길이랑은 다를 수 있어\n예시는 과정 제목만 보고 골랐어\n페이지에 수강료나 「무료」 표기는 없어\n빈칸 틀은 내 제안이야",
   "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20270106-sidejob-03.png",
   "series_category": "부업 시작하기",
   "purpose": "acquisition",
@@ -5151,7 +5151,7 @@
   ],
   "source_checked_at": "2026-12-30",
   "note": "초안(10 작성 12/30). 희야 확정 전 예약 X. 무료 단정 X, 과정 제목만 보고 고른 예시.",
-  "approved_by": "희야 2026-12-30 13:32 통합센터 (4) 채팅 「3편 다 예약」 (기록 uuid dede7a5e-64f4-43f5-a4b0-5839cce5865f, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl) — 본문·첫 댓글·시각(1/5 09:30·1/6 20:30·1/8 20:30)은 같은 채팅에서 보여 준 뒤 승인",
+  "approved_by": "희야 2026-12-30 13:32 통합센터 (4) 채팅 「3편 다 예약」 (기록 uuid dede7a5e-64f4-43f5-a4b0-5839cce5865f, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl) — 본문·첫 댓글·시각(1/5 09:30·1/6 20:30·1/8 20:30)은 같은 채팅에서 보여 준 뒤 승인 · 12/30 희야 「제휴 링크 없음 이거 안들어가게 해줘」(기록 uuid 26e1bcc3-3155-4ac5-ab83-04850ccbae0f)로 첫 댓글의 「제휴 없음」 줄만 뺌, 다른 내용 그대로",
   "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
   "approved_at": "2026-12-30T13:32:19+09:00",
   "review_approval": {
@@ -5161,9 +5161,9 @@
    "via": "chat",
    "source_message_id": "dede7a5e-64f4-43f5-a4b0-5839cce5865f",
    "approval_quote": "3편 다 예약",
-   "reviewed_content_hash": "ed15a862488a84ba8aa2d917a47189ac5514672cc3dd48d27cc1eb8c363693ac"
+   "reviewed_content_hash": "7a8a17d772a6aae2e4f2cc13e8f9dfc835df01c779b12bdd7b80967287b5a71e"
   },
-  "approved_content_hash": "ed15a862488a84ba8aa2d917a47189ac5514672cc3dd48d27cc1eb8c363693ac"
+  "approved_content_hash": "7a8a17d772a6aae2e4f2cc13e8f9dfc835df01c779b12bdd7b80967287b5a71e"
  },
  {
   "channel": "threads-heeya",
@@ -5173,7 +5173,7 @@
   "publish_at": "2027-01-08T20:30+09:00",
   "status": "예약",
   "text": "신용점수 볼 때마다 깎일까 봐\n앱 안 열고 버티는 스치니들 🤍\n\n내 점수 조회는 평가에 안 들어가\n진짜 볼 건 카드값 결제일이야\n\n사실\nNICE도 KCB도 조회정보는\n평가에 활용하지 않는다고 공시해 뒀어\n대신 10만 원 이상을 5영업일 이상 연체하면\n평가에 들어갈 수 있어\n\n나와의 관계\n카드값 빠지는 날 통장이 비어 있으면\n한 주 넘기는 사이에 연체 기록이 생길 수 있어\n\n다음 행동\n① 카드값 자동이체가 걸려 있는지 보기\n② 결제일 전날 통장 잔액 확인하기\n③ 무료 열람으로 내 점수 한 번 보기\n\n스치니들은 신용점수\n마지막으로 본 게 언제야?",
-  "reply": "평가요소 5가지 비중표랑 납부 실적 내는 곳은 블로그에\nhttps://blog.naver.com/goghibli/224526612199\n\n출처: NICE·KCB 공시 (12/30 다시 확인)\nhttps://www.niceinfo.co.kr/creditrating/cb_score_1_4_1.nice\nhttps://www.allcredit.co.kr/screen/sc0682112929\n\n무료 열람은 NICE 기준 1년에 3회, 4개월마다 1회야\nKCB는 8영업일 전에 갚으면 그 연체 이력은 안 쓴대\n소액 연체 1건은 예외가 있고\n조건은 회사마다 달라\n제휴 링크 없음",
+  "reply": "평가요소 5가지 비중표랑 납부 실적 내는 곳은 블로그에\nhttps://blog.naver.com/goghibli/224526612199\n\n출처: NICE·KCB 공시 (12/30 다시 확인)\nhttps://www.niceinfo.co.kr/creditrating/cb_score_1_4_1.nice\nhttps://www.allcredit.co.kr/screen/sc0682112929\n\n무료 열람은 NICE 기준 1년에 3회, 4개월마다 1회야\nKCB는 8영업일 전에 갚으면 그 연체 이력은 안 쓴대\n소액 연체 1건은 예외가 있고\n조건은 회사마다 달라",
   "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20270108-jaetech-09.png",
   "series_category": "10분 재테크",
   "purpose": "expertise",
@@ -5187,7 +5187,7 @@
   ],
   "source_checked_at": "2026-12-30",
   "note": "초안(10 작성 12/30). 희야 확정 전 예약 X. 체험판 링크 X. 8일차(실질임금)는 12/10에 올라가 9일차가 다음 편.",
-  "approved_by": "희야 2026-12-30 13:32 통합센터 (4) 채팅 「3편 다 예약」 (기록 uuid dede7a5e-64f4-43f5-a4b0-5839cce5865f, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl) — 본문·첫 댓글·시각(1/5 09:30·1/6 20:30·1/8 20:30)은 같은 채팅에서 보여 준 뒤 승인",
+  "approved_by": "희야 2026-12-30 13:32 통합센터 (4) 채팅 「3편 다 예약」 (기록 uuid dede7a5e-64f4-43f5-a4b0-5839cce5865f, 통합센터 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl) — 본문·첫 댓글·시각(1/5 09:30·1/6 20:30·1/8 20:30)은 같은 채팅에서 보여 준 뒤 승인 · 12/30 희야 「제휴 링크 없음 이거 안들어가게 해줘」(기록 uuid 26e1bcc3-3155-4ac5-ab83-04850ccbae0f)로 첫 댓글의 「제휴 없음」 줄만 뺌, 다른 내용 그대로",
   "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
   "approved_at": "2026-12-30T13:32:19+09:00",
   "review_approval": {
@@ -5197,8 +5197,8 @@
    "via": "chat",
    "source_message_id": "dede7a5e-64f4-43f5-a4b0-5839cce5865f",
    "approval_quote": "3편 다 예약",
-   "reviewed_content_hash": "8d2e6fdabb6e9adc9203c96ab3e46c477af54d90811de4c823b7de37368a3a29"
+   "reviewed_content_hash": "ab2af70686aee416727c8da5537b75621269bb6f6b24adb3dcc0f34cb43a5e37"
   },
-  "approved_content_hash": "8d2e6fdabb6e9adc9203c96ab3e46c477af54d90811de4c823b7de37368a3a29"
+  "approved_content_hash": "ab2af70686aee416727c8da5537b75621269bb6f6b24adb3dcc0f34cb43a5e37"
  }
 ]
