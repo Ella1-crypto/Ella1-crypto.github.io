@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "rl-mj-core11-safety-v1",
+   "title": "마운자로 핵심 11편 릴스 · 계속 토하면 진료가 먼저래요 (9:16 E판 분홍)",
+   "kind": "video",
+   "video": "rl-mj-core11-safety-v1/reel.mp4",
+   "fps": 30,
+   "state": "검수 중",
+   "changes": "Codex MOUNJARO-SAFETY-20261230·희야 진행: 일본 PMDA 제12판 8.14·8.13·11.1.6만, 15.2초, Beautiful, You Are(메타). 빈도 숫자·새 경고·[광고] 없음, 캡션 인포크 145.",
+   "created": "2026-12-30T14:36:49+09:00",
+   "v": 1798609009
+  },
+  {
    "id": "rl-sidejob05-refund-v2",
    "title": "부업 시작 10분 5편 릴스 v2 · 9:16 꽉 찬 E판(D2 초록)",
    "kind": "video",
@@ -7850,5 +7861,5 @@
    "v": 1795175668
   }
  ],
- "updated": "2026-12-30T14:35:55+09:00"
+ "updated": "2026-12-30T14:36:49+09:00"
 }
