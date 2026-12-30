@@ -3861,7 +3861,7 @@
   "images": [
    "assets/pickharu/tcard-20261230-oy-8picks.jpg"
   ],
-  "status": "예약",
+  "status": "보류",
   "label": "올영 할인템 8개 (해리포터 5+어워즈 3)",
   "approved_by": {
    "who": "희야",
@@ -3878,6 +3878,7 @@
    "approval_quote": "오늘 저녁 · 등록해 (올영 8개 스레드 20:40·릴스 21:00)",
    "reviewed_content_hash": "05bf807e4610057c35d610a00878774be87f03d7b5a5fae8aa4eaa37cbf23114"
   },
-  "approved_content_hash": "05bf807e4610057c35d610a00878774be87f03d7b5a5fae8aa4eaa37cbf23114"
+  "approved_content_hash": "05bf807e4610057c35d610a00878774be87f03d7b5a5fae8aa4eaa37cbf23114",
+  "stop_reason": "01 수정본(아누아 사진 교체·노워시 29,900/35% 복귀) 기다리는 중 — 이미지·본문 바뀌면 재스탬프 뒤 예약"
  }
 ]
