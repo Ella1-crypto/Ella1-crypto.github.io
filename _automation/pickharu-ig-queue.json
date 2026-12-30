@@ -7642,7 +7642,7 @@
   "label": "AI 노하우 10분 8편 요청 메모 네 칸 릴스 (12/30 20:30)",
   "review_id": "rl-aitip08-request-v1",
   "publish_at": "2026-12-30T20:30+09:00",
-  "status": "예약",
+  "status": "올리는 중",
   "caption": "AI한테 매주 똑같이 설명하고 있다면 📝\n\nGSEEK 강좌\n「글 잘 쓰는 AI Agent 만들기 :\n비즈니스 문서 편」이에요.\n15차시(1시간 45분), 난이도 초급이고\n목차 15개 제목이 다 업무 이름이에요.\n업무 이메일, 메신저 쪽지,\n주간·월간 업무 보고서 초안, 발표 원고 같은 거요.\n\n그래서 저는 목차를 체크리스트로 써요.\n(강좌가 그렇게 쓰라고 한 건 아니에요)\n1) 내가 반복하는 일에만 표시하기\n2) 표시한 일마다 메모 하나 만들기\n3) 메모에 네 줄 적어 두기:\n   컨텍스트 / 목표 / 소스 / 기대치\n\n네 칸 이름은 Microsoft Learn 모듈\n「최적의 결과를 얻기 위해 효과적인 프롬프트 작성」에서\n빌렸어요. Copilot 프롬프트를 두고 적힌 거라\n칸 이름만 빌려 쓰는 정도로 봐 주세요.\n\n강좌 페이지엔 「무료」 칸이 없고,\nGSEEK 서비스 소개 페이지에\n무료 학습 안내 문장이 있어요.\n학습기간은 신청일로부터 30일이에요.\n\nGSEEK에서 「AI Agent 비즈니스 문서」로\n찾으면 나와요.\n📩 무료 강의 100개+ 노션 목록이 필요하면\nDM으로 '강의'라고 보내 주세요.\n\n#프롬프트 #코파일럿 #생성형AI #AI활용 #무료강의",
   "comment": "출처: GSEEK 「글 잘 쓰는 AI Agent 만들기 : 비즈니스 문서 편」 강좌 페이지 https://www.gseek.kr/course/online/digital/it-technology/ai-agent-business-writing (2026-12-09 확인: 강사 한준구, 15차시 1시간 45분, 학습기간 신청일로부터 30일, 수료기준 60% 이상, 난이도 초급) · GSEEK 서비스 소개 https://www.gseek.kr/user/service/intro (무료 학습 안내 문장) · Microsoft Learn 「최적의 결과를 얻기 위해 효과적인 프롬프트 작성」 https://learn.microsoft.com/ko-kr/training/modules/write-effective-prompts-do-more-prompting/ (네 가지 요소 이름). 요청문 예시는 희야가 만든 연습용이에요.",
   "video": "assets/pickharu/ig/rl-aitip08-20261230/reel.mp4",
