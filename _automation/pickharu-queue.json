@@ -3759,13 +3759,14 @@
   "review_approval": {
    "decision": "final_approve",
    "draft_id": "cp-20261230-monchhichi-sheep",
-   "at": "2026-12-27T19:03:21+09:00",
+   "at": "2026-12-30T15:20+09:00",
    "via": "chat",
-   "source_message_id": "58631dd5-3434-47fd-b831-8ef766b32884",
-   "approval_quote": "ㅇㅇ dailyfit이랑 pick.haru 스레드 다 올려",
-   "reviewed_content_hash": "40278abf915644b0c1c519c91ad64fa56a6b85c72607048c3e901bff519f2603"
+   "source_message_id": "e1d5c0bd-134d-4145-ab34-51686c778151",
+   "approval_quote": "19:30으로",
+   "note": "18:55→19:30 시각만 변경, 본문·댓글·카드는 이전 승인(58631dd5-3434-47fd-b831-8ef766b32884)과 동일",
+   "reviewed_content_hash": "e40cd7a941352e9a5667e497af033b9bb5075e2028d2b91e84473102b1923203"
   },
-  "approved_content_hash": "40278abf915644b0c1c519c91ad64fa56a6b85c72607048c3e901bff519f2603"
+  "approved_content_hash": "e40cd7a941352e9a5667e497af033b9bb5075e2028d2b91e84473102b1923203"
  },
  {
   "id": "kakao-20261231-scent-4picks",
