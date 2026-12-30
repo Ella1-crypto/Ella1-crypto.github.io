@@ -3861,14 +3861,23 @@
   "images": [
    "assets/pickharu/tcard-20261230-oy-8picks.jpg"
   ],
-  "status": "보류",
-  "stop_reason": "01 세션 누끼 모음 이미지(tcard-20261230-oy-8picks.jpg) push 대기 — 들어오면 승인 스탬프(희야 uuid 901f6ab7, 12/30 12:31 「오늘 저녁 · 등록해」) 찍고 예약으로",
+  "status": "예약",
   "label": "올영 할인템 8개 (해리포터 5+어워즈 3)",
   "approved_by": {
    "who": "희야",
    "at": "2026-12-30T12:31+09:00",
    "via": "chat",
    "quote": "오늘 저녁 · 등록해"
-  }
+  },
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "oy-20261230-discount-8picks",
+   "at": "2026-12-30T03:31:17Z",
+   "via": "chat",
+   "source_message_id": "901f6ab7-bc53-4c68-914d-625bfd75ade9",
+   "approval_quote": "오늘 저녁 · 등록해 (올영 8개 스레드 20:40·릴스 21:00)",
+   "reviewed_content_hash": "05bf807e4610057c35d610a00878774be87f03d7b5a5fae8aa4eaa37cbf23114"
+  },
+  "approved_content_hash": "05bf807e4610057c35d610a00878774be87f03d7b5a5fae8aa4eaa37cbf23114"
  }
 ]
