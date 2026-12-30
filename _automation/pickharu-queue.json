@@ -3912,5 +3912,39 @@
    "reviewed_content_hash": "c5c1dee45480321ee2a7407f2b474f6cb644a4eec12c1f2686cd6c1146442d05"
   },
   "approved_content_hash": "c5c1dee45480321ee2a7407f2b474f6cb644a4eec12c1f2686cd6c1146442d05"
+ },
+ {
+  "kind": "정보",
+  "account": "pick.haru__1",
+  "id": "info-20270101-daiso-newyear-desk",
+  "label": "다이소 6,000원 새해 책상 — 신년양 3가지 (1/1 19:30, Muse naver-clip-trend-20261230 ②)",
+  "publish_at": "2027-01-01T19:30+09:00",
+  "status": "예약",
+  "text": "스치니들, 새해 책상에 6,000원으로\n이런 조합은 어때?\n\n양 모니터 걸이인형 2,000원,\n양 자석 인형 3,000원,\n개운법 카드 1,000원이야.\n\n매장마다 재고가 달라서\n품번으로 먼저 확인해 봐.\n\n스치니들은 책상에 뭐 올려두고 싶어?",
+  "reply": "다이소 품번이야\n양 모니터 걸이인형: 1089609 흰색 / 1089610 회색\n양 자석 인형: 1089611\n개운법 카드: 1088977\n\n흰색 양 1089609는 12/30 다이소몰 택배 일시품절\n(매장은 다를 수 있음)\n\n가격은 다이소 공식 영상 설명 기준(12/30 확인)\n매장별 재고 다름\n\n공식 영상 https://www.youtube.com/watch?v=wyvoMEFIYMk\n자석 인형 https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1089611\n개운법 카드 https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1088977",
+  "images": [
+   "assets/pickharu/tcard-20270101-daiso-sheep.jpg"
+  ],
+  "sources": [
+   "https://www.youtube.com/watch?v=wyvoMEFIYMk",
+   "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1089611",
+   "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1088977"
+  ],
+  "approved_by": "희야 2026-12-30 15:14 통합센터 (4) 채팅 — Muse 검수함 naver-clip-trend-20261230 패키지(「사용자 승인 완료: 3개 전부」, 2번 다이소 Threads @pick.haru__1 1/1 19:30 예약 요청)를 희야가 직접 붙여 넣고 「이거 확인됐어?」(기록 uuid 86424661-a05a-478c-a7d5-546c6092bdbf) + 15:3x 「각 채널별로 만들어주고 블로그 글도 올릴거 스케줄 확인해줘」. 원고는 패키지 그대로(줄바꿈만), 재고 조건은 06 다이소몰 12/30 15:17 확인(회색 양·자석 인형·카드 판매중, 흰색 양 일시품절 → 첫 댓글에 명시)으로 충족 판단. 카드는 15:5x 10이 희야에게 보냄. 통합센터 (4) 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl",
+  "approval_source": "통합센터 (4) 채팅에서 희야가 직접(Muse 패키지 전달)",
+  "approved_at": "2026-12-30T15:14+09:00",
+  "memo": "Muse naver-clip-trend-20261230 ②. 제휴 링크 없음(다이소), [광고] 없음. FACTS ~/sns/pickharu/products/daiso-newyear-sheep-20261230/FACTS.md. 인스타 릴스 1/1 12:30·블로그 1/1 14:30 제안·클립 02 진행. 대체 자리 1/2 20:30.",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "info-20270101-daiso-newyear-desk",
+   "at": "2026-12-30T15:14:14+09:00",
+   "via": "chat",
+   "source_message_id": "86424661-a05a-478c-a7d5-546c6092bdbf",
+   "approval_quote": "이거 확인됐어? (Muse 패키지 「3개 전부 승인」 전달) / 각 채널별로 만들어주고",
+   "reviewed_content_hash": "04f2a81cedb135440abd6122244fe7e05d7ec09618fa057c49f5c6a87bcd4593"
+  },
+  "approved_content_hash": "04f2a81cedb135440abd6122244fe7e05d7ec09618fa057c49f5c6a87bcd4593",
+  "channel": "threads-pickharu",
+  "source_checked_at": "2026-12-30T15:17+09:00"
  }
 ]
