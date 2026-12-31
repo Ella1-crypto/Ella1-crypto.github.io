@@ -5048,7 +5048,7 @@
    "https://www.law.go.kr/법령/소득세법/제59조의4",
    "https://www.law.go.kr/법령/소득세법시행령/제118조의5"
   ],
-  "status": "올리는 중",
+  "status": "올림",
   "source_checked_at": "2026-12-07",
   "note": "매일 작업 threads-yearend-practical-daily 2026-12-29 실행분. 숫자는 인스타 카드 캡션·FACTS.md(12/7 원문 확인)만 사용. 요약 카드 1장.",
   "practical_episode": 12,
@@ -5064,7 +5064,10 @@
    "approval_quote": "dailyfit 스레드 계획 어떻게 되는지 확인해주고 연재 큐 올려줘",
    "reviewed_content_hash": "ebfb9b0802c596161e089415659db02e04eeaea4c0526835981080e31faf778b"
   },
-  "approved_content_hash": "ebfb9b0802c596161e089415659db02e04eeaea4c0526835981080e31faf778b"
+  "approved_content_hash": "ebfb9b0802c596161e089415659db02e04eeaea4c0526835981080e31faf778b",
+  "post_id": "18160556041529924",
+  "published_at": "2026-12-31T13:00+09:00",
+  "reply_id": "18106430465652974"
  },
  {
   "channel": "threads-heeya",
