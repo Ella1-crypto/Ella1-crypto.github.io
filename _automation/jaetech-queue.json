@@ -5244,9 +5244,9 @@
   "id": "jt-20270113-sidejob-04",
   "kind": "정보",
   "publish_at": "2027-01-13T20:30+09:00",
-  "status": "보류",
+  "status": "예약",
   "text": "첫 판매 전에 신고부터 해야 하나 싶어서\n시작을 계속 미루는 스치니들 있지? 🧾\n\n숫자 두 개부터 봐\n20일이랑 50회\n\n사실\n① 사업자등록\n사업 개시일부터 20일 이내에 신청해\n시작하기 전에 미리 신청해도 돼\n② 통신판매업 신고\n직전년도 거래가 50회 미만이거나 간이과세자면\n안 할 수 있다고 공정위 고시에 적혀 있어\n\n나와의 관계\n작년에 온라인으로 판 게 0회라면\n②번에서 「50회 미만」 줄이 내 줄이야\n\n다음 행동\n메모에 세 칸만 채워 봐\n· 팔 곳 한 군데\n· 첫 판매 날짜\n· 작년 온라인 판매 횟수\n\n스치니들은 셋 중에 뭐가 제일 막혀?",
-  "reply": "신고 두 가지 비교표랑 빈칸 틀은 블로그에 있어\n[링크]\n\n사업자등록: 국세청 안내\nhttps://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2443&cntntsId=7776\n통신판매업: 공정위 고시 제2022-4호 제2조\nhttps://www.law.go.kr/행정규칙/통신판매업신고면제기준에대한고시\n\n청약철회된 거래는 50회 셀 때 빼\n내 경우가 어디에 해당하는지는\n신청 전에 홈택스랑 정부24에서 확인해 봐\n빈칸 틀은 내 제안이야",
+  "reply": "신고 두 가지 비교표랑 빈칸 틀은 블로그에 있어\nhttps://blog.naver.com/goghibli/224527937804\n\n사업자등록: 국세청 안내\nhttps://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2443&cntntsId=7776\n통신판매업: 공정위 고시 제2022-4호 제2조\nhttps://www.law.go.kr/행정규칙/통신판매업신고면제기준에대한고시\n\n청약철회된 거래는 50회 셀 때 빼\n내 경우가 어디에 해당하는지는\n신청 전에 홈택스랑 정부24에서 확인해 봐\n빈칸 틀은 내 제안이야",
   "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20270113-sidejob-04.png",
   "series_category": "부업 시작하기",
   "purpose": "acquisition",
@@ -5259,11 +5259,20 @@
    "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2443&cntntsId=7776"
   ],
   "source_checked_at": "2026-12-30",
-  "note": "초안(10 작성 12/30). 희야 확정 전 예약 X. 첫 댓글 [링크]는 블로그 발행 뒤 교체(그 전엔 검사가 막음). 부가가치세법 제8조 ①은 2027-01-01 시행본도 같은 문장 확인.",
+  "note": "초안(10 작성 12/30). 희야 확정 전 예약 X. 첫 댓글 [링크]는 블로그 발행 뒤 교체(그 전엔 검사가 막음). 부가가치세법 제8조 ①은 2027-01-01 시행본도 같은 문장 확인. 12/31 부업 4편 발행 확인 뒤 블로그 주소만 채움(본문 그대로).",
   "approved_by": "희야 2026-12-30 14:09 통합센터 (4) 채팅, 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl 「④ dailyfit 3편(1/12·1/13·1/15) 예약: 진행」 (기록 uuid a72a6cd8-d50e-4659-a8ce-e0ff845c59f3) — 본문·첫 댓글·카드 3장은 13:5x 같은 채팅·텔레그램 초안 봇으로 보여 준 뒤 승인. 「제휴 없음」 줄은 희야 지시로 뺀 판",
   "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
   "approved_at": "2026-12-30T14:09:46+09:00",
-  "stop_reason": "첫 댓글 블로그 링크 대기 — 블로그 발행(부업 4편 12/31 09:30·재테크 10일차 1/1) 뒤 주소 넣고 스탬프·예약 전환 (희야 승인은 받음)"
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20270113-sidejob-04",
+   "at": "2026-12-30T14:09:46+09:00",
+   "via": "chat",
+   "source_message_id": "a72a6cd8-d50e-4659-a8ce-e0ff845c59f3",
+   "approval_quote": "④ dailyfit 3편(1/12·1/13·1/15) 예약: 진행",
+   "reviewed_content_hash": "f21abd280f349901441760d9fcf8280b5b23dadf530f33e3c7f807b1c1f6e18b"
+  },
+  "approved_content_hash": "f21abd280f349901441760d9fcf8280b5b23dadf530f33e3c7f807b1c1f6e18b"
  },
  {
   "channel": "threads-heeya",
