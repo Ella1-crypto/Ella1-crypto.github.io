@@ -5457,5 +5457,44 @@
   "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
   "approved_at": "2026-12-30T15:04:01+09:00",
   "stop_reason": "첫 댓글 블로그 링크 대기 — 블로그 발행(AI 팁 12편 1/6·부업 6편 1/14·재테크 12일차 1/15) 뒤 주소 넣고 스탬프·예약 전환 (희야 승인은 받음)"
+ },
+ {
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "id": "jt-20270101-phone-discount-25",
+  "kind": "정보",
+  "publish_at": "2027-01-01T20:30+09:00",
+  "text": "폰 요금 25%, 놓치고 있지? 📱\n약정 끝난 폰이면 대상일 수 있어\n\n새해 첫 요금 나오기 전에 봐 둬\n\n사실\n① 지원금 안 받은 폰, 자급제폰,\n약정 끝난 폰은 요금 25% 할인 대상이야\n선택약정이라고 불러\n② 12개월이나 24개월 중에 골라서 약정해\n③ 약정 중간에 해지하면\n할인받은 돈 일부를 돌려내야 해\n\n나와의 관계\n약정 끝나고 같은 폰을 그대로 쓰고 있다면\n지금 할인을 받고 있는지 한 번 볼 만해\n\n다음 행동\n통신사 앱에서 내 약정 끝나는 날부터 확인하기\n\n스치니들은 지금 폰 몇 년째 쓰고 있어?",
+  "reply": "출처 (12/31 확인)\n법제처 생활법령정보(전기통신사업법 제32조의11)\nhttps://www.easylaw.go.kr/CSA/template/hwp/csm/1650/1-2-1-10/parsed/content.view.html\nLG U+ 선택약정 할인 안내\nhttps://www.lguplus.com/benefit-uplus/price-discount/B400000003\n\n알아 둘 것\nLG U+는 만료 180일 전부터 재약정 예약이 돼\n통신사마다 다를 수 있으니 내 통신사에서 확인해\n대상인지는 와이즈유저 '요금할인 조회'에서도 볼 수 있어",
+  "status": "보류",
+  "series_category": "10분 재테크",
+  "purpose": "유입",
+  "topic_key": "jaetech-phone-selective-discount-25",
+  "source": "법제처 찾기쉬운 생활법령정보(전기통신사업법 제32조의11) + LG U+ 공식 선택약정 안내 · 선택약정 요금할인 25%",
+  "sources": [
+   "https://www.easylaw.go.kr/CSA/template/hwp/csm/1650/1-2-1-10/parsed/content.view.html",
+   "https://www.lguplus.com/benefit-uplus/price-discount/B400000003"
+  ],
+  "source_checked_at": "2026-12-31",
+  "hooks": [
+   {
+    "type": "①장면",
+    "text": "약정 끝난 폰, 그냥 쓰고 있지?",
+    "stop_reason": "폰 바꿀 때 지난 직장인 / '그냥 쓰고'에서 / 자기 얘기라서 — 숫자 없어 버림"
+   },
+   {
+    "type": "②숫자",
+    "text": "폰 요금 25%, 놓치고 있지? 📱",
+    "stop_reason": "통신비 아끼고 싶은 30대 / '25%'에서 / 할인 폭이 커서"
+   },
+   {
+    "type": "④구체 질문",
+    "text": "자급제폰인데 요금 할인 받고 있어?",
+    "stop_reason": "자급제 산 사람 / '자급제폰'에서 / 해당돼서 — 내일 13:00 실전13편이 질문형이라 버림"
+   }
+  ],
+  "chosen": 2,
+  "stop_reason": "직전 이 작업 글(12/27 카드 해지)이 ⑥정리형, 같은 날 13:00 실전13편이 ④질문형이라 ②숫자형. 첫 줄 20자 안, 둘째 줄 '약정 끝난 폰', 「왜 지금」= 새해 첫 요금",
+  "note": "jaetech-one-liner 12/31 자동 실행 — 1/1(금) dailyfit 20:30 빈자리(12/7 희야 「ㅇㅋ」 규칙; 13:00은 실전 13편 자리). 같은 날 재테크 글 없음, 최근 카드·교통·직구·기프티콘·휴면예금·신용점수 소재와 안 겹침. 3단계(사실→나와의 관계→다음 행동). 사실: 25%·지원금 미수령/자급제/약정 만료 대상(생활법령·LG U+), 12·24개월(LG U+), 중도 해지 반환금(LG U+·KT), 180일 전 재약정 예약(LG U+만 → 첫 댓글에 LG U+ 기준이라 명시). '약정 끝나면 자동 할인 끊김'은 원문 확인 못 해 단정하지 않음. 2027 정책(청년미래적금·카드포인트 지역화폐)은 전망 단계라 안 씀. 규정·줄바꿈(check_lines 통과) 검토 끝. 첫 댓글: 체험판 링크 X(11/24), 크몽 줄 X(희야 12/25). 발행기 threads_review_gate가 초안별 희야 최종승인 증거를 요구해 자동 실행은 승인을 만들 수 없음 → 보류. 희야가 승인하면 status 예약 + stamp_approval. 초안 /Users/jebbi/sns/jaetech-routine/content/threads/jt-20270101-phone-discount-25.txt"
  }
 ]
