@@ -3927,8 +3927,8 @@
    "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
   ],
   "source_checked_at": "2026-12-30",
-  "note": "Codex MOUNJARO-SAFETY-20261230(희야 요청). FACTS ~/sns/calc-ui2/mounjaro-safety-20261230/FACTS.md (PMDA 제12판 8.14·11.1.6, 제11판 대비 신규 단정 X, 식약처·NMPA 미확인). 10 세션 초안, 계정은 10 추천대로 pick.haru__1(마운자로 스레드 전부 여기), 계산기 링크는 12/10 규칙(마운자로엔 계산기 늘)대로 유지. 비제휴.",
-  "status": "예약",
+  "note": "오늘 글을 이미 4개 올려 하루 전체 상한 초과",
+  "status": "실패",
   "approved_by": "희야 2026-12-30 14:09 통합센터 (4) 채팅, 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl 「⑤ 마운자로 구토 스레드 계정·계산기 링크 : 진행」 (기록 uuid a72a6cd8-d50e-4659-a8ce-e0ff845c59f3) — 본글·첫 댓글·카드는 14:0x 같은 채팅·텔레그램 초안 봇으로 보여 주고, 계정 선택지(pick.haru__1 추천/dailyfit)와 계산기 링크 여부를 물은 뒤 「진행」",
   "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
   "approved_at": "2026-12-30T14:09:46+09:00",
