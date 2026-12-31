@@ -5517,7 +5517,7 @@
   ],
   "source_checked_at": "2026-12-30",
   "expires_at": "2026-12-31T23:59",
-  "status": "올리는 중",
+  "status": "올림",
   "note": "12:30 pick.haru__1에 잘못 올라간 글(info-20261231-yearend-money-check)을 같은 내용으로 옮김. pick.haru 글은 희야가 앱에서 지움. 비제휴.",
   "approved_by": "희야 2026-12-31 17:17 통합센터 (4) 채팅 「18:30에 올려」 (uuid 4047f6b2-e10d-89dd-a7b2-59eaf08352f1)",
   "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
@@ -5531,6 +5531,9 @@
    "approval_quote": "18:30에 올려",
    "reviewed_content_hash": "0bc2a50d9d0e46f6e53e323ce8620df082823e96da3de86ce7eb6b724fb4140c"
   },
-  "approved_content_hash": "0bc2a50d9d0e46f6e53e323ce8620df082823e96da3de86ce7eb6b724fb4140c"
+  "approved_content_hash": "0bc2a50d9d0e46f6e53e323ce8620df082823e96da3de86ce7eb6b724fb4140c",
+  "post_id": "18002918843834213",
+  "published_at": "2026-12-31T18:30+09:00",
+  "reply_id": "18095645498389812"
  }
 ]
