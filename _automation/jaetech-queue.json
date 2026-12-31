@@ -5499,5 +5499,38 @@
   "chosen": 2,
   "stop_reason": "직전 이 작업 글(12/27 카드 해지)이 ⑥정리형, 같은 날 13:00 실전13편이 ④질문형이라 ②숫자형. 첫 줄 20자 안, 둘째 줄 '약정 끝난 폰', 「왜 지금」= 새해 첫 요금",
   "note": "jaetech-one-liner 12/31 자동 실행 — 1/1(금) dailyfit 20:30 빈자리(12/7 희야 「ㅇㅋ」 규칙; 13:00은 실전 13편 자리). 같은 날 재테크 글 없음, 최근 카드·교통·직구·기프티콘·휴면예금·신용점수 소재와 안 겹침. 3단계(사실→나와의 관계→다음 행동). 사실: 25%·지원금 미수령/자급제/약정 만료 대상(생활법령·LG U+), 12·24개월(LG U+), 중도 해지 반환금(LG U+·KT), 180일 전 재약정 예약(LG U+만 → 첫 댓글에 LG U+ 기준이라 명시). '약정 끝나면 자동 할인 끊김'은 원문 확인 못 해 단정하지 않음. 2027 정책(청년미래적금·카드포인트 지역화폐)은 전망 단계라 안 씀. 규정·줄바꿈(check_lines 통과) 검토 끝. 첫 댓글: 체험판 링크 X(11/24), 크몽 줄 X(희야 12/25). 발행기 threads_review_gate가 초안별 희야 최종승인 증거를 요구해 자동 실행은 승인을 만들 수 없음 → 보류. 희야가 승인하면 status 예약 + stamp_approval. 초안 /Users/jebbi/sns/jaetech-routine/content/threads/jt-20270101-phone-discount-25.txt"
+ },
+ {
+  "channel": "threads-heeya",
+  "account": "heeya.dailyfit",
+  "kind": "정보",
+  "id": "jt-20261231-yearend-money-check",
+  "label": "12/31 전 돈 체크 (연금저축+고향사랑)",
+  "publish_at": "2026-12-31T18:30+09:00",
+  "text": "스치니들, 오늘 연금저축·고향사랑 마감 전에\n확인할 것부터 봐 💸\n\n둘 다 낼 세금이 남아 있어야 공제가 돼.\n작년 결정세액은 참고용이야.\n올해 예상 세액부터 가늠해 봐.\n\n연금저축은 연 600만 원,\nIRP까지 합치면 900만 원이 공제 한도야.\n근로소득만 있다면 총급여 5,500만 원 이하 15%, 초과 12%.\n지방소득세 합치면 16.5%·13.2%야.\n다른 종합소득이 있으면 종합소득금액 4,500만 원 기준이야.\n올해 납입으로 인정되는 마감은 금융사마다 달라.\n내 금융사에 먼저 확인해.\n\n고향사랑은 10만 원 기부하면\n지방소득세 포함 최대 10만 원까지 공제돼.\n실제 공제액은 내 세액에 따라 달라져.\n답례품 포인트는 기부액 30%, 최대 3만이야.\n내 주소지 아닌 지자체에 해야 해.\n오늘 접수 마감은 고향사랑e음 공지를 먼저 봐.\n\n순서는 예상 세액 → 올해 넣은 금액 → 부족한 만큼만.\n\n연말정산 얘기하는 동료한테 이 글 보내줘.",
+  "reply": "공식 안내 👇\n고향사랑e음 기부 안내\nhttps://ilovegohyang.go.kr/donation/guide1.html\n\n연금 세액공제 얼마인지 미리 계산해 보기\nhttps://heeya-calc.pages.dev/pension/\n\n근거: 소득세법 제59조의3 제1항(연금계좌 600만·900만, 15%·12%)\n조세특례제한법 제58조(고향사랑 10만 원까지 110분의 100)\n고향사랑 기부금에 관한 법률 시행령 제5조(답례품 30%)\n12/30 원문 확인\nhttps://www.law.go.kr/법령/소득세법/제59조의3",
+  "images": [],
+  "sources": [
+   "https://ilovegohyang.go.kr/donation/guide1.html",
+   "https://www.law.go.kr/법령/소득세법/제59조의3",
+   "https://www.law.go.kr/법령/조세특례제한법/제58조"
+  ],
+  "source_checked_at": "2026-12-30",
+  "expires_at": "2026-12-31T23:59",
+  "status": "예약",
+  "note": "12:30 pick.haru__1에 잘못 올라간 글(info-20261231-yearend-money-check)을 같은 내용으로 옮김. pick.haru 글은 희야가 앱에서 지움. 비제휴.",
+  "approved_by": "희야 2026-12-31 17:17 통합센터 (4) 채팅 「18:30에 올려」 (uuid 4047f6b2-e10d-89dd-a7b2-59eaf08352f1)",
+  "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
+  "approved_at": "2026-12-31T17:17:49+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20261231-yearend-money-check",
+   "at": "2026-12-31T17:17:49+09:00",
+   "via": "chat",
+   "source_message_id": "4047f6b2-e10d-89dd-a7b2-59eaf08352f1",
+   "approval_quote": "18:30에 올려",
+   "reviewed_content_hash": "0bc2a50d9d0e46f6e53e323ce8620df082823e96da3de86ce7eb6b724fb4140c"
+  },
+  "approved_content_hash": "0bc2a50d9d0e46f6e53e323ce8620df082823e96da3de86ce7eb6b724fb4140c"
  }
 ]
