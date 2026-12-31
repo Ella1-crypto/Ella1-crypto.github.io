@@ -3856,7 +3856,7 @@
   "source_checked_at": "2026-12-31",
   "expires_at": "2026-12-31T23:59",
   "note": "희야 12/30: 16:30에 할인 적용 확인되면 예약(Muse 요청서의 20:00 대신 희야 지시 16:30). 12/30 11:50 확인: 나이키 페이지 제목 「연말 프로모션 (12월 15일 – 12월 31일) 추가 20% 할인 (장바구니 자동 적용)」 32개. 12/31 16:00 재확인 뒤 예약으로 바꿈. 비제휴. 2026-12-31T16:00+09:00 나이키 페이지에서 20% 장바구니 자동 적용 확인(조건 충족) → 예약. 첫 댓글 끝 「제휴 링크 아님」 줄은 희야 12/30 규칙대로 뺌.",
-  "status": "올리는 중",
+  "status": "올림",
   "approval_source": "조건부 — 희야 12/30 「7번은 16시 30분에 할인 적용되는지 확인되면 예약」 (uuid 25f77c3e-111f-43f8-b7d4-69d00c5cea22)",
   "approved_by": "희야",
   "approved_at": "2026-12-31T16:00+09:00",
@@ -3869,7 +3869,10 @@
    "approval_quote": "7번은 16시 30분에 할인 적용되는지 확인되면 예약해달라고 해.",
    "reviewed_content_hash": "38febcdeced5b77321678a794fbeed3145ca00f16c7bb8bfccc73da4b7058f72"
   },
-  "approved_content_hash": "38febcdeced5b77321678a794fbeed3145ca00f16c7bb8bfccc73da4b7058f72"
+  "approved_content_hash": "38febcdeced5b77321678a794fbeed3145ca00f16c7bb8bfccc73da4b7058f72",
+  "post_id": "18093958295298058",
+  "published_at": "2026-12-31T16:30+09:00",
+  "reply_id": "18024151925977914"
  },
  {
   "id": "oy-20261230-discount-8picks",
