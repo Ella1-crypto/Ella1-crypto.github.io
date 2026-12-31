@@ -3996,5 +3996,33 @@
   "post_id": "18016007387776633",
   "published_at": "2026-12-31T10:30+09:00",
   "reply_id": "18048794684896449"
+ },
+ {
+  "channel": "threads-pickharu",
+  "account": "pick.haru__1",
+  "id": "nv-20270104-tsushima-izuhara",
+  "kind": "네이버",
+  "label": "대마도 이즈하라 요일별 여는 곳 (1/4 19:30)",
+  "publish_at": "2027-01-04T19:30+09:00",
+  "status": "예약",
+  "text": "대마도 이즈하라는\n도착하는 요일마다 여는 곳이 달라 ⛴️\n\n부산에서 가는 씨플라워는\n1월에 화요일, 목요일에만 이즈하라로 들어가\n하필 그 이틀에 쉬는 곳이 있어\n\n화요일에 쉬는 곳\n· 옛 가네이시성 정원\n· 나카라이 토스이 기념관\n\n목요일에 쉬는 곳\n· 쓰시마박물관\n· 조선통신사 역사관\n· 옛 가네이시성 정원\n\n옛 영주 가문의 절 반쇼인은 연중무휴야\n1박이면 다음 날인 수요일, 금요일엔\n다섯 곳이 다 열어\n\n공휴일이랑 연말연시에는 달라질 수 있어\n\n스치니들은 화요일 배 vs 목요일 배?",
+  "reply": "[광고] 네이버 쇼핑 커넥트\n이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.\n\n씨플라워 왕복 승선권\n12/31 화면 기준 최저가 24,900원\n부두세, 유류세, 출국세는 따로 내\nhttps://naver.me/5CCgNKjz\n\n토요코인 이즈하라 1박 2일 패키지\n12/31 화면 기준 최저가 159,000원\n기사·가이드 경비 20,000원이랑\n왕복 유류세는 따로 내\nhttps://naver.me/G3vqOMB3\n\n사진은 위키미디어 공용, Saigen Jiro (CC0)",
+  "images": [
+   "assets/pickharu/tcard-20270104-tsushima-izuhara.jpg"
+  ],
+  "memo": "짝 블로그 1/3 20:00(이즈하라 관광지 8곳). 블로그가 안 나가면 보류로 바꾸기. 올라간 뒤 블로그 주소 덧글 추가. 사실표 blog_design/posts/20270109_tsushima-izuhara-walk/FACTS.md",
+  "source_checked_at": "2026-12-31T12:22+09:00",
+  "approved_by": "희야 2026-12-31 12:29 통합센터 채팅 「스레드 1/4 19:30으로 예약해」",
+  "approved_at": "2026-12-31T12:29:34+09:00",
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "nv-20270104-tsushima-izuhara",
+   "at": "2026-12-31T12:29:34+09:00",
+   "via": "chat",
+   "source_message_id": "e3295683-dd28-451a-97c8-99cc088d0d38",
+   "approval_quote": "스레드 1/4 19:30으로 예약해",
+   "reviewed_content_hash": "31ed5aefabc81bf3f70cd61628d037e6f64efe510b9e94023317ebd7f47e719f"
+  },
+  "approved_content_hash": "31ed5aefabc81bf3f70cd61628d037e6f64efe510b9e94023317ebd7f47e719f"
  }
 ]
