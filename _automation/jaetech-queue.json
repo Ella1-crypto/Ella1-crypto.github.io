@@ -5286,9 +5286,9 @@
   "id": "jt-20270115-jaetech-10",
   "kind": "정보",
   "publish_at": "2027-01-15T20:30+09:00",
-  "status": "보류",
+  "status": "예약",
   "text": "서랍 속 체크카드 중에\n지금 살아 있는 통장이 몇 개인지 알아? 💳\n\n한 번에 조회하고 정리하는 데가 있어\n대신 해지는 누르면 취소가 안 돼\n\n사실\n금감원 파인에서 「내계좌 한눈에」로 들어가면\n은행이랑 증권사 계좌를 같이 볼 수 있어\n여기서 정리할 수 있는 건\n1년 동안 입출금이 없고\n잔고가 100만 원 이하인 계좌야\n\n나와의 관계\n대학 때 만든 통장에 몇만 원 남아 있으면\n이 기준에 들어갈 수 있어\n\n다음 행동\n① 오늘은 조회만 해 보기\n② 1년 넘게 안 쓴 통장 이름 적어 두기\n③ 돈 받을 계좌를 확인한 다음 해지하기\n\n스치니들은 통장 몇 개까지 기억나?",
-  "reply": "조회 순서랑 안 보이는 계좌 종류는 블로그에 정리했어\n[링크]\n\n조회하는 곳: 금감원 파인\nhttps://fine.fss.or.kr/fine/main/contents.do?menuNo=900029\n기준 출처: 어카운트인포 FAQ (12/30 다시 확인)\nhttps://www.payinfo.or.kr/cs/faq/qryListWebFaq.do\n\n조회는 매일 9~22시, 해지는 영업일 9~17시야\nFAQ엔 다른 시간도 적혀 있으니 들어가서 한 번 더 봐\n다른 금융회사로 옮기면 이체 수수료가 붙을 수 있어\n여기서 해지가 안 되는 계좌도 있어",
+  "reply": "조회 순서랑 안 보이는 계좌 종류는 블로그에 정리했어\nhttps://blog.naver.com/goghibli/224527948220\n\n조회하는 곳: 금감원 파인\nhttps://fine.fss.or.kr/fine/main/contents.do?menuNo=900029\n기준 출처: 어카운트인포 FAQ (12/30 다시 확인)\nhttps://www.payinfo.or.kr/cs/faq/qryListWebFaq.do\n\n조회는 매일 9~22시, 해지는 영업일 9~17시야\nFAQ엔 다른 시간도 적혀 있으니 들어가서 한 번 더 봐\n다른 금융회사로 옮기면 이체 수수료가 붙을 수 있어\n여기서 해지가 안 되는 계좌도 있어",
   "image_url": "https://ella1-crypto.github.io/threads-media/tcard-jt-20270115-jaetech-10.png",
   "series_category": "10분 재테크",
   "purpose": "expertise",
@@ -5300,11 +5300,20 @@
    "https://www.payinfo.or.kr/guide/intro.do"
   ],
   "source_checked_at": "2026-12-30",
-  "note": "초안(10 작성 12/30). 희야 확정 전 예약 X. 첫 댓글 [링크]는 블로그 발행 뒤 교체(그 전엔 검사가 막음). 12/18 휴면예금 글과 조회처가 같아 각도를 정리 기준·취소 불가로 나눔.",
+  "note": "초안(10 작성 12/30). 희야 확정 전 예약 X. 첫 댓글 [링크]는 블로그 발행 뒤 교체(그 전엔 검사가 막음). 12/18 휴면예금 글과 조회처가 같아 각도를 정리 기준·취소 불가로 나눔. 1/1 블로그 발행 확인 뒤 [링크]만 주소로 교체하고 예약 전환.",
   "approved_by": "희야 2026-12-30 14:09 통합센터 (4) 채팅, 대화 fbd3b651-c5ac-4051-9014-e1422bb984f4.jsonl 「④ dailyfit 3편(1/12·1/13·1/15) 예약: 진행」 (기록 uuid a72a6cd8-d50e-4659-a8ce-e0ff845c59f3) — 본문·첫 댓글·카드 3장은 13:5x 같은 채팅·텔레그램 초안 봇으로 보여 준 뒤 승인. 「제휴 없음」 줄은 희야 지시로 뺀 판",
   "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
   "approved_at": "2026-12-30T14:09:46+09:00",
-  "stop_reason": "첫 댓글 블로그 링크 대기 — 블로그 발행(부업 4편 12/31 09:30·재테크 10일차 1/1) 뒤 주소 넣고 스탬프·예약 전환 (희야 승인은 받음)"
+  "review_approval": {
+   "decision": "final_approve",
+   "draft_id": "jt-20270115-jaetech-10",
+   "at": "2026-12-30T14:09:46+09:00",
+   "via": "chat",
+   "source_message_id": "a72a6cd8-d50e-4659-a8ce-e0ff845c59f3",
+   "approval_quote": "④ dailyfit 3편(1/12·1/13·1/15) 예약: 진행",
+   "reviewed_content_hash": "9b5d49e741e4c92ff86b6492193192c505f5d4db56a88761a20c5f744483b11d"
+  },
+  "approved_content_hash": "9b5d49e741e4c92ff86b6492193192c505f5d4db56a88761a20c5f744483b11d"
  },
  {
   "channel": "threads-heeya",
