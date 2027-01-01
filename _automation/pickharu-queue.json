@@ -4111,7 +4111,7 @@
   "account": "pick.haru__1",
   "id": "oy-20270101-scent-4picks",
   "label": "올영 향기템 4가지 (휩드 1/1 하루 쿠폰가)",
-  "publish_at": "2027-01-01T16:00+09:00",
+  "publish_at": "2027-01-01T13:19+09:00",
   "status": "예약",
   "text": "휩드 바디버터, 오늘 하루 22,900원이야 🫧\n정가는 34,000원인데\n상품 페이지에서 쿠폰 받으면 이 값이야\n\n무화버터랑 피치페어는\n25g 더 주는 기획세트도 같은 값이라\n그 옵션부터 보는 게 좋아\n\n같이 볼 해리포터 향기템도 골랐어\n\n1. 비욘드 핸드크림 7,400원부터 (47%)\n2. 슬로우허밍 퍼퓸밤 18,250원부터 (23%)\n3. 그로우어스 트리트먼트 28,000원부터 (39%)\n\n셋 다 쿠폰 받은 값이고\n3번 쿠폰도 오늘까지야\n\n스치니들은 무화 vs 피치\n어떤 향이 더 끌려?",
   "reply": "[광고] 올리브영 쇼핑 큐레이터\n이 포스팅은 올리브영 쇼핑 큐레이터 활동의 일환으로, 구매 시 일정 금액의 수수료를 제공받습니다.\n\n휩드 바디버터 190g\nhttps://oy.run/McsyUailc0gjVN\n비욘드 핸드크림\nhttps://oy.run/Ku4prvk0q4xW3C\n슬로우허밍 퍼퓸밤\nhttps://oy.run/jixDB3T5zEcneK\n그로우어스 트리트먼트\nhttps://oy.run/Zzq2TS6onsSX8q\n\n가격은 1/1 기준이고 옵션마다 달라",
@@ -4120,18 +4120,18 @@
   ],
   "expires_at": "2027-01-01T23:59",
   "memo": "FACTS /Users/jebbi/sns/blog_design/posts/20270101_oy-scent-todaydeal/FACTS.md. 휩드 쿠폰 1/1 하루라 오늘 못 나가면 올리지 않음",
-  "approved_by": "희야 2027-01-01 13:10 통합센터 (4) 채팅 「4개 다 예약해」 (uuid 9240d31a-545b-8a0f-b15c-1135ff5882c0) — 본문·이미지를 보여 주고 시각과 함께 여쭌 예약표 4건에 대한 답. 바로 뒤 희야가 나머지 3건은 네이버 클립·게시물용이라고 해서 이 1건만 예약",
+  "approved_by": "희야 2027-01-01 13:10 통합센터 (4) 채팅 「4개 다 예약해」 (uuid 9240d31a-545b-8a0f-b15c-1135ff5882c0) — 본문·이미지를 보여 주고 시각과 함께 여쭌 예약표 4건에 대한 답. 바로 뒤 희야가 나머지 3건은 네이버 클립·게시물용이라고 해서 이 1건만 예약 + 희야 2027-01-01 13:16 「스레드에 먼저 올려줘」 (uuid 6da16e91-ec71-8df4-b158-95cf69673d4d) — 16:00에서 바로 게시로 앞당김",
   "approval_source": "통합센터 (4) 채팅에서 희야가 직접",
-  "approved_at": "2027-01-01T13:10:16+09:00",
+  "approved_at": "2027-01-01T13:16:20+09:00",
   "review_approval": {
    "decision": "final_approve",
    "draft_id": "oy-20270101-scent-4picks",
-   "at": "2027-01-01T13:10:16+09:00",
+   "at": "2027-01-01T13:16:20+09:00",
    "via": "chat",
-   "source_message_id": "9240d31a-545b-8a0f-b15c-1135ff5882c0",
-   "approval_quote": "4개 다 예약해",
-   "reviewed_content_hash": "81bc8bdef31a50c60278ebd42d1f90585ee5b7635bd708846f137c7988ae9c43"
+   "source_message_id": "6da16e91-ec71-8df4-b158-95cf69673d4d",
+   "approval_quote": "스레드에 먼저 올려줘\n블로그는 알아서할겡",
+   "reviewed_content_hash": "e8064f706981fc76965fb4bc39876bd0d0b733a4e7db77ece754fb6253631b69"
   },
-  "approved_content_hash": "81bc8bdef31a50c60278ebd42d1f90585ee5b7635bd708846f137c7988ae9c43"
+  "approved_content_hash": "e8064f706981fc76965fb4bc39876bd0d0b733a4e7db77ece754fb6253631b69"
  }
 ]
