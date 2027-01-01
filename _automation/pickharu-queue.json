@@ -4050,7 +4050,7 @@
   "product": "새해첫주말",
   "expires_at": "2027-01-01T23:59",
   "publish_at": "2027-01-01T10:55+09:00",
-  "status": "예약",
+  "status": "올리는 중",
   "approved_by": "희야 2027-01-01 08:39 통합센터 (4) 채팅 — 새 미리보기 전문을 붙여 넣고 「넣어줘」 (uuid 781c2cff-0c4a-8ccf-a630-4ea2902e0cc8). 08:38 텔레그램 Reject 뒤의 말씀",
   "approved_content_hash": "6ed5bcb8bbe81b5802b826a9ffa882937f44fd9234e334987fd96fc85b8035d8",
   "review_approval": {
